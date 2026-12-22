@@ -120,7 +120,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} perto da [praia] na próxima semana.",
+      "sentence": "Ela {blank} perto da [praia] a partir da próxima semana.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [

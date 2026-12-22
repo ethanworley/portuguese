@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a [proposta] na [conferência] anterior.",
+      "sentence": "Eles {blank} a [proposta] na última [conferência].",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a importância da [colaboração] recentemente.",
+      "sentence": "Vocês {blank} o [orçamento] com o [cliente]?",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "nós"
     },
     {
-      "sentence": "O Daniel {blank} as [ideias|ideia] que propus no [encontro].",
+      "sentence": "O Daniel {blank} [futebol] com os colegas no almoço.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [

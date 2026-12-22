@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e a Bruna {blank} a [receita] sem erro.",
+      "sentence": "Ela e a Bruna {blank} o [álbum] de figurinhas da Copa.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -239,7 +239,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a lição de [casa] a cada semana.",
+      "sentence": "Ela {blank} a lição de casa toda [semana].",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} a [prova] assim que possível.",
+      "sentence": "Maria sempre {blank} a [prova] antes de o tempo acabar.",
       "verb": "completar",
       "tense": "presente",
       "answers": [

@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} com uma boa [disposição].",
+      "sentence": "Eu {blank} de bom humor quase todo [dia].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} prontos para o [dia].",
+      "sentence": "Vocês {blank} cedo para ir à [academia]?",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} para a [escola] na semana que vem.",
+      "sentence": "Ela {blank} [cedo] para a [prova] na semana que vem.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} preparados para o [treino] na quarta-feira.",
+      "sentence": "Vocês {blank} [cedo] para o [treino] na quarta-feira.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Isabela e eu {blank} para a [festa] no próximo fim de semana.",
+      "sentence": "Isabela e eu {blank} [cedo] para pegar a [estrada] no sábado.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} depois que a [luz] do sol nascer.",
+      "sentence": "Eles {blank} depois que o sol nascer, como sempre nas [férias].",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} pronto para o [exame] na próxima semana.",
+      "sentence": "Pedro {blank} [cedo] no dia do [exame].",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [

@@ -190,7 +190,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} do [trabalho] logo após o expediente.",
+      "sentence": "Ela {blank} do trabalho mais cedo para ir ao [médico].",
       "verb": "sair",
       "tense": "futuro",
       "answers": [

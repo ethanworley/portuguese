@@ -2,7 +2,7 @@
   "verb": "odiar",
   "problems": [
     {
-      "sentence": "Eu {blank} a lição de casa todos os [dias|dia].",
+      "sentence": "Eu {blank} fazer lição de casa no [domingo].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -218,7 +218,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o calor do [verão].",
+      "sentence": "Eu {blank} voltar ao [trabalho] depois das férias.",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [

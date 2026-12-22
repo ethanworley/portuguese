@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} bastante frutas na [loja] hoje.",
+      "sentence": "Vocês {blank} frutas orgânicas na [loja]?",
       "verb": "vender",
       "tense": "presente",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o [carro] que estava em promoção.",
+      "sentence": "Você {blank} a bicicleta [antiga|antigo]?",
       "verb": "vender",
       "tense": "pretérito perfeito",
       "answers": [

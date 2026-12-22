@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} nas ondas do mar durante as [férias].",
+      "sentence": "Ela {blank} pelo [litoral] durante as férias.",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} por várias cidades na [Europa] no [verão] passado.",
+      "sentence": "Nós {blank} pelos canais de Amsterdã no [verão] passado.",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a [plataforma] antes da [reunião].",
+      "sentence": "Vocês {blank} pela [plataforma] antes da reunião.",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} por novos [caminhos|caminho] em breve.",
+      "sentence": "Você {blank} pelo rio São Francisco nas [férias].",
       "verb": "navegar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Fernanda e Clara {blank} por novas [aventuras|aventura] em breve.",
+      "sentence": "Fernanda e Clara {blank} de [veleiro] pela primeira vez.",
       "verb": "navegar",
       "tense": "futuro",
       "answers": [

@@ -110,7 +110,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} na festa amanhã à [noite].",
+      "sentence": "Eu {blank} na [faculdade] no ano que vem.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} no [evento] comunitário na semana passada.",
+      "sentence": "Nós {blank} para um clube de [leitura] na semana passada.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [

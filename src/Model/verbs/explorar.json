@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Carla {blank} as belezas da natureza todos os [dias|dia].",
+      "sentence": "Carla {blank} as [trilhas|trilha] da região nos fins de semana.",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as [opções|opção] de turismo na próxima reunião.",
+      "sentence": "Vocês {blank} o centro [histórico] a pé.",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [

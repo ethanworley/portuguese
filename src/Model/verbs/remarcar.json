@@ -149,7 +149,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [conferência] todos os anos.",
+      "sentence": "Nós sempre {blank} as [aulas|aula] quando há feriado.",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} os [jogos|jogo] de [futebol] no calendário.",
+      "sentence": "Ele {blank} os [treinos|treino] quando chove.",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Mariana {blank} o [compromisso] dela sempre.",
+      "sentence": "Mariana sempre {blank} a [consulta] no dentista.",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [

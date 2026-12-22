@@ -158,7 +158,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} um [encontro] para discutir os [planos|plano].",
+      "sentence": "Eles {blank} uma [viagem] de carro pelo Sul.",
       "verb": "planejar",
       "tense": "presente",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Isabela e eu {blank} a viagem de férias na [praia].",
+      "sentence": "Isabela e eu {blank} a viagem de [férias] para a praia.",
       "verb": "planejar",
       "tense": "presente",
       "answers": [

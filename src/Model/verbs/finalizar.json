@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu pai {blank} a reforma da [casa] agora.",
+      "sentence": "Meu pai {blank} a [reforma] da casa este mês.",
       "verb": "finalizar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as [discussões|discussão] na [reunião] anterior.",
+      "sentence": "Nós {blank} as [discussões|discussão] na última reunião.",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Isabela e Juliana {blank} o [evento] com sucesso.",
+      "sentence": "Isabela e Juliana {blank} a decoração do [salão] amanhã.",
       "verb": "finalizar",
       "tense": "futuro",
       "answers": [

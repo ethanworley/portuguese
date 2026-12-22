@@ -20,7 +20,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} muito [feliz] com a [surpresa].",
+      "sentence": "Ela {blank} doente a [semana] toda.",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A Juliana {blank} preocupada com o [exame].",
+      "sentence": "A Juliana {blank} na Bahia nas [férias].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Pedro e Clara {blank} brincando no [parque].",
+      "sentence": "Pedro e Clara {blank} na [praia] no feriado.",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre tão [gentil] com os outros.",
+      "sentence": "Você {blank} muito [elegante] hoje!",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -218,7 +218,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} muito [feliz] com a nova promoção.",
+      "sentence": "Eu {blank} de volta antes do [jantar].",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "ele"
     },
     {
-      "sentence": "José {blank} preocupado com a [prova] na quarta-feira.",
+      "sentence": "José {blank} de [plantão] no hospital na quarta-feira.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [

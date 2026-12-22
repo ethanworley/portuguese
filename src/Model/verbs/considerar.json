@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a possibilidade de viagem à [Europa].",
+      "sentence": "Nós {blank} a [possibilidade] de viajar para a [Europa|europa].",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a importância de trabalhar em [equipe].",
+      "sentence": "Vocês {blank} a [opinião] dos [clientes|cliente]?",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as regras do [jogo] antes de começar.",
+      "sentence": "Vocês {blank} o Rio a [cidade] mais bonita do Brasil?",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} os pros e contras dessa [decisão].",
+      "sentence": "Eu e você {blank} os prós e contras dessa [decisão].",
       "verb": "considerar",
       "tense": "presente",
       "answers": [

@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Nós {blank} nossa [apresentação] antes de apresentá-la.",
+      "sentence": "Nós {blank} nossa [apresentação] antes da reunião.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as regras do [jogo] corretamente.",
+      "sentence": "Vocês {blank} a lista de [convidados|convidado]?",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -200,7 +200,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e o Pedro {blank} as [mudanças|mudança] no [documento] na próxima versão.",
+      "sentence": "Eu e o Pedro {blank} as mudanças no [documento] antes de enviar.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [

@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os [arquivos|arquivo] na próxima [reunião].",
+      "sentence": "Nós {blank} os [arquivos|arquivo] do [escritório] na sexta.",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -266,7 +266,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} os detalhes do [evento].",
+      "sentence": "Eles {blank} as mesas para o [evento].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [

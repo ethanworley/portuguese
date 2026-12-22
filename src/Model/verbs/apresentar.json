@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} as soluções na [conferência] recente.",
+      "sentence": "Eles {blank} as [soluções|solução] na última [conferência].",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [

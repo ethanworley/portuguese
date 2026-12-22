@@ -2,7 +2,7 @@
   "verb": "dar",
   "problems": [
     {
-      "sentence": "Eu {blank} um [presente] para o [aniversário] da Maria.",
+      "sentence": "Eu sempre {blank} livros de [presente] de aniversário.",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vinícius e Laura {blank} muitos elogios ao seu [trabalho].",
+      "sentence": "Vinícius e Laura {blank} aulas de [violão] aos sábados.",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ajuda aos nossos vizinhos na [mudança].",
+      "sentence": "Nós {blank} uma mão aos [vizinhos|vizinho] na mudança.",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} uma ótima apresentação na [conferência].",
+      "sentence": "Carlos {blank} uma ótima [palestra] na conferência.",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} a [oportunidade] de trabalhar no novo projeto.",
+      "sentence": "Ela {blank} ao estagiário a [oportunidade] de trabalhar no novo projeto.",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a [prioridade] aos [projetos|projeto] mais importantes em breve.",
+      "sentence": "Eles {blank} [prioridade] aos projetos mais importantes.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [

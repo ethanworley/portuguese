@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a [situação] diplomática ontem.",
+      "sentence": "Ela {blank} o problema com o [banco] ontem.",
       "verb": "resolver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Júlia e eu {blank} o [desafio] juntas.",
+      "sentence": "Júlia e eu {blank} o [quebra-cabeça] em uma hora.",
       "verb": "resolver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Carolina e eu {blank} as [questões|questão] do [projeto] juntas.",
+      "sentence": "Carolina e eu {blank} as [questões|questão] do projeto por telefone.",
       "verb": "resolver",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a [situação] complicada de forma legal.",
+      "sentence": "Vocês {blank} tudo com muita [paciência].",
       "verb": "resolver",
       "tense": "presente",
       "answers": [

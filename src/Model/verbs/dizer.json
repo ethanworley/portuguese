@@ -22,7 +22,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} a [resposta] correta na próxima [prova].",
+      "sentence": "Ela {blank} a [resposta] se você perguntar.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Bruno {blank} a [mensagem] assim que puder.",
+      "sentence": "Bruno {blank} aos [pais] que vai morar sozinho.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as [instruções|instrução] claramente.",
+      "sentence": "Nós sempre {blank} obrigado ao [garçom].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Carolina {blank} suas [opiniões|opinião] sobre o [assunto].",
+      "sentence": "Você e Carolina sempre {blank} o que pensam sobre o [assunto].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [

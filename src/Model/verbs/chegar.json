@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} até a [escola] juntos ontem.",
+      "sentence": "Eles {blank} à [escola] juntos ontem.",
       "verb": "chegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -190,7 +190,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A turma {blank} ao [museu] no próximo mês.",
+      "sentence": "A [turma] {blank} ao [museu] às dez da manhã.",
       "verb": "chegar",
       "tense": "futuro",
       "answers": [
@@ -230,7 +230,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} à festa no [sábado].",
+      "sentence": "Eu {blank} de [viagem] no sábado.",
       "verb": "chegar",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Rafaela e eu {blank} sempre no mesmo [momento].",
+      "sentence": "Rafaela e eu {blank} ao [escritório] sempre no mesmo [horário].",
       "verb": "chegar",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} [felizes|feliz] na escola.",
+      "sentence": "Vocês {blank} muito [cedo] à escola.",
       "verb": "chegar",
       "tense": "presente",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Laura e Miguel {blank} atrasados no [horário] de pico.",
+      "sentence": "Laura e Miguel sempre {blank} atrasados por causa do [trânsito].",
       "verb": "chegar",
       "tense": "presente",
       "answers": [

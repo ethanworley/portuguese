@@ -919,13 +919,6 @@
         "description": "A person with whom one has a bond of mutual affection; companion, comrade."
       }
     },
-    "amizade": {
-      "description": "Relação entre amigos.",
-      "en": {
-        "translation": "friendship",
-        "description": "The relationship between friends."
-      }
-    },
     "andar de baixo": {
       "description": "O piso abaixo do atual.",
       "en": {
@@ -952,6 +945,13 @@
       "en": {
         "translation": "year",
         "description": "A period of twelve months used to measure time; corresponds to the time it takes Earth to orbit the Sun."
+      }
+    },
+    "antigo": {
+      "description": "Velho; que existe há muito tempo.",
+      "en": {
+        "translation": "old; former",
+        "description": "Old, or from a long time ago."
       }
     },
     "ao redor": {
@@ -987,13 +987,6 @@
       "en": {
         "translation": "presentation",
         "description": "An exposition of a topic or work for an audience."
-      }
-    },
-    "apreço": {
-      "description": "Estima ou valorização.",
-      "en": {
-        "translation": "appreciation",
-        "description": "Esteem or high regard."
       }
     },
     "aqui": {
@@ -1206,6 +1199,13 @@
         "description": "A place where books and other reading or reference materials are collected and stored for use."
       }
     },
+    "bondinho": {
+      "description": "Cabine pendurada em cabos que sobe morros.",
+      "en": {
+        "translation": "cable car",
+        "description": "A cabin hanging from cables that goes up hills."
+      }
+    },
     "bonsai": {
       "description": "Árvore ou arbusto miniaturizado cultivado em vaso, seguindo técnicas especiais de poda e modelagem.",
       "en": {
@@ -1225,13 +1225,6 @@
       "en": {
         "translation": "Brazil",
         "description": "Country located in South America, known for its cultural and natural diversity."
-      }
-    },
-    "brilhante": {
-      "description": "Que brilha; muito bom.",
-      "en": {
-        "translation": "bright / brilliant",
-        "description": "Shining; excellent."
       }
     },
     "brinquedo": {
@@ -1325,6 +1318,13 @@
         "description": "A set of organized actions with a specific goal, usually over a certain period."
       }
     },
+    "campeonato": {
+      "description": "Competição com vários jogos para decidir um campeão.",
+      "en": {
+        "translation": "championship; league",
+        "description": "A competition of many games to decide a champion."
+      }
+    },
     "cancelado": {
       "description": "Que não vai mais acontecer.",
       "en": {
@@ -1346,11 +1346,32 @@
         "description": "A section of a book or document that covers a specific subject."
       }
     },
+    "cardápio": {
+      "description": "Lista de pratos de um restaurante.",
+      "en": {
+        "translation": "menu",
+        "description": "The list of dishes at a restaurant."
+      }
+    },
+    "cargo": {
+      "description": "Posição ou função num emprego.",
+      "en": {
+        "translation": "position; role",
+        "description": "A job title or position."
+      }
+    },
     "carinho": {
       "description": "Sentimento de afeto ou ternura demonstrado através de ações ou palavras gentis.",
       "en": {
         "translation": "affection",
         "description": "A feeling of fondness or tenderness demonstrated through kind actions or words."
+      }
+    },
+    "carnaval": {
+      "description": "A grande festa popular antes da Quaresma.",
+      "en": {
+        "translation": "Carnival",
+        "description": "The big street festival before Lent."
       }
     },
     "carro": {
@@ -1393,13 +1414,6 @@
       "en": {
         "translation": "to celebrate",
         "description": "To commemorate something."
-      }
-    },
-    "celebração": {
-      "description": "Comemoração de algo importante.",
-      "en": {
-        "translation": "celebration",
-        "description": "A commemoration of something important."
       }
     },
     "celular": {
@@ -1500,18 +1514,18 @@
         "description": "A person who purchases products or services; customer."
       }
     },
+    "clube": {
+      "description": "Associação de pessoas com um interesse em comum, ou o lugar onde se reúnem.",
+      "en": {
+        "translation": "club",
+        "description": "An association of people with a shared interest, or its premises."
+      }
+    },
     "clássico": {
       "description": "Obra conhecida e admirada há muito tempo.",
       "en": {
         "translation": "classic",
         "description": "A long-known and admired work."
-      }
-    },
-    "colaboração": {
-      "description": "Trabalho feito em conjunto.",
-      "en": {
-        "translation": "collaboration",
-        "description": "Work done together."
       }
     },
     "colega": {
@@ -1568,13 +1582,6 @@
       "en": {
         "translation": "food",
         "description": "Substance consumed for nutrition and sustenance."
-      }
-    },
-    "compaixão": {
-      "description": "Sentimento de pena e vontade de ajudar.",
-      "en": {
-        "translation": "compassion",
-        "description": "A feeling of sympathy and desire to help."
       }
     },
     "competição": {
@@ -1654,13 +1661,6 @@
         "description": "A competition or selection among candidates for a prize, position, or recognition."
       }
     },
-    "conexão": {
-      "description": "Ligação entre pessoas ou coisas.",
-      "en": {
-        "translation": "connection",
-        "description": "A link between people or things."
-      }
-    },
     "conferência": {
       "description": "Reunião formal para discussão ou apresentação sobre um tema específico; congresso.",
       "en": {
@@ -1687,13 +1687,6 @@
       "en": {
         "translation": "get-together",
         "description": "A festive gathering of friends or colleagues."
-      }
-    },
-    "conhecimento": {
-      "description": "Aquilo que se sabe.",
-      "en": {
-        "translation": "knowledge",
-        "description": "What one knows."
       }
     },
     "conselho": {
@@ -1759,6 +1752,13 @@
         "description": "A container for drinking."
       }
     },
+    "coral": {
+      "description": "Grupo de pessoas que cantam juntas.",
+      "en": {
+        "translation": "choir",
+        "description": "A group of people who sing together."
+      }
+    },
     "corrida": {
       "description": "Ato de correr; competição de velocidade.",
       "en": {
@@ -1792,6 +1792,13 @@
       "en": {
         "translation": "criticism",
         "description": "Expression of judgment or analysis about something or someone, pointing out positive and negative aspects."
+      }
+    },
+    "culinária": {
+      "description": "A arte de cozinhar.",
+      "en": {
+        "translation": "cooking; cuisine",
+        "description": "The art or practice of cooking."
       }
     },
     "cultura": {
@@ -1885,6 +1892,13 @@
         "description": "A task or situation that requires special effort or skill to accomplish; something that represents a difficulty to be overcome."
       }
     },
+    "desconto": {
+      "description": "Redução no preço.",
+      "en": {
+        "translation": "discount",
+        "description": "A reduction in price."
+      }
+    },
     "desempenho": {
       "description": "Modo como alguém realiza algo.",
       "en": {
@@ -1955,13 +1969,6 @@
         "description": "Something that makes a task hard to do."
       }
     },
-    "difícil": {
-      "description": "Que exige muito esforço.",
-      "en": {
-        "translation": "difficult",
-        "description": "Requiring a lot of effort."
-      }
-    },
     "dinheiro": {
       "description": "Moedas e notas usadas para pagar.",
       "en": {
@@ -1995,13 +2002,6 @@
       "en": {
         "translation": "discussion / argument",
         "description": "A conversation about a topic; also a quarrel."
-      }
-    },
-    "disposição": {
-      "description": "Energia e vontade para fazer algo.",
-      "en": {
-        "translation": "energy / mood",
-        "description": "Energy and willingness to do something."
       }
     },
     "disposto": {
@@ -2102,6 +2102,13 @@
         "description": "Doing something well without waste."
       }
     },
+    "elegante": {
+      "description": "Bem vestido, com estilo.",
+      "en": {
+        "translation": "elegant; smart",
+        "description": "Well dressed, stylish."
+      }
+    },
     "elevador": {
       "description": "Cabine que transporta pessoas entre andares.",
       "en": {
@@ -2186,6 +2193,20 @@
         "description": "Strength or drive to act."
       }
     },
+    "enfermeiro": {
+      "description": "Profissional que cuida de pacientes.",
+      "en": {
+        "translation": "nurse",
+        "description": "A professional who looks after patients."
+      }
+    },
+    "engarrafamento": {
+      "description": "Trânsito parado, com muitos carros na rua.",
+      "en": {
+        "translation": "traffic jam",
+        "description": "Traffic that is stuck, with lots of cars on the road."
+      }
+    },
     "engenharia": {
       "description": "Aplicação de conhecimentos científicos e técnicos para o desenvolvimento de soluções em projetos e construções.",
       "en": {
@@ -2263,6 +2284,13 @@
         "description": "A group of people who work together towards a common goal; team."
       }
     },
+    "errar": {
+      "description": "Cometer um erro; enganar-se.",
+      "en": {
+        "translation": "to make a mistake",
+        "description": "To get something wrong."
+      }
+    },
     "erro": {
       "description": "Ação ou resposta incorreta.",
       "en": {
@@ -2326,13 +2354,6 @@
         "description": "That which distinguishes itself from others; singular, particular."
       }
     },
-    "esperança": {
-      "description": "Sentimento de que algo bom vai acontecer.",
-      "en": {
-        "translation": "hope",
-        "description": "The feeling that something good will happen."
-      }
-    },
     "esperar": {
       "description": "Aguardar; ter esperança.",
       "en": {
@@ -2387,6 +2408,13 @@
       "en": {
         "translation": "study",
         "description": "The activity of learning or researching a subject; the act of studying."
+      }
+    },
+    "estádio": {
+      "description": "Lugar grande para jogos e competições, com arquibancadas.",
+      "en": {
+        "translation": "stadium",
+        "description": "A large venue for sports with stands for spectators."
       }
     },
     "etapa": {
@@ -2522,6 +2550,13 @@
         "description": "A stage of a process."
       }
     },
+    "fazenda": {
+      "description": "Grande propriedade rural.",
+      "en": {
+        "translation": "farm; ranch",
+        "description": "A large rural property."
+      }
+    },
     "feedback": {
       "description": "Opinião sobre um trabalho, para ajudar a melhorá-lo.",
       "en": {
@@ -2641,13 +2676,6 @@
         "description": "The language spoken in France."
       }
     },
-    "frase": {
-      "description": "Conjunto de palavras com sentido completo.",
-      "en": {
-        "translation": "sentence / phrase",
-        "description": "A group of words with a complete meaning."
-      }
-    },
     "frequentemente": {
       "description": "De modo frequente; com regularidade; muitas vezes.",
       "en": {
@@ -2704,6 +2732,13 @@
         "description": "A period of rest or leisure, typically without work-related activities."
       }
     },
+    "garçom": {
+      "description": "Pessoa que serve as mesas num restaurante.",
+      "en": {
+        "translation": "waiter",
+        "description": "A person who serves tables in a restaurant."
+      }
+    },
     "gato": {
       "description": "Animal doméstico que mia.",
       "en": {
@@ -2716,13 +2751,6 @@
       "en": {
         "translation": "refrigerator",
         "description": "An appliance that keeps food cold."
-      }
-    },
-    "gentil": {
-      "description": "Educado e atencioso.",
-      "en": {
-        "translation": "kind",
-        "description": "Polite and considerate."
       }
     },
     "governo": {
@@ -2767,11 +2795,11 @@
         "description": "A set of people gathered for a common purpose."
       }
     },
-    "habilidade": {
-      "description": "Capacidade de fazer algo bem.",
+    "guarda-chuva": {
+      "description": "Objeto que se abre para proteger da chuva.",
       "en": {
-        "translation": "skill",
-        "description": "The ability to do something well."
+        "translation": "umbrella",
+        "description": "Something you open to keep off the rain."
       }
     },
     "harmonia": {
@@ -2786,6 +2814,13 @@
       "en": {
         "translation": "history / story",
         "description": "The study of past events; also a tale."
+      }
+    },
+    "histórico": {
+      "description": "Que tem importância na história; antigo e preservado.",
+      "en": {
+        "translation": "historic",
+        "description": "Important in history; old and preserved."
       }
     },
     "hoje": {
@@ -2809,6 +2844,13 @@
         "description": "A period of sixty minutes; a time of day."
       }
     },
+    "horta": {
+      "description": "Terreno onde se plantam verduras e legumes.",
+      "en": {
+        "translation": "vegetable garden",
+        "description": "A plot where vegetables are grown."
+      }
+    },
     "horário": {
       "description": "Hora marcada para algo acontecer.",
       "en": {
@@ -2823,18 +2865,18 @@
         "description": "Establishment that provides temporary lodging to travelers for payment."
       }
     },
+    "idade": {
+      "description": "Quantos anos uma pessoa tem.",
+      "en": {
+        "translation": "age",
+        "description": "How old someone is."
+      }
+    },
     "ideia": {
       "description": "Conceito ou plano gerado pela mente.",
       "en": {
         "translation": "idea",
         "description": "A concept or plan generated by the mind."
-      }
-    },
-    "idioma": {
-      "description": "Língua de um povo.",
-      "en": {
-        "translation": "language",
-        "description": "The tongue of a people."
       }
     },
     "impasse": {
@@ -2858,13 +2900,6 @@
         "description": "An amount that must be paid to the government."
       }
     },
-    "incrível": {
-      "description": "Extraordinário, impressionante.",
-      "en": {
-        "translation": "incredible",
-        "description": "Extraordinary, impressive."
-      }
-    },
     "inesquecível": {
       "description": "Que não se esquece.",
       "en": {
@@ -2877,13 +2912,6 @@
       "en": {
         "translation": "childish",
         "description": "Related to children or childhood; characteristic of a child."
-      }
-    },
-    "informado": {
-      "description": "Que tem conhecimento sobre algo.",
-      "en": {
-        "translation": "informed",
-        "description": "Having knowledge about something."
       }
     },
     "informação": {
@@ -2905,13 +2933,6 @@
       "en": {
         "translation": "initiative",
         "description": "An action or project someone starts."
-      }
-    },
-    "inovador": {
-      "description": "Que traz algo novo.",
-      "en": {
-        "translation": "innovative",
-        "description": "Bringing something new."
       }
     },
     "inscrição": {
@@ -2947,6 +2968,13 @@
       "en": {
         "translation": "interest",
         "description": "The desire to know or take part."
+      }
+    },
+    "interior": {
+      "description": "As cidades fora das capitais e longe do litoral.",
+      "en": {
+        "translation": "the countryside; inland",
+        "description": "Towns away from the state capital and the coast."
       }
     },
     "inverno": {
@@ -3026,11 +3054,25 @@
         "description": "A recreational or sports activity with specific rules."
       }
     },
+    "jornal": {
+      "description": "Publicação diária de notícias.",
+      "en": {
+        "translation": "newspaper",
+        "description": "A daily publication with the news."
+      }
+    },
     "juiz": {
       "description": "Pessoa que decide casos em um tribunal.",
       "en": {
         "translation": "judge",
         "description": "A person who decides cases in a court."
+      }
+    },
+    "karaokê": {
+      "description": "Diversão de cantar acompanhando uma música gravada.",
+      "en": {
+        "translation": "karaoke",
+        "description": "Singing along to recorded music for fun."
       }
     },
     "lago": {
@@ -3068,6 +3110,13 @@
         "description": "A white drink produced by cows and other animals."
       }
     },
+    "leitura": {
+      "description": "O ato de ler.",
+      "en": {
+        "translation": "reading",
+        "description": "The act of reading."
+      }
+    },
     "lençol": {
       "description": "Pano que cobre o colchão.",
       "en": {
@@ -3094,6 +3143,13 @@
       "en": {
         "translation": "list",
         "description": "A relation of items, people, or tasks organized in order."
+      }
+    },
+    "litoral": {
+      "description": "A faixa de terra junto ao mar.",
+      "en": {
+        "translation": "coast",
+        "description": "The land along the sea."
       }
     },
     "livro": {
@@ -3138,6 +3194,13 @@
         "description": "A system of communication used by a group or country."
       }
     },
+    "madrugada": {
+      "description": "O período entre a meia-noite e o amanhecer.",
+      "en": {
+        "translation": "small hours; early morning",
+        "description": "The time between midnight and dawn."
+      }
+    },
     "mala": {
       "description": "Bolsa grande para levar roupas em viagens.",
       "en": {
@@ -3178,6 +3241,13 @@
       "en": {
         "translation": "marathon",
         "description": "A long-distance race of about 42 km."
+      }
+    },
+    "marmita": {
+      "description": "Recipiente com comida pronta para levar e comer fora de casa.",
+      "en": {
+        "translation": "lunchbox; packed meal",
+        "description": "A container of home-cooked food to eat elsewhere."
       }
     },
     "matemática": {
@@ -3341,6 +3411,13 @@
         "description": "The art of combining sounds in a harmonious and expressive manner."
       }
     },
+    "músico": {
+      "description": "Pessoa que toca ou compõe música.",
+      "en": {
+        "translation": "musician",
+        "description": "A person who plays or writes music."
+      }
+    },
     "na hora certa": {
       "description": "No momento combinado ou adequado.",
       "en": {
@@ -3353,6 +3430,13 @@
       "en": {
         "translation": "boyfriend / girlfriend",
         "description": "A person one is romantically dating."
+      }
+    },
+    "natação": {
+      "description": "O esporte de nadar.",
+      "en": {
+        "translation": "swimming",
+        "description": "The sport of swimming."
       }
     },
     "natureza": {
@@ -3409,13 +3493,6 @@
       "en": {
         "translation": "goal",
         "description": "A target or purpose one aims to achieve."
-      }
-    },
-    "objeto": {
-      "description": "Coisa material.",
-      "en": {
-        "translation": "object",
-        "description": "A material thing."
       }
     },
     "obra": {
@@ -3488,6 +3565,13 @@
         "description": "Satisfaction with an achievement."
       }
     },
+    "orçamento": {
+      "description": "Cálculo do dinheiro que se vai gastar ou receber.",
+      "en": {
+        "translation": "budget; estimate",
+        "description": "A plan of how much money will be spent, or a price quote."
+      }
+    },
     "paciência": {
       "description": "Capacidade de suportar dificuldades com calma e perseverança.",
       "en": {
@@ -3500,6 +3584,13 @@
       "en": {
         "translation": "package",
         "description": "A parcel or box sent to someone."
+      }
+    },
+    "padaria": {
+      "description": "Loja onde se faz e se vende pão.",
+      "en": {
+        "translation": "bakery",
+        "description": "A shop that makes and sells bread."
       }
     },
     "pais": {
@@ -3521,6 +3612,13 @@
       "en": {
         "translation": "talk / lecture",
         "description": "An oral presentation on a topic."
+      }
+    },
+    "panela": {
+      "description": "Recipiente de metal para cozinhar.",
+      "en": {
+        "translation": "pot; pan",
+        "description": "A metal container for cooking."
       }
     },
     "papel": {
@@ -3712,6 +3810,13 @@
         "description": "A tank of water for swimming."
       }
     },
+    "pista": {
+      "description": "Área preparada para dançar, correr ou pousar.",
+      "en": {
+        "translation": "dance floor; track",
+        "description": "An area set aside for dancing, racing or landing."
+      }
+    },
     "pista de atletismo": {
       "description": "Pista oval usada para corridas.",
       "en": {
@@ -3747,6 +3852,13 @@
         "description": "An area cultivated with agricultural plants; agricultural field."
       }
     },
+    "plantão": {
+      "description": "Turno de trabalho fora do horário normal, comum em hospitais.",
+      "en": {
+        "translation": "on-call shift",
+        "description": "A work shift outside normal hours, common in hospitals."
+      }
+    },
     "plataforma": {
       "description": "Sistema ou site online; também a área de embarque de trens.",
       "en": {
@@ -3759,6 +3871,20 @@
       "en": {
         "translation": "plastic",
         "description": "A synthetic, moldable material."
+      }
+    },
+    "podcast": {
+      "description": "Programa de áudio publicado na internet.",
+      "en": {
+        "translation": "podcast",
+        "description": "An audio show published online."
+      }
+    },
+    "poema": {
+      "description": "Texto escrito em versos.",
+      "en": {
+        "translation": "poem",
+        "description": "A piece of writing in verse."
       }
     },
     "política": {
@@ -3957,6 +4083,13 @@
         "description": "A detailed plan to carry out or develop something."
       }
     },
+    "promoção": {
+      "description": "Venda com preço reduzido; também, subida de cargo no trabalho.",
+      "en": {
+        "translation": "sale; promotion",
+        "description": "A discounted offer, or a move up to a higher job."
+      }
+    },
     "pronto": {
       "description": "Preparado para algo.",
       "en": {
@@ -3992,25 +4125,11 @@
         "description": "A written or oral assessment to measure a student's knowledge."
       }
     },
-    "prática": {
-      "description": "Ato de fazer algo com regularidade.",
-      "en": {
-        "translation": "practice",
-        "description": "The act of doing something regularly."
-      }
-    },
     "prédio": {
       "description": "Construção com vários andares.",
       "en": {
         "translation": "building",
         "description": "A structure with several floors."
-      }
-    },
-    "próximo": {
-      "description": "Perto; íntimo.",
-      "en": {
-        "translation": "close",
-        "description": "Near; intimate."
       }
     },
     "pudim": {
@@ -4069,6 +4188,13 @@
         "description": "The room where you sleep."
       }
     },
+    "quebra-cabeça": {
+      "description": "Jogo de montar peças para formar uma imagem; também, um problema difícil.",
+      "en": {
+        "translation": "jigsaw puzzle; puzzle",
+        "description": "A game of fitting pieces into a picture, or a hard problem."
+      }
+    },
     "questão": {
       "description": "Assunto a ser resolvido; pergunta.",
       "en": {
@@ -4095,6 +4221,13 @@
       "en": {
         "translation": "anger",
         "description": "A feeling of strong irritation."
+      }
+    },
+    "razão": {
+      "description": "O fato de estar certo; também, motivo.",
+      "en": {
+        "translation": "being right; reason",
+        "description": "Being right about something; also, a reason."
       }
     },
     "recado": {
@@ -4286,11 +4419,18 @@
         "description": "Moving with speed; quick, agile."
       }
     },
-    "sabedoria": {
-      "description": "Qualidade de quem possui conhecimento profundo, discernimento e bom senso; sapiência.",
+    "réveillon": {
+      "description": "A festa da noite de 31 de dezembro.",
       "en": {
-        "translation": "wisdom",
-        "description": "The quality of having deep knowledge, discernment, and good judgment; sagacity."
+        "translation": "New Year's Eve",
+        "description": "The celebration on the night of December 31."
+      }
+    },
+    "saguão": {
+      "description": "Sala de entrada de um hotel ou prédio.",
+      "en": {
+        "translation": "lobby",
+        "description": "The entrance hall of a hotel or building."
       }
     },
     "sala": {
@@ -4305,6 +4445,13 @@
       "en": {
         "translation": "salad",
         "description": "A cold dish of greens and vegetables."
+      }
+    },
+    "salão": {
+      "description": "Sala grande para festas e eventos.",
+      "en": {
+        "translation": "hall; function room",
+        "description": "A large room for parties and events."
       }
     },
     "sapato": {
@@ -4333,13 +4480,6 @@
       "en": {
         "translation": "health",
         "description": "The state of well-being of body and mind."
-      }
-    },
-    "saúde mental": {
-      "description": "Bem-estar emocional e psicológico.",
-      "en": {
-        "translation": "mental health",
-        "description": "Emotional and psychological well-being."
       }
     },
     "segunda-feira": {
@@ -4384,13 +4524,6 @@
         "description": "A six-month period; half of an academic or calendar year."
       }
     },
-    "sempre": {
-      "description": "Em todas as ocasiões; o tempo todo.",
-      "en": {
-        "translation": "always",
-        "description": "On every occasion; all the time."
-      }
-    },
     "senso de humor": {
       "description": "Capacidade de achar graça e fazer rir.",
       "en": {
@@ -4403,6 +4536,13 @@
       "en": {
         "translation": "feeling",
         "description": "An emotion someone feels."
+      }
+    },
+    "serra": {
+      "description": "Cadeia de montanhas.",
+      "en": {
+        "translation": "mountain range; the hills",
+        "description": "A range of mountains."
       }
     },
     "sexta-feira": {
@@ -4424,6 +4564,13 @@
       "en": {
         "translation": "show",
         "description": "A performance or artistic presentation conducted for an audience."
+      }
+    },
+    "sinceridade": {
+      "description": "Qualidade de quem fala a verdade.",
+      "en": {
+        "translation": "sincerity; honesty",
+        "description": "The quality of saying what you really think."
       }
     },
     "sino": {
@@ -4466,6 +4613,13 @@
       "en": {
         "translation": "sofa",
         "description": "A padded piece of furniture for sitting, usually used in the living room."
+      }
+    },
+    "sogra": {
+      "description": "A mãe do marido ou da esposa.",
+      "en": {
+        "translation": "mother-in-law",
+        "description": "Your spouse's mother."
       }
     },
     "solo": {
@@ -4524,6 +4678,13 @@
         "description": "Something unexpected that causes astonishment or admiration; event or action that surprises."
       }
     },
+    "suspense": {
+      "description": "Gênero de histórias que deixam o leitor ansioso pelo que vai acontecer.",
+      "en": {
+        "translation": "thriller; suspense",
+        "description": "A genre that keeps you anxious about what happens next."
+      }
+    },
     "sustentabilidade": {
       "description": "Uso de recursos sem prejudicar o futuro.",
       "en": {
@@ -4557,6 +4718,13 @@
       "en": {
         "translation": "series / show",
         "description": "A TV program divided into episodes."
+      }
+    },
+    "sítio": {
+      "description": "Pequena propriedade no campo.",
+      "en": {
+        "translation": "small farm; country place",
+        "description": "A small property in the countryside."
       }
     },
     "tapete": {
@@ -4655,6 +4823,13 @@
       "en": {
         "translation": "team",
         "description": "A group of people who work together to achieve a common goal; team."
+      }
+    },
+    "tontura": {
+      "description": "Sensação de que tudo está girando.",
+      "en": {
+        "translation": "dizziness",
+        "description": "The feeling that everything is spinning."
       }
     },
     "topo": {
@@ -4783,6 +4958,13 @@
         "description": "Without meat."
       }
     },
+    "veleiro": {
+      "description": "Barco movido a vela.",
+      "en": {
+        "translation": "sailboat",
+        "description": "A boat driven by sails."
+      }
+    },
     "verdade": {
       "description": "Conformidade com o real ou o que é correto.",
       "en": {
@@ -4867,6 +5049,13 @@
         "description": "The act of winning."
       }
     },
+    "vizinho": {
+      "description": "Pessoa que mora perto ou ao lado.",
+      "en": {
+        "translation": "neighbor",
+        "description": "A person who lives nearby or next door."
+      }
+    },
     "voluntariado": {
       "description": "Trabalho feito sem pagamento para ajudar outros.",
       "en": {
@@ -4893,6 +5082,13 @@
       "en": {
         "translation": "zeal",
         "description": "Great care or extreme dedication when performing a task; diligence."
+      }
+    },
+    "zoológico": {
+      "description": "Parque onde animais ficam expostos ao público.",
+      "en": {
+        "translation": "zoo",
+        "description": "A park where animals are kept for the public to see."
       }
     },
     "álbum": {

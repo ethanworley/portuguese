@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} [felizes|feliz] com as nossas conquistas.",
+      "sentence": "Nós {blank} bem com pouco [dinheiro].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e você {blank} [momentos|momento] [incríveis|incrível].",
+      "sentence": "Ela e você {blank} viajando a [trabalho].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Rafaela e eu {blank} a mesma [situação] durante a festa.",
+      "sentence": "Rafaela e eu {blank} dois anos em Portugal quando éramos [crianças|criança].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} muitas emoções em seus [treinos|treino].",
+      "sentence": "Vocês {blank} muitas emoções na final do [campeonato].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Beatriz {blank} suas [férias] mais legais este ano.",
+      "sentence": "Beatriz {blank} as melhores [férias] da vida dela este ano.",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} um [futuro] [brilhante] pela frente.",
+      "sentence": "Vocês {blank} anos incríveis na [faculdade].",
       "verb": "viver",
       "tense": "futuro",
       "answers": [

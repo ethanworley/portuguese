@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} muito [rápido] na última [caminhada].",
+      "sentence": "Eu {blank} cinco quilômetros na [trilha] no sábado.",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -130,7 +130,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na corrida da [semana] que vem.",
+      "sentence": "Nós {blank} juntos na [caminhada] beneficente da semana que vem.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -150,7 +150,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} para a [cidade] na próxima [quinta-feira].",
+      "sentence": "Eles {blank} até o [centro] na próxima quinta-feira.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [

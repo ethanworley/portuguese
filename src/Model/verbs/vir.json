@@ -110,7 +110,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} ao [mercado] ontem à tarde.",
+      "sentence": "Eu {blank} a pé até aqui [ontem] à tarde.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [

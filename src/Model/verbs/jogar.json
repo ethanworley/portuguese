@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} um [jogo] amistoso contra os vizinhos.",
+      "sentence": "Nós {blank} uma partida amistosa contra o [time] do bairro.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -218,7 +218,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} um [jogo] importante no próximo fim de semana.",
+      "sentence": "Nós {blank} uma partida importante no próximo fim de [semana].",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [

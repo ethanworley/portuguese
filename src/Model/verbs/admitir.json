@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} sua [participação] no [projeto].",
+      "sentence": "João {blank} sua [participação] na briga.",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -140,7 +140,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} novas [ideias|ideia] para o projeto em breve.",
+      "sentence": "Vocês {blank} que [erraram|errar] quando virem os [resultados|resultado].",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -150,7 +150,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a [proposta] na próxima reunião.",
+      "sentence": "Eu {blank} a culpa se o [projeto] der errado.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os [desafios|desafio] do novo projeto amanhã.",
+      "sentence": "Você {blank} que eu tinha [razão], mais cedo ou mais tarde.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -200,7 +200,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um novo presidente para a comissão no próximo [mês].",
+      "sentence": "Nós {blank} novos sócios no [clube] no próximo mês.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -266,7 +266,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} que trabalharam duro para o [sucesso].",
+      "sentence": "Eles {blank} que perderam o [prazo].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [

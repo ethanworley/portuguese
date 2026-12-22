@@ -130,7 +130,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} a importância da [reciclagem] no futuro.",
+      "sentence": "Ela {blank} a nadar nas aulas de [verão].",
       "verb": "aprender",
       "tense": "futuro",
       "answers": [
@@ -140,7 +140,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} novas [línguas|língua] durante a viagem seguinte.",
+      "sentence": "Nós {blank} novas [línguas|língua] durante o [intercâmbio].",
       "verb": "aprender",
       "tense": "futuro",
       "answers": [
@@ -180,7 +180,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a importância da [saúde mental] no futuro.",
+      "sentence": "Nós {blank} a fazer pão no [curso] de sábado.",
       "verb": "aprender",
       "tense": "futuro",
       "answers": [
@@ -200,7 +200,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Francisco e eu {blank} a dançar juntos na próxima [festa].",
+      "sentence": "Francisco e eu {blank} a dançar forró nas [aulas|aula] de sexta.",
       "verb": "aprender",
       "tense": "futuro",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Ana {blank} a dançar [balé] agora.",
+      "sentence": "A Ana {blank} [balé] desde os cinco anos.",
       "verb": "aprender",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Clara e Laura {blank} como cozinhar [pratos|prato] novos.",
+      "sentence": "Clara e Laura {blank} a cozinhar pratos novos com a [avó].",
       "verb": "aprender",
       "tense": "presente",
       "answers": [

@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Carolina e Isabela {blank} o projeto para o [professor].",
+      "sentence": "Carolina e Isabela {blank} o [trabalho] na mesa do professor.",
       "verb": "deixar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Gustavo e Aline {blank} sempre as melhores dicas de [viagem].",
+      "sentence": "Gustavo e Aline sempre {blank} o [cachorro] com a avó quando viajam.",
       "verb": "deixar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} seu celular no [carro] na próxima semana.",
+      "sentence": "Ela {blank} o [celular] em casa durante o retiro.",
       "verb": "deixar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} os brinquedos no [parque] amanhã.",
+      "sentence": "Vocês {blank} as bicicletas na garagem do [prédio].",
       "verb": "deixar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Diego e Patrícia {blank} a [tarefa] fácil para a próxima aula.",
+      "sentence": "Diego e Patrícia {blank} os filhos com os [avós] no fim de semana.",
       "verb": "deixar",
       "tense": "futuro",
       "answers": [

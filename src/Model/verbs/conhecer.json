@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Luiz {blank} o novo jeito de trabalhar [amanhã].",
+      "sentence": "Luiz {blank} a [sogra] amanhã.",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Se você for ao [parque], {blank} muitas [crianças|criança] brincando.",
+      "sentence": "Se você for à [festa], {blank} muita gente [interessante].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro e eu {blank} muito sobre a [cultura] local.",
+      "sentence": "Pedro e eu {blank} todos os [bares|bar] do [bairro].",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} os [detalhes|detalhe] do projeto na [reunião] passada.",
+      "sentence": "Eu {blank} o meu [chefe] novo na [reunião] de segunda.",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [

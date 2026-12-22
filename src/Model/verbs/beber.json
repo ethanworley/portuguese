@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Lucas {blank} vinho tinto em seu [jantar].",
+      "sentence": "Lucas {blank} [vinho] tinto no jantar.",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -130,7 +130,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um brinde [especial] na festa.",
+      "sentence": "Nós {blank} champanhe na festa de [réveillon].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} [refrigerante] juntos.",
+      "sentence": "João e eu só {blank} [refrigerante] no fim de semana.",
       "verb": "beber",
       "tense": "presente",
       "answers": [

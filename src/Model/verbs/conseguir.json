@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um novo [emprego] logo mais.",
+      "sentence": "Ela {blank} um novo [emprego] em breve.",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -131,7 +131,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} obter ajuda dos [professores|professor].",
+      "sentence": "Ela {blank} ler um [livro] por semana.",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -149,7 +149,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} alcançar seus [objetivos|objetivo] este ano.",
+      "sentence": "Vocês {blank} [ouvir] o que eu estou falando lá do fundo?",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vitória e eu {blank} compartilhar [ideias|ideia] durante a reunião.",
+      "sentence": "Vitória e eu {blank} um [desconto] no [hotel].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [

@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Letícia {blank} um [pudim] delicioso.",
+      "sentence": "Letícia {blank} [pudim] toda vez que visita a [avó].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Rafael e Juliana {blank} muito bem para a [saúde].",
+      "sentence": "Rafael e Juliana {blank} muito bem, quase sempre [comida] caseira.",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um bolo incrível no [aniversário] de Maria.",
+      "sentence": "Nós {blank} um bolo incrível no [aniversário] da Maria.",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carolina e eu {blank} na mesma mesa no [restaurante].",
+      "sentence": "Carolina e eu {blank} naquele [restaurante] japonês novo.",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu pai {blank} um [doce] que ele adora.",
+      "sentence": "Meu pai {blank} bolo de milho no [café] da manhã.",
       "verb": "comer",
       "tense": "futuro",
       "answers": [

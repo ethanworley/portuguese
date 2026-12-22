@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um novo [emprego] até o próximo mês.",
+      "sentence": "Ela {blank} [sobremesa] depois do jantar, com certeza.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} conhecer mais sobre a [cultura].",
+      "sentence": "Ela e eu {blank} ficar até o fim do [show].",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [

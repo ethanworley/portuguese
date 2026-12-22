@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um [voo] para as férias na semana passada.",
+      "sentence": "Nós {blank} a [data] da viagem na semana passada.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} um [evento] importante com os amigos.",
+      "sentence": "Eu {blank} um [encontro] com os amigos para sexta.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Laura e as amigas {blank} um [show] incrível para o próximo mês.",
+      "sentence": "Laura e as amigas {blank} uma [viagem] para o carnaval.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [

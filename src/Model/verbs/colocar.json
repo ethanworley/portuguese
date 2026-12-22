@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} os [planos|plano] na mesa.",
+      "sentence": "João e eu {blank} as [compras|compra] no armário da [cozinha].",
       "verb": "colocar",
       "tense": "presente",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as novas [regras|regra] na [reunião] de amanhã.",
+      "sentence": "Eles {blank} as novas [regras|regra] no [mural] amanhã.",
       "verb": "colocar",
       "tense": "futuro",
       "answers": [

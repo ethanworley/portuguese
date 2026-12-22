@@ -2,7 +2,7 @@
   "verb": "haver",
   "problems": [
     {
-      "sentence": "{blank} uma festa na casa de Ana no [sábado].",
+      "sentence": "{blank} uma [festa] na casa da Ana no sábado.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "[Amanhã] {blank} uma explicação sobre o projeto.",
+      "sentence": "Amanhã {blank} uma [reunião] sobre o projeto.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "ele"
     },
     {
-      "sentence": "{blank} uma solução para o [problema] até a reunião.",
+      "sentence": "{blank} uma [solução] para o problema, não se preocupe.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "ele"
     },
     {
-      "sentence": "{blank} várias [oportunidades|oportunidade] na [conferência].",
+      "sentence": "{blank} várias [palestras|palestra] interessantes na conferência.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "{blank} uma grande [chance] de vencer.",
+      "sentence": "{blank} um [acidente] na estrada hoje de manhã.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [

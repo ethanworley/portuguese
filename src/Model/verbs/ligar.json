@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} para o trabalho toda [manhã].",
+      "sentence": "Eles {blank} para os [avós] toda manhã.",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Joana {blank} para o Dr. Carlos [sempre].",
+      "sentence": "Joana {blank} para o [médico] sempre que tem dúvidas.",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} quando precisarem de [ajuda].",
+      "sentence": "Vocês {blank} para o [restaurante] para reservar uma mesa?",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} para o [cliente] quando ele [chegou].",
+      "sentence": "Nós {blank} para a [loja] quando o pedido atrasou.",
       "verb": "ligar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Leonardo {blank} para a professora na próxima [aula].",
+      "sentence": "Leonardo {blank} para a [professora|professor] amanhã de manhã.",
       "verb": "ligar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês e eu {blank} para a [empresa] na próxima quinta.",
+      "sentence": "Você e eu {blank} para a [empresa] na próxima quinta.",
       "verb": "ligar",
       "tense": "futuro",
       "answers": [

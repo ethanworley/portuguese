@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} de [carro] todos os meses.",
+      "sentence": "Ele {blank} de [carro] todo ano.",
       "verb": "mudar",
       "tense": "presente",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e a Sofia {blank} de [opinião] na próxima [reunião].",
+      "sentence": "Eu e a Sofia {blank} de [casa] no fim do ano.",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [

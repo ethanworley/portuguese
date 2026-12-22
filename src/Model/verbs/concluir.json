@@ -302,7 +302,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as próximas [etapas|etapa] do [projeto].",
+      "sentence": "Vocês {blank} a [obra] até o fim do mês.",
       "verb": "concluir",
       "tense": "presente",
       "answers": [

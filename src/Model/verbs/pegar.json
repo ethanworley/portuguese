@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um [livro] interessante na [biblioteca].",
+      "sentence": "Ela {blank} livros na [biblioteca] toda semana.",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Sofia e Beatriz {blank} a linha de [metrô] para chegar ao centro.",
+      "sentence": "Sofia e Beatriz {blank} o [metrô] para chegar ao centro.",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o primeiro lugar na [competição].",
+      "sentence": "Nós {blank} um [engarrafamento] enorme na volta da praia.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Francisco {blank} um bom [emprego] depois da [faculdade].",
+      "sentence": "Francisco {blank} o [voo] das seis para Recife.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [

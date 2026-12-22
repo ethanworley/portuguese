@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} as chaves para o [escritório] todas as [manhãs|manhã].",
+      "sentence": "Ana {blank} [jornais|jornal] no bairro todas as manhãs.",
       "verb": "entregar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Bruna e eu {blank} as [receitas|receita] para o [jantar].",
+      "sentence": "Bruna e eu {blank} [marmitas|marmita] para os vizinhos idosos.",
       "verb": "entregar",
       "tense": "presente",
       "answers": [

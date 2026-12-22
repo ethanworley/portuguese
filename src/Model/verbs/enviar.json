@@ -146,7 +146,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} muitos [documentos|documento] por fax sempre.",
+      "sentence": "Eles {blank} muitos [documentos|documento] pelo correio.",
       "verb": "enviar",
       "tense": "presente",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "O diretor {blank} as [instruções|instrução] para o evento na próxima reunião.",
+      "sentence": "O diretor {blank} as [instruções|instrução] do evento antes da próxima reunião.",
       "verb": "enviar",
       "tense": "futuro",
       "answers": [

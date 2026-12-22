@@ -140,7 +140,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a mesa para o [jantar] amanhã.",
+      "sentence": "Vocês {blank} a roupa de [cama] amanhã.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O [professor] {blank} o quadro depois da aula.",
+      "sentence": "O cozinheiro {blank} as [panelas|panela] depois do almoço.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [

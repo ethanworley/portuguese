@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} as dúvidas que surgiram na [aula].",
+      "sentence": "Eles {blank} o [exercício] para quem tinha [dúvidas|dúvida].",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} tudo o que precisávamos saber para o [evento].",
+      "sentence": "Nós {blank} aos [convidados|convidado] como chegar ao evento.",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} sobre a importância da [reciclagem].",
+      "sentence": "Ela e eu {blank} a importância da [reciclagem].",
       "verb": "explicar",
       "tense": "presente",
       "answers": [

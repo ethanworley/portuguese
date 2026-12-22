@@ -2,7 +2,7 @@
   "verb": "perder",
   "problems": [
     {
-      "sentence": "Eu {blank} [frequentemente] a noção de tempo.",
+      "sentence": "Eu {blank} frequentemente a noção do [tempo].",
       "verb": "perder",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [esperança] no futuro.",
+      "sentence": "Nós {blank} muito tempo no [trânsito] todos os dias.",
       "verb": "perder",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o [ônibus] na [manhã] passada.",
+      "sentence": "Ela {blank} o [ônibus] ontem de manhã.",
       "verb": "perder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e o Vinícius {blank} o [livro] que emprestamos.",
+      "sentence": "Eu e o Vinícius {blank} o [livro] que pegamos emprestado.",
       "verb": "perder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eu"
     },
     {
-      "sentence": "A Patrícia {blank} muitos [objetos|objeto] importantes se não tomar cuidado.",
+      "sentence": "A Patrícia {blank} o [celular] de novo se não tomar cuidado.",
       "verb": "perder",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} o [endereço] se não prestar atenção.",
+      "sentence": "Você {blank} a [entrevista] se chegar atrasado.",
       "verb": "perder",
       "tense": "futuro",
       "answers": [

@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Camila e o Carlos {blank} aos [jogos|jogo] de [futebol] no último mês.",
+      "sentence": "A Camila e o Carlos {blank} ao [jogo] de futebol no domingo passado.",
       "verb": "ir",
       "tense": "pretérito perfeito",
       "answers": [

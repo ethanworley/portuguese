@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} trazer os [livros|livro] que pedi.",
+      "sentence": "Eu {blank} trazer os [livros|livro] que você pediu.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Pedro {blank} encontrar com a [equipe] na quinta.",
+      "sentence": "Você e Pedro {blank} encontrar a [equipe] na quinta.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [

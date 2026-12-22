@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} de festas todos os [anos|ano].",
+      "sentence": "Nós {blank} da festa junina da [escola] todos os anos.",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} deste importante [debate].",
+      "sentence": "Eu e você {blank} do [debate] na escola.",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [

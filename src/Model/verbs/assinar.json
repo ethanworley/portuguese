@@ -180,7 +180,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} o novo [projeto] [em breve].",
+      "sentence": "João e eu {blank} o [contrato] do novo projeto em breve.",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -239,7 +239,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} a [petição] para o [juiz].",
+      "sentence": "Eu {blank} a [petição] contra o fechamento da [biblioteca].",
       "verb": "assinar",
       "tense": "presente",
       "answers": [

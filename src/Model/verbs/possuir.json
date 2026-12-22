@@ -82,7 +82,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} novos brinquedos no Natal.",
+      "sentence": "As duas [empresas|empresa] {blank} lojas no [shopping] novo.",
       "verb": "possuir",
       "tense": "futuro",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Gabriel e Larissa {blank} um interesse crescente por ciência na [escola].",
+      "sentence": "Gabriel e Larissa {blank} uma [loja] de roupas no centro.",
       "verb": "possuir",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e o Rodrigo {blank} um bom [entendimento] sobre o [projeto].",
+      "sentence": "Eu e o Rodrigo {blank} um [sítio] no interior.",
       "verb": "possuir",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Fernanda e Joana {blank} muitos [livros|livro] na estante.",
+      "sentence": "Fernanda e Joana {blank} uma [padaria] no centro por muitos anos.",
       "verb": "possuir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} uma horta na escola durante o [semestre].",
+      "sentence": "Meus avós {blank} uma [fazenda] em Minas.",
       "verb": "possuir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} um ótimo [emprego] no ano passado.",
+      "sentence": "Meu irmão {blank} uma moto por pouco [tempo].",
       "verb": "possuir",
       "tense": "pretérito perfeito",
       "answers": [

@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós e vocês {blank} juntos para o [café] da [manhã].",
+      "sentence": "Meu marido e eu {blank} para o [café] da manhã às oito.",
       "verb": "descer",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} no [elevador], mas ele quebrou.",
+      "sentence": "Nós {blank} de [elevador] porque estávamos cansados.",
       "verb": "descer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O [professor] {blank} para a sala de aula antes da aula começar.",
+      "sentence": "O professor {blank} para a sala dos professores no [recreio].",
       "verb": "descer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} as escadas do prédio na próxima [semana].",
+      "sentence": "Nós {blank} de [escada], porque o elevador está em manutenção.",
       "verb": "descer",
       "tense": "futuro",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} para o lobby do [hotel] na [manhã] seguinte.",
+      "sentence": "Eles {blank} para o [saguão] do hotel às sete.",
       "verb": "descer",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ricardo {blank} as [escadas|escada] rapidamente na próxima terça.",
+      "sentence": "Ricardo {blank} para buscar a pizza quando o [entregador] chegar.",
       "verb": "descer",
       "tense": "futuro",
       "answers": [

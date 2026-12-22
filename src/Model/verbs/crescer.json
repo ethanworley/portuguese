@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} bastante em suas [habilidades|habilidade] de [desenho].",
+      "sentence": "Ela {blank} tão rápido que já está mais alta que a [mãe].",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos em conhecimento todos os [dias|dia].",
+      "sentence": "Nós {blank} como [equipe] a cada projeto.",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} como [pessoas|pessoa] a cada [projeto] que fazem.",
+      "sentence": "Eles {blank} muito rápido nessa [idade].",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Sofia {blank} em responsabilidade na [equipe].",
+      "sentence": "A Sofia {blank} a olhos vistos, já não cabe nas [roupas|roupa].",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vinícius e eu {blank} mais [próximos|próximo] ao longo do tempo.",
+      "sentence": "Vinícius e eu {blank} muito com as [críticas|crítica] do chefe.",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Pedro e Laura {blank} [rápido] em altura durante o [verão].",
+      "sentence": "Pedro e Laura {blank} tão rápido que os [sapatos|sapato] não servem mais.",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} em experiência ao longo dos [anos|ano].",
+      "sentence": "Você e eu {blank} juntos como [músicos|músico].",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela sempre {blank} ao [aprender] coisas novas.",
+      "sentence": "A [cidade] {blank} muito a cada ano.",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos no último [ano].",
+      "sentence": "Nós {blank} muito como [equipe] no último ano.",
       "verb": "crescer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Rafaela {blank} em conhecimento ao longo do [curso].",
+      "sentence": "Rafaela {blank} muito [profissionalmente|profissional] na nova empresa.",
       "verb": "crescer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Carlos e eu {blank} muito em nossa [amizade].",
+      "sentence": "Carlos e eu {blank} juntos no [interior].",
       "verb": "crescer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -238,7 +238,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos como [equipe] para melhorar os resultados.",
+      "sentence": "Nós {blank} como [equipe] com o tempo.",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} muito em responsabilidade a [partir] do próximo mês.",
+      "sentence": "Vocês {blank} muito com o novo [cargo].",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Felipe {blank} em [sabedoria] e experiência ao longo do tempo.",
+      "sentence": "Felipe {blank} mais alto que o [irmão] mais velho, com certeza.",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e o Marcos {blank} forte juntos para superar [desafios|desafio].",
+      "sentence": "Eu e o Marcos {blank} junto com a [empresa] nos próximos anos.",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Fernanda e Aline {blank} em número e influência no [mercado].",
+      "sentence": "Fernanda e Aline {blank} muito na nova [empresa].",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} em [conhecimento] após a nova [experiência].",
+      "sentence": "Vocês {blank} muito com o [intercâmbio].",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [

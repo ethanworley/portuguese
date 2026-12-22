@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} em um [time] de [futebol].",
+      "sentence": "Vocês {blank} como [enfermeiros|enfermeiro] no mesmo hospital?",
       "verb": "trabalhar",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos em [equipe] na semana passada.",
+      "sentence": "Nós {blank} até de [madrugada] na semana passada.",
       "verb": "trabalhar",
       "tense": "pretérito perfeito",
       "answers": [

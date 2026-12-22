@@ -110,7 +110,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o barulho antes de sair de [casa].",
+      "sentence": "Eu {blank} o som da TV quando o [bebê] dormiu.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a poluição na [cidade].",
+      "sentence": "Nós {blank} o lixo de casa com a [reciclagem].",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Daniel e eu {blank} a velocidade da [apresentação] do projeto.",
+      "sentence": "Daniel e eu {blank} os gastos com [restaurante].",
       "verb": "diminuir",
       "tense": "futuro",
       "answers": [

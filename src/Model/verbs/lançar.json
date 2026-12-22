@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e o Leonardo {blank} uma [ideia] inovadora no nosso trabalho.",
+      "sentence": "Eu e o Leonardo {blank} um [podcast] sobre futebol.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -131,7 +131,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um [produto] [inovador] agora.",
+      "sentence": "Ela {blank} o novo [produto] na feira de amanhã.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ricardo e a [equipe] {blank} um serviço diferenciado na próxima reunião.",
+      "sentence": "Ricardo e a equipe {blank} o novo serviço na [segunda-feira].",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Minha amiga {blank} um [curso] online agora.",
+      "sentence": "Minha amiga {blank} um curso [online] amanhã.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -230,7 +230,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} um novo [produto] na última [reunião].",
+      "sentence": "Nós {blank} um novo [produto] na feira do mês passado.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu e você {blank} a nova [ideia] na reunião anterior.",
+      "sentence": "Eu e você {blank} a nova [ideia] na última reunião.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [

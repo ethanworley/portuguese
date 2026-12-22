@@ -2,7 +2,7 @@
   "verb": "correr",
   "problems": [
     {
-      "sentence": "Eu {blank} muito [rápido] na corrida.",
+      "sentence": "Eu {blank} muito rápido na [prova] de cem metros.",
       "verb": "correr",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} para o estádio na última [semana].",
+      "sentence": "Vocês {blank} para o [estádio] quando o jogo começou.",
       "verb": "correr",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a corrida [amanhã] cedo.",
+      "sentence": "Eu {blank} a [corrida] de São Silvestre no fim do ano.",
       "verb": "correr",
       "tense": "futuro",
       "answers": [
@@ -150,7 +150,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A Ana {blank} para o [trabalho] na próxima semana.",
+      "sentence": "A Ana {blank} a meia [maratona] na próxima semana.",
       "verb": "correr",
       "tense": "futuro",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ricardo e eu {blank} muito longe no [domingo].",
+      "sentence": "Ricardo e eu {blank} vinte quilômetros no [domingo].",
       "verb": "correr",
       "tense": "futuro",
       "answers": [
@@ -239,7 +239,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito [rápido] durante a corrida.",
+      "sentence": "Ela {blank} muito rápido para a [idade] dela.",
       "verb": "correr",
       "tense": "presente",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na [maratona].",
+      "sentence": "Nós {blank} juntos na [maratona] todo ano.",
       "verb": "correr",
       "tense": "presente",
       "answers": [

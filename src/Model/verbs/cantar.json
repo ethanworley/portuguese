@@ -191,7 +191,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Lucas {blank} muito bem no [concurso].",
+      "sentence": "Lucas {blank} no [coral] da escola.",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Bruna e Henrique {blank} logo cedo na [janela].",
+      "sentence": "Bruna e Henrique {blank} juntos no [karaokê] às sextas.",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Amanda e Diego {blank} todos os [clássicos|clássico] na próxima [reunião].",
+      "sentence": "Amanda e Diego {blank} todos os [clássicos|clássico] no próximo [show].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [

@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ricardo {blank} felicidade ao encontrar o [presente].",
+      "sentence": "Ricardo {blank} muito [frio] na viagem para o Sul.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um grande [carinho] por você sempre.",
+      "sentence": "Eu {blank} falta das nossas [conversas|conversa].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} [compaixão] pelos que estão sofrendo.",
+      "sentence": "Nós {blank} muita [saudade] de vocês.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu e o Francisco {blank} um pouco de frustração com a [situação].",
+      "sentence": "Eu e o Francisco {blank} o cansaço da [viagem] amanhã.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -131,7 +131,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muita felicidade quando recebe [flores|flor].",
+      "sentence": "Ela {blank} muito sono depois do [almoço].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Beatriz e eu {blank} uma grande [conexão].",
+      "sentence": "Beatriz e eu {blank} muita falta da nossa [cidade] natal.",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} alegria em compartilhar momentos [especiais|especial].",
+      "sentence": "Carlos {blank} muito calor no [ônibus] lotado.",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -203,7 +203,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e eu {blank} um [apreço] pela [natureza].",
+      "sentence": "Ela e eu {blank} o cheiro de [café] vindo da cozinha.",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -257,7 +257,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} uma confusão ao ler o [documento].",
+      "sentence": "Eu {blank} uma [tontura] depois da montanha-russa.",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [

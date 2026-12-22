@@ -200,7 +200,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu só {blank}, não fique com [raiva]!",
+      "sentence": "Eu {blank} muito com meus [alunos|aluno], mas eles me respeitam.",
       "verb": "brincar",
       "tense": "presente",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Miguel e Júlia {blank} com a [cortina] o dia todo.",
+      "sentence": "Miguel e Júlia {blank} no [quintal] o dia todo.",
       "verb": "brincar",
       "tense": "presente",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} na [escola] no próximo mês.",
+      "sentence": "Eles {blank} na neve pela primeira vez nas [férias].",
       "verb": "brincar",
       "tense": "futuro",
       "answers": [

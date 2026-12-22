@@ -82,7 +82,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Letícia e Rodrigo {blank} as [cartas|carta] que receberam do correio.",
+      "sentence": "Letícia e Rodrigo {blank} as [cartas|carta] que receberam pelo correio.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vinícius {blank} honestamente às indagações do [professor].",
+      "sentence": "Vinícius {blank} com [sinceridade] às perguntas do professor.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} sobre as [estratégias|estratégia] do [projeto].",
+      "sentence": "Nós {blank} às [perguntas|pergunta] do público depois da palestra.",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [

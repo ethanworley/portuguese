@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [resposta] correta na [prova].",
+      "sentence": "Nós {blank} [prova] de matemática na segunda.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [

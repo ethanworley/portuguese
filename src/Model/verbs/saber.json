@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a [resposta] correta na [prova].",
+      "sentence": "Ela {blank} do [resultado] da prova pelo site.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} quais eram as [opções|opção] disponíveis.",
+      "sentence": "Eles {blank} do [casamento] pelas [redes sociais|rede social].",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [

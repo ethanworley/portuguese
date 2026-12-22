@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} os amigos para a festa hoje à [noite].",
+      "sentence": "Você {blank} os amigos para a [festa] hoje à noite?",
       "verb": "levar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Júlia e eu {blank} o projeto para discussão [amanhã].",
+      "sentence": "Júlia e eu {blank} as crianças à [natação] às terças.",
       "verb": "levar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} a bolsa para a [escola] na semana passada.",
+      "sentence": "Eu {blank} um [guarda-chuva], mas não choveu.",
       "verb": "levar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} um fotógrafo para o nosso [casamento].",
+      "sentence": "Nós {blank} as crianças ao [zoológico] no domingo.",
       "verb": "levar",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} o cachorro ao veterinário na próxima [consulta].",
+      "sentence": "Ela {blank} o [cachorro] ao veterinário na semana que vem.",
       "verb": "levar",
       "tense": "futuro",
       "answers": [

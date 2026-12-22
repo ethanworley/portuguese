@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} ansiosa para a [festa].",
+      "sentence": "Ela {blank} ansiosa antes de cada [prova].",
       "verb": "ficar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Júlia {blank} com dúvida sobre a [prova].",
+      "sentence": "Júlia sempre {blank} com [dúvida] em matemática.",
       "verb": "ficar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana e você {blank} bem [informados|informado] sobre o [projeto].",
+      "sentence": "Ana e você {blank} no [quarto] de hóspedes.",
       "verb": "ficar",
       "tense": "presente",
       "answers": [
@@ -238,7 +238,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} [felizes|feliz] com a nova [situação].",
+      "sentence": "Nós {blank} felizes se vocês vierem à [festa].",
       "verb": "ficar",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "A Carolina e o Miguel {blank} juntos no próximo [semestre].",
+      "sentence": "A Carolina e o Miguel {blank} na mesma [turma] no próximo semestre.",
       "verb": "ficar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e a Ana {blank} muito [ocupados|ocupado] no futuro.",
+      "sentence": "Eu e a Ana {blank} na casa de [praia] no carnaval.",
       "verb": "ficar",
       "tense": "futuro",
       "answers": [

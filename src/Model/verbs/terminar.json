@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os [estudos|estudo] na escola.",
+      "sentence": "Ela {blank} a [faculdade] em dezembro.",
       "verb": "terminar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} o [projeto] com [sucesso].",
+      "sentence": "Eles {blank} o [projeto] na sexta.",
       "verb": "terminar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Juliana {blank} seus [treinos|treino] todos os dias.",
+      "sentence": "Juliana sempre {blank} o [treino] com alongamento.",
       "verb": "terminar",
       "tense": "presente",
       "answers": [
@@ -238,7 +238,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [reunião] até [sexta-feira].",
+      "sentence": "Nós {blank} a [mudança] até sexta-feira.",
       "verb": "terminar",
       "tense": "futuro",
       "answers": [

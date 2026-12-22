@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eduardo e eu {blank} a [frase] corretamente.",
+      "sentence": "Eduardo e eu {blank} um [barulho] estranho no carro.",
       "verb": "ouvir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as melodias antes do [show].",
+      "sentence": "Ela {blank} o ensaio da [banda] antes do show.",
       "verb": "ouvir",
       "tense": "futuro",
       "answers": [

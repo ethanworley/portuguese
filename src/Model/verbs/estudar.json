@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} todas as lições de [casa] a tempo?",
+      "sentence": "Vocês {blank} de [manhã] ou à noite?",
       "verb": "estudar",
       "tense": "presente",
       "answers": [

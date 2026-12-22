@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Amanda e eu {blank} muitos [amigos|amigo] em comum.",
+      "sentence": "Amanda e eu {blank} um [gato] abandonado na rua.",
       "verb": "encontrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a [cidade] que tanto queriam visitar.",
+      "sentence": "Eles {blank} um [apartamento] perfeito perto da [praia].",
       "verb": "encontrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Gabriela {blank} o [endereço] da escola.",
+      "sentence": "Gabriela {blank} os amigos no [shopping] aos sábados.",
       "verb": "encontrar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} as [chaves|chave] que estão perdidas.",
+      "sentence": "Vocês {blank} as [chaves|chave] na gaveta da [cozinha].",
       "verb": "encontrar",
       "tense": "futuro",
       "answers": [

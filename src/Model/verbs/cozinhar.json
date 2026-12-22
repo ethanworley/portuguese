@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um bolo maravilhoso para o [aniversário].",
+      "sentence": "Ela {blank} um feijão maravilhoso para o [almoço].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Luana e eu {blank} [pudim] para a [sobremesa].",
+      "sentence": "Luana e eu {blank} macarrão para a [turma] toda.",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -130,7 +130,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um bolo delicioso para o [aniversário] do João.",
+      "sentence": "Nós {blank} o [jantar] do aniversário do João.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -230,7 +230,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} um bolo para o [aniversário] do João.",
+      "sentence": "Eu {blank} para a [família] toda aos domingos.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -257,7 +257,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} os pratos com muito [carinho].",
+      "sentence": "Eu {blank} com muito [carinho] para os meus filhos.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e o Paulo {blank} um [almoço] no domingo.",
+      "sentence": "Você e o Paulo {blank} o [almoço] de domingo.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A [sobremesa] que a Clara {blank} é sempre um sucesso.",
+      "sentence": "O feijão que a Clara {blank} é sempre um [sucesso].",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma variedade de pratos na nossa [casa].",
+      "sentence": "Nós {blank} em [casa] quase todos os dias.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [

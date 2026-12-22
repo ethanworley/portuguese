@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as novas [opções|opção] de menu no [restaurante].",
+      "sentence": "Eles {blank} as novas opções do [cardápio] no restaurante.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -140,7 +140,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o [jogo] na televisão agora.",
+      "sentence": "Nós {blank} todos os jogos do [time] na televisão.",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Diego e Fernanda {blank} a [palestra] interessante.",
+      "sentence": "Diego e Fernanda {blank} uma [palestra] interessante.",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [

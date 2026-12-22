@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} para o [restaurante] [frequentemente].",
+      "sentence": "Nós sempre {blank} até o [restaurante] depois do trabalho.",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} na [feira] no domingo passado.",
+      "sentence": "Eu {blank} pela [feira] no domingo passado.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
