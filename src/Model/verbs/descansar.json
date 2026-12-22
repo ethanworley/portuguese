@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} meia hora depois da [academia].",
+      "verb": "descansar",
+      "tense": "presente",
+      "answers": [
+        "descanso"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} melhor longe do [celular].",
+      "verb": "descansar",
+      "tense": "presente",
+      "answers": [
+        "descanso"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} após o [trabalho] na sexta-feira passada.",
       "verb": "descansar",
       "tense": "pretérito perfeito",
@@ -180,6 +198,24 @@
         "descansaram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} o dia todo depois da [mudança].",
+      "verb": "descansar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "descansei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} na [piscina] do [hotel].",
+      "verb": "descansar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "descansei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} um pouco mais no próximo [feriado].",
@@ -280,6 +316,26 @@
         "vamos descansar"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} bastante depois da [maratona].",
+      "verb": "descansar",
+      "tense": "futuro",
+      "answers": [
+        "descansarei",
+        "vou descansar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} na [montanha] durante as [férias].",
+      "verb": "descansar",
+      "tense": "futuro",
+      "answers": [
+        "descansarei",
+        "vou descansar"
+      ],
+      "person": "eu"
     }
   ]
 }

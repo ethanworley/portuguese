@@ -102,6 +102,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} a [entrevista] para segunda-feira.",
+      "verb": "remarcar",
+      "tense": "futuro",
+      "answers": [
+        "remarcarei",
+        "vou remarcar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [exame] assim que melhorar da [dor] nas costas.",
+      "verb": "remarcar",
+      "tense": "futuro",
+      "answers": [
+        "remarcarei",
+        "vou remarcar"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} a nossa [reunião] para amanhã.",
       "verb": "remarcar",
       "tense": "presente",
@@ -111,13 +131,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} o [encontro] com o [cliente] na próxima semana.",
+      "sentence": "Eu {blank} o [encontro] com o [cliente] para a próxima semana.",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
-        "remarca"
+        "remarco"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os [voos|voo] para Paris [frequentemente].",
@@ -183,13 +203,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Laura {blank} os [prazos|prazo] para os projetos atuais.",
+      "sentence": "Os [diretores|diretor] {blank} os [prazos|prazo] para os projetos atuais.",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
-        "remarca"
+        "remarcam"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu nunca {blank} uma [consulta] sem avisar antes.",
+      "verb": "remarcar",
+      "tense": "presente",
+      "answers": [
+        "remarco"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [churrasco] se chover.",
+      "verb": "remarcar",
+      "tense": "presente",
+      "answers": [
+        "remarcamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a minha [consulta] médica ontem.",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [viagem] para a próxima semana.",
+      "sentence": "Eu {blank} a [viagem] para a próxima semana.",
       "verb": "remarcar",
       "tense": "pretérito perfeito",
       "answers": [
-        "remarcou"
+        "remarquei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a festa de [aniversário].",
@@ -273,13 +311,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} a [aula] de yoga para mais tarde.",
+      "sentence": "Elas {blank} a [aula] de yoga para mais tarde.",
       "verb": "remarcar",
       "tense": "pretérito perfeito",
       "answers": [
-        "remarcou"
+        "remarcaram"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} o [voo] por causa da [tempestade].",
+      "verb": "remarcar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "remarquei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [casamento] para a [primavera].",
+      "verb": "remarcar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "remarcamos"
+      ],
+      "person": "nós"
     }
   ]
 }

@@ -12,14 +12,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a coleção de [verão] no mês que vem.",
+      "sentence": "Nós {blank} a coleção de [verão] no mês que vem.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
-        "lançará",
-        "vai lançar"
+        "lançaremos",
+        "vamos lançar"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} a [campanha] publicitária em março.",
@@ -102,6 +102,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} o [livro] em [Lisboa] e em São Paulo.",
+      "verb": "lançar",
+      "tense": "futuro",
+      "answers": [
+        "lançarei",
+        "vou lançar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} uma [campanha] de [arrecadação] para o [abrigo].",
+      "verb": "lançar",
+      "tense": "futuro",
+      "answers": [
+        "lançarei",
+        "vou lançar"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} um novo projeto este [mês].",
       "verb": "lançar",
       "tense": "presente",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o novo produto nesta [semana].",
+      "sentence": "Eu {blank} meu primeiro [álbum] nesta [semana].",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
-        "lança"
+        "lanço"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "João {blank} uma nova coleção de [roupas|roupa] no [verão].",
@@ -190,6 +210,24 @@
         "lançamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} um [vídeo] novo no meu canal toda sexta.",
+      "verb": "lançar",
+      "tense": "presente",
+      "answers": [
+        "lanço"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [autores|autor] {blank} seus livros na [feira] de setembro.",
+      "verb": "lançar",
+      "tense": "presente",
+      "answers": [
+        "lançam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} um novo [produto] na última [reunião].",
@@ -280,6 +318,24 @@
         "lançaram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} a bola longe demais no [jogo].",
+      "verb": "lançar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "lancei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} meu primeiro [aplicativo] no ano passado.",
+      "verb": "lançar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "lancei"
+      ],
+      "person": "eu"
     }
   ]
 }

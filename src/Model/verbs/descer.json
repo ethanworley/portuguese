@@ -65,13 +65,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} de [escada] ou de [elevador]?",
+      "sentence": "Eu {blank} de [escada] quando o [elevador] demora.",
       "verb": "descer",
       "tense": "presente",
       "answers": [
-        "desce"
+        "desço"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Meu irmão {blank} para brincar com os [amigos|amigo].",
@@ -90,6 +90,24 @@
         "descemos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} do [metrô] na praça central.",
+      "verb": "descer",
+      "tense": "presente",
+      "answers": [
+        "desço"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} para o [recreio] às dez.",
+      "verb": "descer",
+      "tense": "presente",
+      "answers": [
+        "descem"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} as [escadas|escada] rapidamente.",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} para o [andar de baixo] com cuidado.",
+      "sentence": "Eu {blank} para o [andar de baixo] com cuidado.",
       "verb": "descer",
       "tense": "pretérito perfeito",
       "answers": [
-        "desceu"
+        "desci"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} da montanha [cansados|cansado], mas [felizes|feliz].",
@@ -182,6 +200,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} do [táxi] na esquina errada.",
+      "verb": "descer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "desci"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} a [trilha] até a [praia].",
+      "verb": "descer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "descemos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} de escada [amanhã].",
       "verb": "descer",
       "tense": "futuro",
@@ -192,14 +228,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} as escadas do prédio na próxima [semana].",
+      "sentence": "Nós {blank} as escadas do prédio na próxima [semana].",
       "verb": "descer",
       "tense": "futuro",
       "answers": [
-        "descerá",
-        "vai descer"
+        "desceremos",
+        "vamos descer"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Nós {blank} para o andar de baixo depois do [almoço].",
@@ -280,6 +316,26 @@
         "vai descer"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} do [ônibus] no ponto da [escola].",
+      "verb": "descer",
+      "tense": "futuro",
+      "answers": [
+        "descerei",
+        "vou descer"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} para abrir a [porta] em um minuto.",
+      "verb": "descer",
+      "tense": "futuro",
+      "answers": [
+        "descerei",
+        "vou descer"
+      ],
+      "person": "eu"
     }
   ]
 }

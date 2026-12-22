@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o seu [e-mail] antes de enviar.",
+      "sentence": "Nós {blank} o [e-mail] antes de enviar.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
-        "conferiu"
+        "conferimos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} as [respostas|resposta] antes da [prova].",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} o [endereço] duas vezes no [mapa].",
+      "verb": "conferir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "conferi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} os nomes na [lista] da [portaria].",
+      "verb": "conferir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "conferiram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} a [apresentação] na próxima reunião.",
       "verb": "conferir",
       "tense": "futuro",
@@ -102,14 +120,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} os detalhes antes do [evento].",
+      "sentence": "Nós {blank} os detalhes antes do [evento].",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
-        "conferirá",
-        "vai conferir"
+        "conferiremos",
+        "vamos conferir"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} todas as [informações|informação] necessárias.",
@@ -192,6 +210,26 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} a nova [exposição] do museu no fim de semana.",
+      "verb": "conferir",
+      "tense": "futuro",
+      "answers": [
+        "conferirei",
+        "vou conferir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} as [parcelas|parcela] do [empréstimo] no [banco].",
+      "verb": "conferir",
+      "tense": "futuro",
+      "answers": [
+        "conferirei",
+        "vou conferir"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} sempre os meus [e-mails|e-mail] antes de enviá-los.",
       "verb": "conferir",
       "tense": "presente",
@@ -201,13 +239,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} as [informações|informação] importantes no [relatório].",
+      "sentence": "Eu {blank} as [informações|informação] importantes no [relatório].",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
-        "confere"
+        "confiro"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os resultados do [exame] cuidadosamente.",
@@ -280,6 +318,24 @@
         "conferem"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu sempre {blank} se a [porta] está trancada antes de sair.",
+      "verb": "conferir",
+      "tense": "presente",
+      "answers": [
+        "confiro"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [recibo] depois de cada [compra].",
+      "verb": "conferir",
+      "tense": "presente",
+      "answers": [
+        "conferimos"
+      ],
+      "person": "nós"
     }
   ]
 }

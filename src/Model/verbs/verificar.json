@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} os resultados do [teste]?",
+      "sentence": "Nós {blank} os resultados do [teste] no fim do dia.",
       "verb": "verificar",
       "tense": "presente",
       "answers": [
-        "verificam"
+        "verificamos"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o [horário] do ônibus no [aplicativo].",
+      "verb": "verificar",
+      "tense": "presente",
+      "answers": [
+        "verifico"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu sempre {blank} se fechei a [janela] antes de sair.",
+      "verb": "verificar",
+      "tense": "presente",
+      "answers": [
+        "verifico"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} meus [e-mails|e-mail] ontem.",
@@ -173,13 +191,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} os resultados do [teste]?",
+      "sentence": "Nós {blank} os resultados do [teste] ontem.",
       "verb": "verificar",
       "tense": "pretérito perfeito",
       "answers": [
-        "verificaram"
+        "verificamos"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a [conta] do [restaurante] e encontrei um erro.",
+      "verb": "verificar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "verifiquei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [voo] e vi que estava atrasado.",
+      "verb": "verificar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "verifiquei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} meus [e-mails|e-mail] amanhã cedo.",
@@ -272,14 +308,34 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} os resultados do [teste]?",
+      "sentence": "Nós {blank} os resultados do [teste] na segunda.",
       "verb": "verificar",
       "tense": "futuro",
       "answers": [
-        "verificarão",
-        "vão verificar"
+        "verificaremos",
+        "vamos verificar"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a [agenda] da semana no domingo.",
+      "verb": "verificar",
+      "tense": "futuro",
+      "answers": [
+        "verificarei",
+        "vou verificar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [contrato] com mais [atenção] desta vez.",
+      "verb": "verificar",
+      "tense": "futuro",
+      "answers": [
+        "verificarei",
+        "vou verificar"
+      ],
+      "person": "eu"
     }
   ]
 }

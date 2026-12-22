@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [apresentação] com sucesso.",
+      "sentence": "Nós {blank} a [apresentação] com sucesso.",
       "verb": "concluir",
       "tense": "pretérito perfeito",
       "answers": [
-        "concluiu"
+        "concluímos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Carlos e Ana {blank} a compra do [apartamento].",
@@ -90,6 +90,24 @@
         "concluiu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} que precisava de [férias].",
+      "verb": "concluir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "concluí"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} o [experimento] no laboratório.",
+      "verb": "concluir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "concluíram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o [projeto] até o fim da semana.",
@@ -162,14 +180,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} a análise dos [dados|dado] em breve.",
+      "sentence": "Nós {blank} a análise dos [dados|dado] em breve.",
       "verb": "concluir",
       "tense": "futuro",
       "answers": [
-        "concluirá",
-        "vai concluir"
+        "concluiremos",
+        "vamos concluir"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a viagem de [estudos|estudo] até o final do ano.",
@@ -192,6 +210,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} a [faculdade] no fim do ano que vem.",
+      "verb": "concluir",
+      "tense": "futuro",
+      "answers": [
+        "concluirei",
+        "vou concluir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [relatório] antes da [reunião] de segunda.",
+      "verb": "concluir",
+      "tense": "futuro",
+      "answers": [
+        "concluirei",
+        "vou concluir"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} meu trabalho antes do [prazo].",
       "verb": "concluir",
       "tense": "presente",
@@ -201,13 +239,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} suas [tarefas|tarefa] diárias com eficiência.",
+      "sentence": "Eu {blank} minhas [tarefas|tarefa] diárias com eficiência.",
       "verb": "concluir",
       "tense": "presente",
       "answers": [
-        "conclui"
+        "concluo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o projeto de arte para a [escola].",
@@ -280,6 +318,24 @@
         "concluímos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o [ensino] médio neste ano.",
+      "verb": "concluir",
+      "tense": "presente",
+      "answers": [
+        "concluo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [médicos|médico] {blank} que o paciente está bem.",
+      "verb": "concluir",
+      "tense": "presente",
+      "answers": [
+        "concluem"
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -102,6 +102,26 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} ao [médico] se posso viajar.",
+      "verb": "perguntar",
+      "tense": "futuro",
+      "answers": [
+        "perguntarei",
+        "vou perguntar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} na [portaria] se chegou alguma encomenda.",
+      "verb": "perguntar",
+      "tense": "futuro",
+      "answers": [
+        "perguntarei",
+        "vou perguntar"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} sobre o projeto na [reunião] de hoje.",
       "verb": "perguntar",
       "tense": "presente",
@@ -111,13 +131,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} muitas coisas interessantes na [aula].",
+      "sentence": "Eu {blank} muitas coisas na [aula].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
-        "pergunta"
+        "pergunto"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} se ele vem para a [festa].",
@@ -183,13 +203,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} quais são os [planos|plano] para o [feriado].",
+      "sentence": "Eles {blank} quais são os [planos|plano] para o [feriado].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
-        "pergunta"
+        "perguntam"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu sempre {blank} o preço na [feira] antes de comprar.",
+      "verb": "perguntar",
+      "tense": "presente",
+      "answers": [
+        "pergunto"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [caminho] quando nos perdemos.",
+      "verb": "perguntar",
+      "tense": "presente",
+      "answers": [
+        "perguntamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} ao [professor] sobre minhas dúvidas.",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} se eu queria [participar] da [reunião].",
+      "sentence": "Nós {blank} se você queria [participar] da [reunião].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
-        "perguntou"
+        "perguntamos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} sobre as [novidades|novidade] do [projeto].",
@@ -273,13 +311,31 @@
       "person": "eles"
     },
     {
-      "sentence": "A [equipe] {blank} sobre os [objetivos|objetivo] do projeto.",
+      "sentence": "Nós {blank} sobre os [objetivos|objetivo] do projeto.",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
-        "perguntou"
+        "perguntamos"
       ],
-      "person": "ele"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o [nome] dela duas vezes.",
+      "verb": "perguntar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "perguntei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [clientes|cliente] {blank} se havia opção [vegetariana|vegetariano].",
+      "verb": "perguntar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "perguntaram"
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as [chaves|chave] que perdeu?",
+      "sentence": "Eu {blank} as [chaves|chave] que tinha perdido.",
       "verb": "encontrar",
       "tense": "pretérito perfeito",
       "answers": [
-        "encontrou"
+        "encontrei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a [informação] que precisavam.",
@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} uma [foto] antiga dentro do [livro].",
+      "verb": "encontrar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "encontrei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} um [erro] no [mapa].",
+      "verb": "encontrar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "encontraram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} meus [amigos|amigo] na festa.",
       "verb": "encontrar",
       "tense": "presente",
@@ -101,13 +119,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a solução para o [problema].",
+      "sentence": "Eu sempre {blank} uma solução para o [problema].",
       "verb": "encontrar",
       "tense": "presente",
       "answers": [
-        "encontra"
+        "encontro"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sempre a [resposta] certa.",
@@ -180,6 +198,24 @@
         "encontram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} meus [colegas|colega] no [café] antes do trabalho.",
+      "verb": "encontrar",
+      "tense": "presente",
+      "answers": [
+        "encontro"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [frutas|fruta] fresquinhas na [feira].",
+      "verb": "encontrar",
+      "tense": "presente",
+      "answers": [
+        "encontramos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o meu [amigo] na festa na próxima semana.",
@@ -280,6 +316,26 @@
         "vai encontrar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} um [apartamento] mais perto do [trabalho].",
+      "verb": "encontrar",
+      "tense": "futuro",
+      "answers": [
+        "encontrarei",
+        "vou encontrar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} vocês na [portaria] às oito.",
+      "verb": "encontrar",
+      "tense": "futuro",
+      "answers": [
+        "encontraremos",
+        "vamos encontrar"
+      ],
+      "person": "nós"
     }
   ]
 }

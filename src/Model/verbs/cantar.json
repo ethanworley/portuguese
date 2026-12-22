@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} [em público] pela primeira vez.",
+      "verb": "cantar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "cantei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} parabéns para o [chefe] no [escritório].",
+      "verb": "cantar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "cantamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} todos os [dias|dia] no chuveiro.",
       "verb": "cantar",
       "tense": "presente",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [música] nova da banda.",
+      "sentence": "Eu {blank} a [música] nova da banda o dia todo.",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
-        "canta"
+        "canto"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} em coro durante a [apresentação].",
@@ -180,6 +198,24 @@
         "canta"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} para o meu [bebê] dormir.",
+      "verb": "cantar",
+      "tense": "presente",
+      "answers": [
+        "canto"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pássaros|pássaro] {blank} logo cedo na [janela].",
+      "verb": "cantar",
+      "tense": "presente",
+      "answers": [
+        "cantam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} na festa de [aniversário] do João.",
@@ -280,6 +316,26 @@
         "vão cantar"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} no [casamento] do meu [irmão].",
+      "verb": "cantar",
+      "tense": "futuro",
+      "answers": [
+        "cantarei",
+        "vou cantar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Você {blank} conosco no [palco]?",
+      "verb": "cantar",
+      "tense": "futuro",
+      "answers": [
+        "cantará",
+        "vai cantar"
+      ],
+      "person": "ele"
     }
   ]
 }

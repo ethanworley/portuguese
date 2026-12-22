@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} em casa quando o [telefone] tocou.",
+      "sentence": "Vocês já {blank} em [Lisboa]?",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
-        "esteve"
+        "estiveram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} muito [feliz] com a [surpresa].",
@@ -90,6 +90,24 @@
         "estiveram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} no [médico] ontem de manhã.",
+      "verb": "estar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "estive"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} em [São Paulo] a [trabalho] na semana passada.",
+      "verb": "estar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "estive"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} [feliz] com a [notícia] que recebi.",
@@ -180,6 +198,24 @@
         "estamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} [cansado] depois de um dia longo.",
+      "verb": "estar",
+      "tense": "presente",
+      "answers": [
+        "estou"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} no [trânsito], chego em dez minutos.",
+      "verb": "estar",
+      "tense": "presente",
+      "answers": [
+        "estou"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} muito [feliz] com a nova promoção.",
@@ -280,6 +316,26 @@
         "vão estar"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} no [escritório] até as seis.",
+      "verb": "estar",
+      "tense": "futuro",
+      "answers": [
+        "estarei",
+        "vou estar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} de [férias] em janeiro.",
+      "verb": "estar",
+      "tense": "futuro",
+      "answers": [
+        "estarei",
+        "vou estar"
+      ],
+      "person": "eu"
     }
   ]
 }

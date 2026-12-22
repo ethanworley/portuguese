@@ -102,6 +102,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} as [férias] com mais calma este ano.",
+      "verb": "planejar",
+      "tense": "futuro",
+      "answers": [
+        "planejarei",
+        "vou planejar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [mudança] para o novo [apartamento].",
+      "verb": "planejar",
+      "tense": "futuro",
+      "answers": [
+        "planejarei",
+        "vou planejar"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} a [viagem] para o próximo mês.",
       "verb": "planejar",
       "tense": "presente",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [apresentação] para a reunião.",
+      "sentence": "Eu {blank} a [apresentação] com uma semana de antecedência.",
       "verb": "planejar",
       "tense": "presente",
       "answers": [
-        "planeja"
+        "planejo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} um [encontro] para discutir os [planos|plano].",
@@ -192,6 +212,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} as [refeições|refeição] da semana no domingo.",
+      "verb": "planejar",
+      "tense": "presente",
+      "answers": [
+        "planejo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} abrir um [restaurante] no ano que vem.",
+      "verb": "planejar",
+      "tense": "presente",
+      "answers": [
+        "planejamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} todos os detalhes do [evento].",
       "verb": "planejar",
       "tense": "pretérito perfeito",
@@ -237,13 +275,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} todos os [passos|passo] do [projeto].",
+      "sentence": "Nós {blank} todos os [passos|passo] do [projeto].",
       "verb": "planejar",
       "tense": "pretérito perfeito",
       "answers": [
-        "planejou"
+        "planejamos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "As meninas {blank} uma [surpresa] para a professora.",
@@ -280,6 +318,24 @@
         "planejaram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} o [casamento] em apenas seis meses.",
+      "verb": "planejar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "planejei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [trilha] com a ajuda de um [mapa].",
+      "verb": "planejar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "planejei"
+      ],
+      "person": "eu"
     }
   ]
 }

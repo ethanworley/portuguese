@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [carta] que eu te pedi?",
+      "sentence": "Eu {blank} a [carta] que você me pediu.",
       "verb": "entregar",
       "tense": "pretérito perfeito",
       "answers": [
-        "entregou"
+        "entreguei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Os [professores|professor] {blank} as [tarefas|tarefa] corrigidas aos alunos.",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} o [trabalho] da faculdade um dia atrasado.",
+      "verb": "entregar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "entreguei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [entregadores|entregador] {blank} as [compras|compra] antes do almoço.",
+      "verb": "entregar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "entregaram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} os [relatórios|relatório] todos os dias.",
       "verb": "entregar",
       "tense": "presente",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre seus [projetos|projeto] [a tempo].",
+      "sentence": "Eu sempre {blank} meus [projetos|projeto] [a tempo].",
       "verb": "entregar",
       "tense": "presente",
       "answers": [
-        "entrega"
+        "entrego"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os [livros|livro] na [biblioteca].",
@@ -146,13 +164,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Lucas {blank} os [resultados|resultado] assim que os recebe.",
+      "sentence": "Os [médicos|médico] {blank} os [resultados|resultado] assim que os recebem.",
       "verb": "entregar",
       "tense": "presente",
       "answers": [
-        "entrega"
+        "entregam"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} as [receitas|receita] para o [jantar].",
@@ -180,6 +198,24 @@
         "entregam"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} [comida] de bicicleta nos fins de semana.",
+      "verb": "entregar",
+      "tense": "presente",
+      "answers": [
+        "entrego"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [alimentos|alimento] para a [comunidade] toda sexta.",
+      "verb": "entregar",
+      "tense": "presente",
+      "answers": [
+        "entregamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} os [relatórios|relatório] amanhã.",
@@ -242,14 +278,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os arquivos antes do [prazo].",
+      "sentence": "Eu {blank} os arquivos antes do [prazo].",
       "verb": "entregar",
       "tense": "futuro",
       "answers": [
-        "entregará",
-        "vai entregar"
+        "entregarei",
+        "vou entregar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os resultados aos [professores|professor] amanhã.",
@@ -280,6 +316,26 @@
         "vai entregar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} o [convite] pessoalmente.",
+      "verb": "entregar",
+      "tense": "futuro",
+      "answers": [
+        "entregarei",
+        "vou entregar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} o [trabalho] final em dezembro.",
+      "verb": "entregar",
+      "tense": "futuro",
+      "answers": [
+        "entregarão",
+        "vão entregar"
+      ],
+      "person": "eles"
     }
   ]
 }

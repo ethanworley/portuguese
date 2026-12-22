@@ -74,16 +74,34 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} a [cortina] que estava suja.",
+      "sentence": "Eu {blank} a [cortina] que estava suja.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
-        "lavou"
+        "lavei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os [utensílios|utensílio] na [pia].",
+      "verb": "lavar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "lavaram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} a [camiseta] branca com a roupa escura.",
+      "verb": "lavar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "lavei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} as [paredes|parede] da escola.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -192,6 +210,26 @@
       "person": "eu"
     },
     {
+      "sentence": "Eu {blank} o [sofá] com um produto especial.",
+      "verb": "lavar",
+      "tense": "futuro",
+      "answers": [
+        "lavarei",
+        "vou lavar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [quintal] depois da festa.",
+      "verb": "lavar",
+      "tense": "futuro",
+      "answers": [
+        "lavaremos",
+        "vamos lavar"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} o [carro] todos os sábados.",
       "verb": "lavar",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o chão da cozinha toda [semana].",
+      "sentence": "Eu {blank} o chão da [cozinha] toda [semana].",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
-        "lava"
+        "lavo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} o [gato] quando ele volta da rua.",
@@ -280,6 +318,24 @@
         "lava"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} a [louça] logo depois do [jantar].",
+      "verb": "lavar",
+      "tense": "presente",
+      "answers": [
+        "lavo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pedreiros|pedreiro] {blank} as ferramentas no fim do dia.",
+      "verb": "lavar",
+      "tense": "presente",
+      "answers": [
+        "lavam"
+      ],
+      "person": "eles"
     }
   ]
 }

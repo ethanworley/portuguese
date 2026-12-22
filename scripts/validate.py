@@ -13,6 +13,7 @@ DEFINITIONS = os.path.join(ROOT, 'src', 'Model', 'Definitions.json')
 PERSONS = ['eu', 'ele', 'nós', 'eles']
 TENSES = ['presente', 'pretérito perfeito', 'futuro']
 MAX_HIGHLIGHTS = 3
+PER_PERSON_PER_TENSE = 3
 MARKUP = re.compile(r'\[([^\]|]+)(?:\|([^\]]+))?\]')
 
 # (presente, pretérito perfeito, futuro stem); None means use the regular forms
@@ -125,6 +126,20 @@ def main():
         with open(path, encoding='utf-8') as f:
             data = json.load(f)
         check_format(path, data)
+
+        counts = {}
+        for problem in data['problems']:
+            cell = (problem['tense'], problem.get('person'))
+            counts[cell] = counts.get(cell, 0) + 1
+        if verb == 'haver':
+            if any(person != 'ele' for _, person in counts):
+                fail(verb, 'haver is impersonal; every sentence must be ele')
+        else:
+            for tense in TENSES:
+                for person in PERSONS:
+                    n = counts.get((tense, person), 0)
+                    if n != PER_PERSON_PER_TENSE:
+                        fail(verb, f'{n} {person} sentences in {tense} (need {PER_PERSON_PER_TENSE})')
 
         for i, problem in enumerate(data['problems']):
             where = f'{verb}#{i}'

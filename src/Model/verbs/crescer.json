@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito em seu trabalho este [ano].",
+      "sentence": "Eu {blank} muito no meu trabalho este [ano].",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
-        "cresce"
+        "cresço"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} como [pessoas|pessoa] a cada [projeto] que fazem.",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} profissionalmente com cada [crítica].",
+      "verb": "crescer",
+      "tense": "presente",
+      "answers": [
+        "cresço"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "As [plantas|planta] {blank} rápido na [primavera].",
+      "verb": "crescer",
+      "tense": "presente",
+      "answers": [
+        "crescem"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} muito desde o último [verão].",
       "verb": "crescer",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito como [profissional] nos últimos meses.",
+      "sentence": "Eu {blank} muito como [profissional] nos últimos meses.",
       "verb": "crescer",
       "tense": "pretérito perfeito",
       "answers": [
-        "cresceu"
+        "cresci"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} em uma [cidade] pequena.",
@@ -180,6 +198,24 @@
         "cresceu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} em [São Paulo], mas moro em Lisboa.",
+      "verb": "crescer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "cresci"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} no mesmo [bairro].",
+      "verb": "crescer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "crescemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} muito nesta nova [escola].",
@@ -280,6 +316,26 @@
         "vão crescer"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} muito com essa [experiência].",
+      "verb": "crescer",
+      "tense": "futuro",
+      "answers": [
+        "crescerei",
+        "vou crescer"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} dentro da [empresa] se trabalhar bem.",
+      "verb": "crescer",
+      "tense": "futuro",
+      "answers": [
+        "crescerei",
+        "vou crescer"
+      ],
+      "person": "eu"
     }
   ]
 }

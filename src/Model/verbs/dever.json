@@ -12,14 +12,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} trazer os [livros|livro] que pediu.",
+      "sentence": "Eu {blank} trazer os [livros|livro] que pedi.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
-        "deverá",
-        "vai dever"
+        "deverei",
+        "vou dever"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} entregar o [relatório] na sexta-feira.",
@@ -102,6 +102,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} chegar um pouco atrasado ao [jantar].",
+      "verb": "dever",
+      "tense": "futuro",
+      "answers": [
+        "deverei",
+        "vou dever"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} pagar a última [parcela] em dezembro.",
+      "verb": "dever",
+      "tense": "futuro",
+      "answers": [
+        "deveremos",
+        "vamos dever"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} fazer as minhas [tarefas|tarefa] todos os dias.",
       "verb": "dever",
       "tense": "presente",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ser mais [pontual].",
+      "sentence": "Eu {blank} ser mais [pontual].",
       "verb": "dever",
       "tense": "presente",
       "answers": [
-        "deve"
+        "devo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} [ajudar] no projeto este mês.",
@@ -190,6 +210,24 @@
         "devemos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} cem reais ao meu [irmão].",
+      "verb": "dever",
+      "tense": "presente",
+      "answers": [
+        "devo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} chegar antes das sete.",
+      "verb": "dever",
+      "tense": "presente",
+      "answers": [
+        "devem"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a minha [vitória] ao meu [treinador].",
@@ -273,13 +311,31 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} [explicações|explicação] ao [chefe] depois do erro.",
+      "sentence": "Vocês {blank} [explicações|explicação] ao [chefe] depois do erro.",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
-        "deveu"
+        "deveram"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} muito à minha [professora|professor] de piano.",
+      "verb": "dever",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "devi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} dois meses de [aluguel] no ano passado.",
+      "verb": "dever",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "devemos"
+      ],
+      "person": "nós"
     }
   ]
 }

@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} para a [apresentação] ontem.",
+      "sentence": "Nós {blank} para a [apresentação] ontem.",
       "verb": "estudar",
       "tense": "pretérito perfeito",
       "answers": [
-        "estudou"
+        "estudamos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "João {blank} a matéria toda para o [teste].",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} [piano] durante a [infância].",
+      "verb": "estudar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "estudei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a noite inteira para a [prova] de química.",
+      "verb": "estudar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "estudei"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} todos os [dias|dia] para melhorar minhas notas.",
       "verb": "estudar",
       "tense": "presente",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sobre história na [aula] de hoje.",
+      "sentence": "Eu {blank} [história] à noite, depois do trabalho.",
       "verb": "estudar",
       "tense": "presente",
       "answers": [
-        "estuda"
+        "estudo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as matérias do [semestre] com atenção.",
@@ -180,6 +198,24 @@
         "estudam"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} [engenharia] na [faculdade] federal.",
+      "verb": "estudar",
+      "tense": "presente",
+      "answers": [
+        "estudo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [francês] com um [professor] nativo.",
+      "verb": "estudar",
+      "tense": "presente",
+      "answers": [
+        "estudamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} para o [exame] na próxima semana.",
@@ -280,6 +316,26 @@
         "vamos estudar"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} [música] no ano que vem.",
+      "verb": "estudar",
+      "tense": "futuro",
+      "answers": [
+        "estudarei",
+        "vou estudar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} com mais [concentração] longe do [celular].",
+      "verb": "estudar",
+      "tense": "futuro",
+      "answers": [
+        "estudarei",
+        "vou estudar"
+      ],
+      "person": "eu"
     }
   ]
 }

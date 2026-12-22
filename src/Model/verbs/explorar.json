@@ -74,22 +74,40 @@
       "person": "eles"
     },
     {
-      "sentence": "A equipe {blank} as [opções|opção] de investimento antes de [decidir].",
+      "sentence": "Os [diretores|diretor] {blank} as [opções|opção] de investimento antes de [decidir].",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
-        "explorou"
+        "exploraram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
-      "sentence": "Simon {blank} os novos [restaurantes|restaurante] da cidade na última [visita].",
+      "sentence": "Eu {blank} os novos [restaurantes|restaurante] da cidade na última [visita].",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
-        "explorou"
+        "explorei"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} as [ruas|rua] de [Lisboa] a pé.",
+      "verb": "explorar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "explorei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [deserto] de jipe.",
+      "verb": "explorar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "exploramos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} novos destinos todo [mês].",
@@ -164,13 +182,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} as [opções|opção] de [emprego] na cidade.",
+      "sentence": "Eu {blank} as [opções|opção] de [emprego] na cidade.",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
-        "explora"
+        "exploro"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} as novas [tecnologias|tecnologia] na escola.",
@@ -180,6 +198,24 @@
         "exploram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} [bairros|bairro] novos de bicicleta.",
+      "verb": "explorar",
+      "tense": "presente",
+      "answers": [
+        "exploro"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [praias|praia] desertas no litoral.",
+      "verb": "explorar",
+      "tense": "presente",
+      "answers": [
+        "exploramos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Nós {blank} a nova área do [parque] no próximo mês.",
@@ -280,6 +316,26 @@
         "vão explorar"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} a [Europa] de trem no verão.",
+      "verb": "explorar",
+      "tense": "futuro",
+      "answers": [
+        "explorarei",
+        "vou explorar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} as funções do novo [aplicativo] no fim de semana.",
+      "verb": "explorar",
+      "tense": "futuro",
+      "answers": [
+        "explorarei",
+        "vou explorar"
+      ],
+      "person": "eu"
     }
   ]
 }

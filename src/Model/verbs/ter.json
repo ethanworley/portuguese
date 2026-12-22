@@ -102,6 +102,26 @@
       "person": "eu"
     },
     {
+      "sentence": "Eu {blank} mais [tempo] livre depois das [provas|prova].",
+      "verb": "ter",
+      "tense": "futuro",
+      "answers": [
+        "terei",
+        "vou ter"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} uma [reunião] com o [diretor] na quinta.",
+      "verb": "ter",
+      "tense": "futuro",
+      "answers": [
+        "teremos",
+        "vamos ter"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} um novo [desafio] na escola.",
       "verb": "ter",
       "tense": "presente",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um ótimo [senso de humor].",
+      "sentence": "Eu {blank} um [senso de humor] meio estranho.",
       "verb": "ter",
       "tense": "presente",
       "answers": [
-        "tem"
+        "tenho"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} muitos amigos na [escola].",
@@ -192,6 +212,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} dois [irmãos|irmão] mais velhos.",
+      "verb": "ter",
+      "tense": "presente",
+      "answers": [
+        "tenho"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} um [gato] e dois [cachorros|cachorro].",
+      "verb": "ter",
+      "tense": "presente",
+      "answers": [
+        "temos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} uma dor de cabeça na [semana] passada.",
       "verb": "ter",
       "tense": "pretérito perfeito",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [oportunidade] de viajar com a [família].",
+      "sentence": "Eu {blank} a [oportunidade] de viajar com a [família].",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
-        "teve"
+        "tive"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} um dia incrível na [praia].",
@@ -280,6 +318,24 @@
         "tivemos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} uma [infância] muito feliz no interior.",
+      "verb": "ter",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "tive"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} [aula] até as seis ontem.",
+      "verb": "ter",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "tiveram"
+      ],
+      "person": "eles"
     }
   ]
 }

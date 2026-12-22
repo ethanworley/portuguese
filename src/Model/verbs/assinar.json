@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o [documento] que enviei?",
+      "sentence": "Eu {blank} o [documento] que você enviou.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
-        "assinou"
+        "assinei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "João {blank} o termo de [compromisso] ontem.",
@@ -90,6 +90,24 @@
         "assinamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a [inscrição] para a [maratona] ontem.",
+      "verb": "assinar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "assinei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [proprietários|proprietário] {blank} a venda do [terreno].",
+      "verb": "assinar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "assinaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o [contrato] amanhã.",
@@ -192,6 +210,26 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} o [formulário] assim que chegar ao [escritório].",
+      "verb": "assinar",
+      "tense": "futuro",
+      "answers": [
+        "assinarei",
+        "vou assinar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [recibo] quando o [entregador] chegar.",
+      "verb": "assinar",
+      "tense": "futuro",
+      "answers": [
+        "assinarei",
+        "vou assinar"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} o [contrato] hoje de [manhã].",
       "verb": "assinar",
       "tense": "presente",
@@ -201,13 +239,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a [petição] para o [juiz].",
+      "sentence": "Eu {blank} a [petição] para o [juiz].",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
-        "assina"
+        "assino"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todos os [documentos|documento] antes do [prazo].",
@@ -273,13 +311,31 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a [proposta] para o [cliente] hoje.",
+      "sentence": "Vocês {blank} a [proposta] para o [cliente] hoje.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
-        "assina"
+        "assinam"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} essa [revista] de culinária há anos.",
+      "verb": "assinar",
+      "tense": "presente",
+      "answers": [
+        "assino"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [contrato] de [aluguel] todo ano.",
+      "verb": "assinar",
+      "tense": "presente",
+      "answers": [
+        "assinamos"
+      ],
+      "person": "nós"
     }
   ]
 }

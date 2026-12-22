@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [verdade] para mim no último [encontro].",
+      "sentence": "Eu {blank} a [verdade] para ela no último [encontro].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
-        "admitiu"
+        "admiti"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} suas [falhas|falha] durante a [entrevista].",
@@ -47,13 +47,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} ter cometido um erro no [relatório].",
+      "sentence": "Os [colegas|colega] {blank} ter cometido um erro no [relatório].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
-        "admitiu"
+        "admitiram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "João {blank} sua [participação] no [projeto].",
@@ -90,6 +90,24 @@
         "admitiu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} que estava [cansado] demais para sair.",
+      "verb": "admitir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "admiti"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} dois novos [alunos|aluno] na [turma] ontem.",
+      "verb": "admitir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "admitimos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o novo funcionário na próxima [semana].",
@@ -192,6 +210,26 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} meu [erro] na próxima [reunião].",
+      "verb": "admitir",
+      "tense": "futuro",
+      "answers": [
+        "admitirei",
+        "vou admitir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} nossos erros quando a [avaliação] sair.",
+      "verb": "admitir",
+      "tense": "futuro",
+      "answers": [
+        "admitiremos",
+        "vamos admitir"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} a [verdade] sobre o que [aconteceu].",
       "verb": "admitir",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as [falhas|falha] do [projeto].",
+      "sentence": "Eu {blank} as [falhas|falha] do [projeto].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
-        "admite"
+        "admito"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} que trabalharam duro para o [sucesso].",
@@ -274,6 +312,24 @@
     },
     {
       "sentence": "Os [alunos|aluno] {blank} a importância da disciplina.",
+      "verb": "admitir",
+      "tense": "presente",
+      "answers": [
+        "admitem"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} que não entendo [gramática] muito bem.",
+      "verb": "admitir",
+      "tense": "presente",
+      "answers": [
+        "admito"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [diretores|diretor] {blank} que a [empresa] precisa de [mudanças|mudança].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [

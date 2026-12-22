@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} [parentes] em outras [cidades|cidade]?",
+      "sentence": "Nós {blank} [parentes] em outras [cidades|cidade] no Natal.",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
-        "visitam"
+        "visitamos"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o [dentista] a cada seis meses.",
+      "verb": "visitar",
+      "tense": "presente",
+      "answers": [
+        "visito"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} [feiras|feira] de [artesanato] nos fins de semana.",
+      "verb": "visitar",
+      "tense": "presente",
+      "answers": [
+        "visito"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} meus [avós] no fim de semana passado.",
@@ -173,13 +191,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} [parentes] em outras [cidades|cidade]?",
+      "sentence": "Nós {blank} [parentes] em outras [cidades|cidade] no Natal passado.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
-        "visitaram"
+        "visitamos"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o [Brasil] pela primeira vez em 2019.",
+      "verb": "visitar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "visitei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} uma [fábrica] de chocolate com a escola.",
+      "verb": "visitar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "visitei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} meus [avós] no próximo fim de semana.",
@@ -272,14 +308,34 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} [parentes] em outras [cidades|cidade]?",
+      "sentence": "Nós {blank} [parentes] em outras [cidades|cidade] no próximo Natal.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
-        "visitarão",
-        "vão visitar"
+        "visitaremos",
+        "vamos visitar"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} meu [irmão] em [São Paulo] em março.",
+      "verb": "visitar",
+      "tense": "futuro",
+      "answers": [
+        "visitarei",
+        "vou visitar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o novo [apartamento] antes de assinar o [contrato].",
+      "verb": "visitar",
+      "tense": "futuro",
+      "answers": [
+        "visitarei",
+        "vou visitar"
+      ],
+      "person": "eu"
     }
   ]
 }

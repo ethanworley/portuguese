@@ -32,14 +32,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} muito tempo estudando esta [semana].",
+      "sentence": "Nós {blank} muito tempo estudando esta [semana].",
       "verb": "passar",
       "tense": "futuro",
       "answers": [
-        "passará",
-        "vai passar"
+        "passaremos",
+        "vamos passar"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} férias em [família] no próximo [verão].",
@@ -102,6 +102,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} o [feriado] na casa dos meus [pais].",
+      "verb": "passar",
+      "tense": "futuro",
+      "answers": [
+        "passarei",
+        "vou passar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} no [mercado] na volta do trabalho.",
+      "verb": "passar",
+      "tense": "futuro",
+      "answers": [
+        "passarei",
+        "vou passar"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} um bom tempo com meus [amigos|amigo] no fim de semana.",
       "verb": "passar",
       "tense": "pretérito perfeito",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a tarde assistindo [filmes|filme].",
+      "sentence": "Eu {blank} a tarde assistindo [filmes|filme].",
       "verb": "passar",
       "tense": "pretérito perfeito",
       "answers": [
-        "passou"
+        "passei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a [noite] jogando videogame.",
@@ -192,6 +212,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} no [exame] de direção na primeira tentativa.",
+      "verb": "passar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "passei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [anos|ano] {blank} muito rápido.",
+      "verb": "passar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "passaram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} muito tempo estudando todos os [dias|dia].",
       "verb": "passar",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a maior parte do [dia] em casa.",
+      "sentence": "Eu {blank} a maior parte do [dia] em casa.",
       "verb": "passar",
       "tense": "presente",
       "answers": [
-        "passa"
+        "passo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as férias na [praia].",
@@ -274,6 +312,24 @@
     },
     {
       "sentence": "Vocês {blank} muito tempo planejando a [festa].",
+      "verb": "passar",
+      "tense": "presente",
+      "answers": [
+        "passam"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} [roupa] no domingo à noite.",
+      "verb": "passar",
+      "tense": "presente",
+      "answers": [
+        "passo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [ônibus] {blank} aqui de meia em meia hora.",
       "verb": "passar",
       "tense": "presente",
       "answers": [

@@ -72,14 +72,14 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a [pesquisa] até o final da semana.",
+      "sentence": "Eu {blank} à [pesquisa] até o final da semana.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
-        "responderá",
-        "vai responder"
+        "responderei",
+        "vou responder"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "As [crianças|criança] {blank} as [cartas|carta] que receberam do correio.",
@@ -100,6 +100,26 @@
         "vamos responder"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} ao seu [e-mail] assim que puder.",
+      "verb": "responder",
+      "tense": "futuro",
+      "answers": [
+        "responderei",
+        "vou responder"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [diretores|diretor] {blank} às [críticas|crítica] na próxima [reunião].",
+      "verb": "responder",
+      "tense": "futuro",
+      "answers": [
+        "responderão",
+        "vão responder"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} todas as [perguntas|pergunta] durante a reunião.",
@@ -165,13 +185,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} todas as questões da [prova] com facilidade.",
+      "sentence": "Eu {blank} todas as questões da [prova] com facilidade.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
-        "responde"
+        "respondo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} ao público após a [apresentação].",
@@ -190,6 +210,24 @@
         "respondem"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu sempre {blank} às [mensagens|mensagem] no fim do dia.",
+      "verb": "responder",
+      "tense": "presente",
+      "answers": [
+        "respondo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} às [avaliações|avaliação] dos [clientes|cliente] em até um dia.",
+      "verb": "responder",
+      "tense": "presente",
+      "answers": [
+        "respondemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} à sua [pergunta] rapidamente.",
@@ -255,13 +293,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} corretamente às [perguntas|pergunta] do [teste].",
+      "sentence": "Eu {blank} corretamente às [perguntas|pergunta] do [teste].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
-        "respondeu"
+        "respondi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Elas {blank} ao [e-mail] do gerente hoje de [manhã].",
@@ -280,6 +318,24 @@
         "respondemos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu não {blank} ao [convite] a tempo.",
+      "verb": "responder",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "respondi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} à [pergunta] em coro.",
+      "verb": "responder",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "responderam"
+      ],
+      "person": "eles"
     }
   ]
 }

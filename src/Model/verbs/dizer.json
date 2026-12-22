@@ -12,14 +12,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a [verdade] sobre o projeto na próxima semana.",
+      "sentence": "Nós {blank} a [verdade] sobre o projeto na próxima semana.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
-        "dirá",
-        "vai dizer"
+        "diremos",
+        "vamos dizer"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} a [resposta] correta na próxima [prova].",
@@ -92,14 +92,34 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} como foi a experiência depois do [evento].",
+      "sentence": "Elas {blank} como foi a experiência depois do [evento].",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
-        "dirá",
-        "vai dizer"
+        "dirão",
+        "vão dizer"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} ao [chefe] que preciso de [férias].",
+      "verb": "dizer",
+      "tense": "futuro",
+      "answers": [
+        "direi",
+        "vou dizer"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} aos [convidados|convidado] onde estacionar.",
+      "verb": "dizer",
+      "tense": "futuro",
+      "answers": [
+        "diremos",
+        "vamos dizer"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a [verdade] sobre a [situação].",
@@ -147,13 +167,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} as [instruções|instrução] claramente.",
+      "sentence": "Nós {blank} as [instruções|instrução] claramente.",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
-        "diz"
+        "dizemos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} sempre a [verdade].",
@@ -192,6 +212,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu sempre {blank} bom dia ao motorista do [ônibus].",
+      "verb": "dizer",
+      "tense": "presente",
+      "answers": [
+        "digo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} para os meus [filhos|filho] que estudar é [importante].",
+      "verb": "dizer",
+      "tense": "presente",
+      "answers": [
+        "digo"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} a [verdade] sobre o que [aconteceu].",
       "verb": "dizer",
       "tense": "pretérito perfeito",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} como se sentia naquele [dia].",
+      "sentence": "Eu {blank} como me sentia naquele [dia].",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
         "disse"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} que estavam [prontos|pronto] para sair.",
@@ -280,6 +318,24 @@
         "disseram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} adeus aos meus [colegas|colega] na [despedida].",
+      "verb": "dizer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "disse"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} sim ao [convite] do [casamento].",
+      "verb": "dizer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "dissemos"
+      ],
+      "person": "nós"
     }
   ]
 }

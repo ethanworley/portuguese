@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito bem em sua [loja] online.",
+      "sentence": "Eu {blank} muito bem na minha [loja] online.",
       "verb": "vender",
       "tense": "presente",
       "answers": [
-        "vende"
+        "vendo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} os produtos na feira todos os [sábados|sábado].",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} [doces|doce] para pagar a [faculdade].",
+      "verb": "vender",
+      "tense": "presente",
+      "answers": [
+        "vendo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [plantas|planta] e [flores|flor] no [mercado].",
+      "verb": "vender",
+      "tense": "presente",
+      "answers": [
+        "vendemos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} meu [carro] ontem.",
       "verb": "vender",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o [celular] antigo.",
+      "sentence": "Eu {blank} o [celular] antigo pela internet.",
       "verb": "vender",
       "tense": "pretérito perfeito",
       "answers": [
-        "vendeu"
+        "vendi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Os amigos de João {blank} os ingressos para o [show].",
@@ -180,6 +198,24 @@
         "vendeu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} minha [coleção] de [selos|selo].",
+      "verb": "vender",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "vendi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} [doces|doce] para pagar a [excursão].",
+      "verb": "vender",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "venderam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} minha [casa] no próximo mês.",
@@ -242,14 +278,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os ingressos para o [show] amanhã.",
+      "sentence": "Eu {blank} os ingressos para o [show] amanhã.",
       "verb": "vender",
       "tense": "futuro",
       "answers": [
-        "venderá",
-        "vai vender"
+        "venderei",
+        "vou vender"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a velha coleção de discos no próximo [ano].",
@@ -280,6 +316,26 @@
         "vamos vender"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o [apartamento] antigo antes da [mudança].",
+      "verb": "vender",
+      "tense": "futuro",
+      "answers": [
+        "venderei",
+        "vou vender"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [artistas|artista] {blank} suas [obras|obra] na [exposição].",
+      "verb": "vender",
+      "tense": "futuro",
+      "answers": [
+        "venderão",
+        "vão vender"
+      ],
+      "person": "eles"
     }
   ]
 }

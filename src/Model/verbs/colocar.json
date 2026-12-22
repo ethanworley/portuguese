@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a mesa para o [jantar].",
+      "sentence": "Eu {blank} a mesa para o [jantar].",
       "verb": "colocar",
       "tense": "presente",
       "answers": [
-        "coloca"
+        "coloco"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as [frutas|fruta] na [geladeira].",
@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} o [celular] para carregar antes de dormir.",
+      "verb": "colocar",
+      "tense": "presente",
+      "answers": [
+        "coloco"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} as [plantas|planta] perto da [janela] no inverno.",
+      "verb": "colocar",
+      "tense": "presente",
+      "answers": [
+        "colocamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} os [quadros|quadro] na [parede] da sala.",
       "verb": "colocar",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [música] para tocar na festa.",
+      "sentence": "Eu {blank} a [música] para tocar na festa.",
       "verb": "colocar",
       "tense": "pretérito perfeito",
       "answers": [
-        "colocou"
+        "coloquei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os [pratos|prato] na mesa antes de servir.",
@@ -182,6 +200,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} a [chave] embaixo do [tapete].",
+      "verb": "colocar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "coloquei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pedreiros|pedreiro] {blank} o piso novo na [cozinha].",
+      "verb": "colocar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "colocaram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} os [livros|livro] na estante amanhã.",
       "verb": "colocar",
       "tense": "futuro",
@@ -192,14 +228,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} as cadeiras na sala de [aula] na próxima semana.",
+      "sentence": "Eu {blank} as cadeiras na sala de [aula] na próxima semana.",
       "verb": "colocar",
       "tense": "futuro",
       "answers": [
-        "colocará",
-        "vai colocar"
+        "colocarei",
+        "vou colocar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as fotos no álbum no [sábado].",
@@ -280,6 +316,26 @@
         "vai colocar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} um [quadro] novo na [sala].",
+      "verb": "colocar",
+      "tense": "futuro",
+      "answers": [
+        "colocarei",
+        "vou colocar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [cortinas|cortina] novas no [quarto].",
+      "verb": "colocar",
+      "tense": "futuro",
+      "answers": [
+        "colocaremos",
+        "vamos colocar"
+      ],
+      "person": "nós"
     }
   ]
 }

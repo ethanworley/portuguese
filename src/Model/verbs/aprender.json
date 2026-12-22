@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} muito sobre a [história] da arte.",
+      "sentence": "Eu {blank} muito sobre a [história] da arte.",
       "verb": "aprender",
       "tense": "pretérito perfeito",
       "answers": [
-        "aprendeu"
+        "aprendi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a dançar no [ano] passado.",
@@ -90,6 +90,24 @@
         "aprendemos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a nadar na [piscina] do clube.",
+      "verb": "aprender",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "aprendi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [pais] {blank} a usar o [celular] sozinhos.",
+      "verb": "aprender",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "aprenderam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} uma nova habilidade no próximo [semestre].",
@@ -172,14 +190,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} sobre culinária italiana em sua próxima [aula] de cozinha.",
+      "sentence": "Eu {blank} sobre culinária italiana na minha próxima [aula] de cozinha.",
       "verb": "aprender",
       "tense": "futuro",
       "answers": [
-        "aprenderá",
-        "vai aprender"
+        "aprenderei",
+        "vou aprender"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Você e eu {blank} a dançar juntos na próxima [festa].",
@@ -190,6 +208,26 @@
         "vamos aprender"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a dirigir antes das [férias].",
+      "verb": "aprender",
+      "tense": "futuro",
+      "answers": [
+        "aprenderei",
+        "vou aprender"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} [gramática] no segundo [semestre].",
+      "verb": "aprender",
+      "tense": "futuro",
+      "answers": [
+        "aprenderão",
+        "vão aprender"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} muito sobre a história do [Brasil].",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a tocar [violão] muito bem.",
+      "sentence": "Eu {blank} a tocar [violão] com um [professor] particular.",
       "verb": "aprender",
       "tense": "presente",
       "answers": [
-        "aprende"
+        "aprendo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} sobre as [mudanças|mudança] climáticas.",
@@ -280,6 +318,24 @@
         "aprendem"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} uma palavra nova em português todo [dia].",
+      "verb": "aprender",
+      "tense": "presente",
+      "answers": [
+        "aprendo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} muito com os [erros|erro] dos outros.",
+      "verb": "aprender",
+      "tense": "presente",
+      "answers": [
+        "aprendemos"
+      ],
+      "person": "nós"
     }
   ]
 }

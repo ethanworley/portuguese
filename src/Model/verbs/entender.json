@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a matéria para o [teste] na semana passada.",
+      "sentence": "Eu {blank} a matéria para o [teste] na semana passada.",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
-        "entendeu"
+        "entendi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a [situação] e decidiram atuar.",
@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu não {blank} a [pergunta] da professora.",
+      "verb": "entender",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "entendi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [clientes|cliente] {blank} o [motivo] do atraso.",
+      "verb": "entender",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "entenderam"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} o que você está [dizendo|dizer].",
       "verb": "entender",
       "tense": "presente",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os conceitos apresentados na [aula].",
+      "sentence": "Eu {blank} os conceitos apresentados na [aula].",
       "verb": "entender",
       "tense": "presente",
       "answers": [
-        "entende"
+        "entendo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} que a [tarefa] é importante.",
@@ -173,13 +191,31 @@
       "person": "ele"
     },
     {
-      "sentence": "Meu irmão {blank} tudo o que acontece na [escola].",
+      "sentence": "Meus irmãos {blank} tudo o que acontece na [escola].",
       "verb": "entender",
       "tense": "presente",
       "answers": [
-        "entende"
+        "entendem"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} a [língua] melhor do que falo.",
+      "verb": "entender",
+      "tense": "presente",
+      "answers": [
+        "entendo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} por que você está com [raiva].",
+      "verb": "entender",
+      "tense": "presente",
+      "answers": [
+        "entendemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a matéria antes do [exame].",
@@ -280,6 +316,26 @@
         "vamos entender"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} melhor o [contrato] depois da [explicação].",
+      "verb": "entender",
+      "tense": "futuro",
+      "answers": [
+        "entenderei",
+        "vou entender"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} a [gramática] com mais prática.",
+      "verb": "entender",
+      "tense": "futuro",
+      "answers": [
+        "entenderão",
+        "vão entender"
+      ],
+      "person": "eles"
     }
   ]
 }

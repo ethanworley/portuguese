@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito bem [aqui].",
+      "sentence": "Eu {blank} muito bem [aqui].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
-        "vive"
+        "vivo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a vida do [jeito] que desejam.",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} sozinho com meu [gato].",
+      "verb": "viver",
+      "tense": "presente",
+      "answers": [
+        "vivo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} de forma mais [sustentável] agora.",
+      "verb": "viver",
+      "tense": "presente",
+      "answers": [
+        "vivemos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} em São Paulo por cinco [anos|ano].",
       "verb": "viver",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} tantas [aventuras|aventura] na sua [infância].",
+      "sentence": "Eu {blank} tantas [aventuras|aventura] na minha [infância].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
-        "viveu"
+        "vivi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} na [Europa] durante um [semestre].",
@@ -180,6 +198,24 @@
         "vivemos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o melhor [momento] da minha vida no [casamento].",
+      "verb": "viver",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "vivi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [avós] {blank} juntos por sessenta anos.",
+      "verb": "viver",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "viveram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} em Paris durante o próximo [verão].",
@@ -272,14 +308,34 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um [futuro] [brilhante] pela frente.",
+      "sentence": "Vocês {blank} um [futuro] [brilhante] pela frente.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
-        "viverá",
-        "vai viver"
+        "viverão",
+        "vão viver"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} perto da [praia] quando me aposentar.",
+      "verb": "viver",
+      "tense": "futuro",
+      "answers": [
+        "viverei",
+        "vou viver"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} um [ano] inteiro no exterior.",
+      "verb": "viver",
+      "tense": "futuro",
+      "answers": [
+        "viverei",
+        "vou viver"
+      ],
+      "person": "eu"
     }
   ]
 }

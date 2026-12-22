@@ -92,6 +92,24 @@
       "person": "eu"
     },
     {
+      "sentence": "Eu {blank} a [coleção] de selos do meu avô.",
+      "verb": "completar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "completei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} a [trilha] em quatro horas.",
+      "verb": "completar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "completamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} meu [projeto] até o final da semana.",
       "verb": "completar",
       "tense": "futuro",
@@ -192,6 +210,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} dez anos na [empresa] em março.",
+      "verb": "completar",
+      "tense": "futuro",
+      "answers": [
+        "completarei",
+        "vou completar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [maratona] mesmo se chover.",
+      "verb": "completar",
+      "tense": "futuro",
+      "answers": [
+        "completarei",
+        "vou completar"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} meu trabalho todos os [dias|dia].",
       "verb": "completar",
       "tense": "presente",
@@ -280,6 +318,24 @@
         "completam"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} trinta anos na [sexta-feira].",
+      "verb": "completar",
+      "tense": "presente",
+      "answers": [
+        "completo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [formulário] com meus dados pessoais.",
+      "verb": "completar",
+      "tense": "presente",
+      "answers": [
+        "completo"
+      ],
+      "person": "eu"
     }
   ]
 }

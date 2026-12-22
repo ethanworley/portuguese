@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} [esperar] por muito tempo.",
+      "sentence": "Eu {blank} [esperar] na [fila].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
-        "odeia"
+        "odeio"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} que as pessoas não respeitem as [regras|regra].",
@@ -74,13 +74,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} fazer trabalho em [grupo].",
+      "sentence": "Vocês {blank} fazer trabalho em [grupo]?",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
-        "odeia"
+        "odeiam"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "O João {blank} o trânsito caótico da [cidade].",
@@ -90,6 +90,24 @@
         "odeia"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} lavar [louça].",
+      "verb": "odiar",
+      "tense": "presente",
+      "answers": [
+        "odeio"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [trânsito] de sexta-feira à tarde.",
+      "verb": "odiar",
+      "tense": "presente",
+      "answers": [
+        "odiamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o [filme] que você recomendou.",
@@ -128,13 +146,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a [apresentação] do projeto.",
+      "sentence": "Eu {blank} a [apresentação] do projeto.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
-        "odiou"
+        "odiei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "João {blank} a [ideia] de mudar de trabalho.",
@@ -164,13 +182,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [forma] como ele falou com você.",
+      "sentence": "Vocês {blank} a [forma] como ele falou com vocês.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
-        "odiou"
+        "odiaram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Francisco {blank} a [maneira] como as coisas foram organizadas.",
@@ -180,6 +198,24 @@
         "odiou"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} o [frio] de Lisboa no inverno.",
+      "verb": "odiar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "odiei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} a [prova] surpresa.",
+      "verb": "odiar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "odiaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o calor do [verão].",
@@ -280,6 +316,26 @@
         "vamos odiar"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} ficar longe da [família] no Natal.",
+      "verb": "odiar",
+      "tense": "futuro",
+      "answers": [
+        "odiarei",
+        "vou odiar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} acordar às cinco para o [voo].",
+      "verb": "odiar",
+      "tense": "futuro",
+      "answers": [
+        "odiarei",
+        "vou odiar"
+      ],
+      "person": "eu"
     }
   ]
 }

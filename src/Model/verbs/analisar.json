@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o desempenho da [equipe] no último mês.",
+      "sentence": "Eu {blank} o [desempenho] da [equipe] no último mês.",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
-        "analisou"
+        "analisei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Luis {blank} as vantagens e desvantagens da [proposta].",
@@ -84,6 +84,24 @@
     },
     {
       "sentence": "As professoras {blank} os trabalhos dos [alunos|aluno] ontem.",
+      "verb": "analisar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "analisaram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} cada [detalhe] da [proposta] ontem à noite.",
+      "verb": "analisar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "analisei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [médicos|médico] {blank} os exames do paciente com calma.",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -192,6 +210,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} o [mercado] antes de [investir].",
+      "verb": "analisar",
+      "tense": "futuro",
+      "answers": [
+        "analisarei",
+        "vou analisar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [professores|professor] {blank} as [provas|prova] no fim de semana.",
+      "verb": "analisar",
+      "tense": "futuro",
+      "answers": [
+        "analisarão",
+        "vão analisar"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} todos os [dados|dado] antes da reunião.",
       "verb": "analisar",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as [alternativas|alternativa] disponíveis.",
+      "sentence": "Eu {blank} as [alternativas|alternativa] disponíveis.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
-        "analisa"
+        "analiso"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} o cenário antes de tomar a [decisão].",
@@ -280,6 +318,24 @@
         "analisa"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} os [custos|custo] da [viagem] antes de comprar as passagens.",
+      "verb": "analisar",
+      "tense": "presente",
+      "answers": [
+        "analiso"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [desempenho] da [equipe] no fim de cada mês.",
+      "verb": "analisar",
+      "tense": "presente",
+      "answers": [
+        "analisamos"
+      ],
+      "person": "nós"
     }
   ]
 }

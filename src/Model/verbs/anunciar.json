@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as boas [notícias|notícia] para toda a [equipe].",
+      "sentence": "Eu {blank} as boas [notícias|notícia] para toda a [equipe].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
-        "anunciou"
+        "anunciei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os resultados do [concurso] no mês passado.",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} meu [casamento] para a [família] no domingo.",
+      "verb": "anunciar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "anunciei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "As [lojas|loja] {blank} grandes descontos para o [feriado].",
+      "verb": "anunciar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "anunciaram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Ela {blank} as [novidades|novidade] na próxima [reunião].",
       "verb": "anunciar",
       "tense": "futuro",
@@ -142,14 +160,14 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a nova [campanha] publicitária em breve.",
+      "sentence": "Eu {blank} a nova [campanha] publicitária em breve.",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
-        "anunciará",
-        "vai anunciar"
+        "anunciarei",
+        "vou anunciar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} as novas regras na próxima [semana].",
@@ -192,6 +210,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} minha [decisão] no fim do [mês].",
+      "verb": "anunciar",
+      "tense": "futuro",
+      "answers": [
+        "anunciarei",
+        "vou anunciar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [diretores|diretor] {blank} o novo [horário] de trabalho amanhã.",
+      "verb": "anunciar",
+      "tense": "futuro",
+      "answers": [
+        "anunciarão",
+        "vão anunciar"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} que o [projeto] foi um [sucesso].",
       "verb": "anunciar",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre a [verdade]!",
+      "sentence": "Todo ano, eu {blank} os vencedores do [concurso].",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
-        "anuncia"
+        "anuncio"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os resultados da [pesquisa] todos os anos.",
@@ -280,6 +318,24 @@
         "anunciam"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} os [horários|horário] dos voos no [aeroporto].",
+      "verb": "anunciar",
+      "tense": "presente",
+      "answers": [
+        "anuncio"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [lançamento] do álbum hoje à noite.",
+      "verb": "anunciar",
+      "tense": "presente",
+      "answers": [
+        "anunciamos"
+      ],
+      "person": "nós"
     }
   ]
 }

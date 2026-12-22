@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a uma [festa] amanhã?",
+      "sentence": "Vocês {blank} a uma [festa] amanhã?",
       "verb": "ir",
       "tense": "presente",
       "answers": [
-        "vai"
+        "vão"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "João {blank} ao [parque] com os amigos.",
@@ -90,6 +90,24 @@
         "vamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} à [academia] três vezes por semana.",
+      "verb": "ir",
+      "tense": "presente",
+      "answers": [
+        "vou"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} de [metrô] para o trabalho.",
+      "verb": "ir",
+      "tense": "presente",
+      "answers": [
+        "vou"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} ao [cinema] com os meus amigos no sábado passado.",
@@ -182,6 +200,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} a [Lisboa] nas [férias] de julho.",
+      "verb": "ir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fui"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} ao [dentista] na terça.",
+      "verb": "ir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fui"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} ao [cinema] amanhã.",
       "verb": "ir",
       "tense": "futuro",
@@ -214,14 +250,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} [estudar] para a [prova] na próxima terça.",
+      "sentence": "Eu {blank} [estudar] para a [prova] na próxima terça.",
       "verb": "ir",
       "tense": "futuro",
       "answers": [
-        "vai",
-        "irá"
+        "irei",
+        "vou"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} à [praia] no próximo mês.",
@@ -277,15 +313,37 @@
       "person": "ele"
     },
     {
-      "sentence": "Meu pai {blank} ao [médico] na próxima semana.",
+      "sentence": "Meus pais {blank} ao [médico] na próxima semana.",
       "verb": "ir",
       "tense": "futuro",
       "answers": [
-        "irá",
-        "vai",
-        "vai ir"
+        "irão",
+        "vão",
+        "vão ir"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} ao [casamento] da minha prima em maio.",
+      "verb": "ir",
+      "tense": "futuro",
+      "answers": [
+        "irei",
+        "vou",
+        "vou ir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} de [ônibus] até o [centro].",
+      "verb": "ir",
+      "tense": "futuro",
+      "answers": [
+        "iremos",
+        "vamos",
+        "vamos ir"
+      ],
+      "person": "nós"
     }
   ]
 }

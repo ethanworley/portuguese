@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} do projeto em [equipe] neste [semestre].",
+      "sentence": "Eu {blank} do projeto em [equipe] neste [semestre].",
       "verb": "participar",
       "tense": "presente",
       "answers": [
-        "participa"
+        "participo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} de várias [competições|competição] de dança.",
@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} de uma [banda] nos fins de semana.",
+      "verb": "participar",
+      "tense": "presente",
+      "answers": [
+        "participo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Muitos [artistas|artista] {blank} do [festival] todo ano.",
+      "verb": "participar",
+      "tense": "presente",
+      "answers": [
+        "participam"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} da reunião [ontem] à tarde.",
       "verb": "participar",
       "tense": "pretérito perfeito",
@@ -137,13 +155,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} da [conferência] online organizada pela [faculdade].",
+      "sentence": "Eu {blank} da [conferência] online organizada pela [faculdade].",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
-        "participou"
+        "participei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Maria e eu {blank} do projeto de [grupo].",
@@ -180,6 +198,24 @@
         "participamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} da [maratona] de São Paulo.",
+      "verb": "participar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "participei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [avós] {blank} do [concurso] de dança do bairro.",
+      "verb": "participar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "participaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} da [reunião] amanhã.",
@@ -280,6 +316,26 @@
         "vão participar"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} do [intercâmbio] no ano que vem.",
+      "verb": "participar",
+      "tense": "futuro",
+      "answers": [
+        "participarei",
+        "vou participar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} do [debate] na rádio amanhã.",
+      "verb": "participar",
+      "tense": "futuro",
+      "answers": [
+        "participarei",
+        "vou participar"
+      ],
+      "person": "eu"
     }
   ]
 }

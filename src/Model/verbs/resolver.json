@@ -65,13 +65,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} o [problema] de matemática rapidamente.",
+      "sentence": "Eu {blank} o [problema] de matemática rapidamente.",
       "verb": "resolver",
       "tense": "pretérito perfeito",
       "answers": [
-        "resolveu"
+        "resolvi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a [situação] antes da reunião.",
@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} mudar de [emprego].",
+      "verb": "resolver",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "resolvi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pedreiros|pedreiro] {blank} o vazamento no [telhado].",
+      "verb": "resolver",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "resolveram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} o [problema] até amanhã.",
       "verb": "resolver",
       "tense": "futuro",
@@ -102,14 +120,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a [situação] antes do [prazo].",
+      "sentence": "Nós {blank} a [situação] antes do [prazo].",
       "verb": "resolver",
       "tense": "futuro",
       "answers": [
-        "resolverá",
-        "vai resolver"
+        "resolveremos",
+        "vamos resolver"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} todos os [desafios|desafio] com calma.",
@@ -192,6 +210,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} a questão do [aluguel] com o [proprietário].",
+      "verb": "resolver",
+      "tense": "futuro",
+      "answers": [
+        "resolverei",
+        "vou resolver"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} os [exercícios|exercício] de [gramática] hoje à noite.",
+      "verb": "resolver",
+      "tense": "futuro",
+      "answers": [
+        "resolverei",
+        "vou resolver"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} os [problemas|problema] de matemática para a [prova].",
       "verb": "resolver",
       "tense": "presente",
@@ -201,13 +239,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} todas as questões durante a [aula].",
+      "sentence": "Eu {blank} todas as questões durante a [aula].",
       "verb": "resolver",
       "tense": "presente",
       "answers": [
-        "resolve"
+        "resolvo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os [desafios|desafio] da [empresa] com eficiência.",
@@ -280,6 +318,24 @@
         "resolvem"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} tudo pelo [telefone] hoje em dia.",
+      "verb": "resolver",
+      "tense": "presente",
+      "answers": [
+        "resolvo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} os [conflitos|conflito] conversando.",
+      "verb": "resolver",
+      "tense": "presente",
+      "answers": [
+        "resolvemos"
+      ],
+      "person": "nós"
     }
   ]
 }

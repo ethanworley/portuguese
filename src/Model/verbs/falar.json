@@ -102,6 +102,26 @@
       "person": "eu"
     },
     {
+      "sentence": "Eu {blank} com o [chefe] sobre as minhas [férias].",
+      "verb": "falar",
+      "tense": "futuro",
+      "answers": [
+        "falarei",
+        "vou falar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} com a [diretora|diretor] da escola na terça.",
+      "verb": "falar",
+      "tense": "futuro",
+      "answers": [
+        "falaremos",
+        "vamos falar"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} com você sobre o projeto [ontem].",
       "verb": "falar",
       "tense": "pretérito perfeito",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} com seu amigo sobre a [viagem] recentemente.",
+      "sentence": "Eu {blank} com meu amigo sobre a [viagem] recentemente.",
       "verb": "falar",
       "tense": "pretérito perfeito",
       "answers": [
-        "falou"
+        "falei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Lucas {blank} com a gerente sobre a [apresentação] na sexta-feira passada.",
@@ -183,13 +203,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} para mim sobre a sua experiência na [conferência].",
+      "sentence": "Vocês {blank} sobre a sua experiência na [conferência].",
       "verb": "falar",
       "tense": "pretérito perfeito",
       "answers": [
-        "falou"
+        "falaram"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} com o [médico] sobre a [dor] nas costas.",
+      "verb": "falar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "falei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} ao [telefone] por duas horas.",
+      "verb": "falar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "falamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} com meus amigos todos os [dias|dia].",
@@ -201,13 +239,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} muito bem [em público].",
+      "sentence": "Eu {blank} melhor [em público] agora.",
       "verb": "falar",
       "tense": "presente",
       "answers": [
-        "fala"
+        "falo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sobre o projeto na [reunião].",
@@ -280,6 +318,24 @@
         "falam"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} com minha [mãe] por vídeo aos domingos.",
+      "verb": "falar",
+      "tense": "presente",
+      "answers": [
+        "falo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} português com as [crianças|criança] em casa.",
+      "verb": "falar",
+      "tense": "presente",
+      "answers": [
+        "falamos"
+      ],
+      "person": "nós"
     }
   ]
 }

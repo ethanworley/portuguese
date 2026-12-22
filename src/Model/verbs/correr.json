@@ -83,13 +83,31 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} para pegar o [ônibus].",
+      "sentence": "Eu {blank} para pegar o [ônibus].",
       "verb": "correr",
       "tense": "pretérito perfeito",
       "answers": [
-        "correu"
+        "corri"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} minha primeira [maratona] em [São Paulo].",
+      "verb": "correr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "corri"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [cachorros|cachorro] {blank} atrás da bola no [quintal].",
+      "verb": "correr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "correram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a corrida [amanhã] cedo.",
@@ -192,6 +210,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} na [praia] quando o sol nascer.",
+      "verb": "correr",
+      "tense": "futuro",
+      "answers": [
+        "correrei",
+        "vou correr"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} dez quilômetros no próximo [treino].",
+      "verb": "correr",
+      "tense": "futuro",
+      "answers": [
+        "correrei",
+        "vou correr"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} todos os dias no [parque].",
       "verb": "correr",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre para se manter [saudável].",
+      "sentence": "Eu {blank} sempre para me manter [saudável].",
       "verb": "correr",
       "tense": "presente",
       "answers": [
-        "corre"
+        "corro"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} na pista todos os [sábados|sábado].",
@@ -280,6 +318,24 @@
         "corre"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} cinco quilômetros antes do [café] da manhã.",
+      "verb": "correr",
+      "tense": "presente",
+      "answers": [
+        "corro"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} para não perder o [trem].",
+      "verb": "correr",
+      "tense": "presente",
+      "answers": [
+        "corremos"
+      ],
+      "person": "nós"
     }
   ]
 }

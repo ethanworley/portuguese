@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre [na hora certa].",
+      "sentence": "Eu sempre {blank} [na hora certa].",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
-        "entra"
+        "entro"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "João {blank} na festa com toda a [família].",
@@ -90,6 +90,24 @@
         "entra"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} no [site] para ver as [notícias|notícia].",
+      "verb": "entrar",
+      "tense": "presente",
+      "answers": [
+        "entro"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} no [metrô] na estação central.",
+      "verb": "entrar",
+      "tense": "presente",
+      "answers": [
+        "entramos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} na festa amanhã à [noite].",
@@ -152,14 +170,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Se você quiser, {blank} na [reunião] comigo.",
+      "sentence": "Se vocês quiserem, {blank} na [reunião] comigo.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
-        "entrará",
-        "vai entrar"
+        "entrarão",
+        "vão entrar"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} na nova [casa] até o final do mês.",
@@ -190,6 +208,26 @@
         "vai entrar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} na [piscina] depois do almoço.",
+      "verb": "entrar",
+      "tense": "futuro",
+      "answers": [
+        "entrarei",
+        "vou entrar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} no [concurso] de fotografia deste ano.",
+      "verb": "entrar",
+      "tense": "futuro",
+      "answers": [
+        "entraremos",
+        "vamos entrar"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} na festa ontem à [noite].",
@@ -280,6 +318,24 @@
         "entraram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} na [faculdade] no ano passado.",
+      "verb": "entrar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "entrei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} no [elevador] sem ver ninguém.",
+      "verb": "entrar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "entrei"
+      ],
+      "person": "eu"
     }
   ]
 }

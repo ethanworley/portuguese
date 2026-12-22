@@ -47,13 +47,13 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} muito bem a explicação do [professor].",
+      "sentence": "Nós {blank} com atenção a explicação do [professor].",
       "verb": "ouvir",
       "tense": "presente",
       "answers": [
-        "ouve"
+        "ouvimos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o que está [acontecendo|acontecer]?",
@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} [barulho] de obra o dia inteiro.",
+      "verb": "ouvir",
+      "tense": "presente",
+      "answers": [
+        "ouço"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} os [pássaros|pássaro] cantando pela [janela].",
+      "verb": "ouvir",
+      "tense": "presente",
+      "answers": [
+        "ouço"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} as [músicas|música] novas do artista.",
       "verb": "ouvir",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [notícia] sobre a festa?",
+      "sentence": "Eu {blank} a [notícia] sobre a festa no rádio.",
       "verb": "ouvir",
       "tense": "pretérito perfeito",
       "answers": [
-        "ouviu"
+        "ouvi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os conselhos do [professor].",
@@ -182,6 +200,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} o [conselho] da minha [mãe].",
+      "verb": "ouvir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "ouvi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} a [palestra] em silêncio.",
+      "verb": "ouvir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "ouviram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} a [música] nova que você recomendou.",
       "verb": "ouvir",
       "tense": "futuro",
@@ -212,14 +248,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um ótimo podcast na próxima [semana].",
+      "sentence": "Nós {blank} um ótimo podcast na [viagem].",
       "verb": "ouvir",
       "tense": "futuro",
       "answers": [
-        "ouvirá",
-        "vai ouvir"
+        "ouviremos",
+        "vamos ouvir"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} o novo [álbum] da [banda] que amam.",
@@ -280,6 +316,26 @@
         "vai ouvir"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} sua [opinião] antes de [decidir].",
+      "verb": "ouvir",
+      "tense": "futuro",
+      "answers": [
+        "ouvirei",
+        "vou ouvir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [juízes|juiz] {blank} os dois lados antes da [decisão].",
+      "verb": "ouvir",
+      "tense": "futuro",
+      "answers": [
+        "ouvirão",
+        "vão ouvir"
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as consequências da sua [decisão]?",
+      "sentence": "Eu {blank} as consequências da minha [decisão].",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
-        "considerou"
+        "considerei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Os alunos {blank} a [proposta] do [professor].",
@@ -90,6 +90,24 @@
         "consideramos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} morar em [Lisboa] por um tempo.",
+      "verb": "considerar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "considerei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [juízes|juiz] {blank} o [desempenho] dela excelente.",
+      "verb": "considerar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "consideraram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} todas as [opções|opção] antes de [decidir].",
@@ -182,14 +200,34 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as consequências da [decisão].",
+      "sentence": "Eu {blank} as consequências da [decisão] com calma.",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
-        "considerará",
-        "vai considerar"
+        "considerarei",
+        "vou considerar"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [oferta] de emprego com cuidado.",
+      "verb": "considerar",
+      "tense": "futuro",
+      "answers": [
+        "considerarei",
+        "vou considerar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [clientes|cliente] {blank} o [custo] antes de qualquer coisa.",
+      "verb": "considerar",
+      "tense": "futuro",
+      "answers": [
+        "considerarão",
+        "vão considerar"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} as [opções|opção] disponíveis antes de [decidir].",
@@ -280,6 +318,24 @@
         "consideramos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a Ana uma [amiga|amigo] de verdade.",
+      "verb": "considerar",
+      "tense": "presente",
+      "answers": [
+        "considero"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [saúde] mais importante que o [dinheiro].",
+      "verb": "considerar",
+      "tense": "presente",
+      "answers": [
+        "considero"
+      ],
+      "person": "eu"
     }
   ]
 }

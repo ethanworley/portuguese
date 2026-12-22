@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} do [trabalho] mais tarde na sexta-feira.",
+      "sentence": "Eu {blank} do [trabalho] mais tarde na sexta-feira.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
-        "saiu"
+        "saí"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} rapidamente quando viu a [chuva].",
@@ -56,13 +56,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} antes do [amanhecer] para a corrida.",
+      "sentence": "Eu {blank} antes do [amanhecer] para a corrida.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
-        "saiu"
+        "saí"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ele {blank} da [reunião] quando a [discussão] começou.",
@@ -90,6 +90,24 @@
         "saíram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Nós {blank} da [festa] antes da meia-noite.",
+      "verb": "sair",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "saímos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Nós {blank} de [férias] em janeiro.",
+      "verb": "sair",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "saímos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} mais cedo [amanhã].",
@@ -122,14 +140,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} da [escola] mais tarde.",
+      "sentence": "Vocês {blank} da [escola] mais tarde.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
-        "sairá",
-        "vai sair"
+        "sairão",
+        "vão sair"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} para a [viagem] no domingo.",
@@ -190,6 +208,26 @@
         "vou sair"
       ],
       "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} do [emprego] no fim do mês.",
+      "verb": "sair",
+      "tense": "futuro",
+      "answers": [
+        "sairei",
+        "vou sair"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} de [casa] às seis para evitar o [trânsito].",
+      "verb": "sair",
+      "tense": "futuro",
+      "answers": [
+        "sairemos",
+        "vamos sair"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} com meus amigos depois da [escola].",
@@ -280,6 +318,24 @@
         "saímos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} do [escritório] às seis.",
+      "verb": "sair",
+      "tense": "presente",
+      "answers": [
+        "saio"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu raramente {blank} à [noite] durante a semana.",
+      "verb": "sair",
+      "tense": "presente",
+      "answers": [
+        "saio"
+      ],
+      "person": "eu"
     }
   ]
 }

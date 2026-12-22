@@ -12,14 +12,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} os eventos para o próximo [ano].",
+      "sentence": "Eu {blank} os eventos para o próximo [ano].",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
-        "organizará",
-        "vai organizar"
+        "organizarei",
+        "vou organizar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a [conferência] em dezembro.",
@@ -92,14 +92,34 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} um seminário no próximo [semestre].",
+      "sentence": "Vocês {blank} um seminário no próximo [semestre].",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
-        "organizaremos",
-        "vamos organizar"
+        "organizarão",
+        "vão organizar"
       ],
-      "person": "nós"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} uma [excursão] para a [turma].",
+      "verb": "organizar",
+      "tense": "futuro",
+      "answers": [
+        "organizarei",
+        "vou organizar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [colegas|colega] {blank} uma [despedida] para o [chefe].",
+      "verb": "organizar",
+      "tense": "futuro",
+      "answers": [
+        "organizarão",
+        "vão organizar"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a festa do meu amigo no [sábado] passado.",
@@ -174,13 +194,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a [conferência] de [tecnologia] no último mês.",
+      "sentence": "Nós {blank} a [conferência] de [tecnologia] no último mês.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
-        "organizou"
+        "organizamos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "João e Ana {blank} um [jantar] beneficente ontem à [noite].",
@@ -190,6 +210,24 @@
         "organizaram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} as [fotos|foto] da viagem num [álbum].",
+      "verb": "organizar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "organizei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} todos os [documentos|documento] para a [mudança].",
+      "verb": "organizar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "organizei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} a festa de [aniversário] do João.",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [equipe] para o projeto.",
+      "sentence": "Eu {blank} a [equipe] para o projeto.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
-        "organiza"
+        "organizo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a [agenda] de [reuniões|reunião] semanalmente.",
@@ -280,6 +318,24 @@
         "organizamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} minhas [roupas|roupa] por cor.",
+      "verb": "organizar",
+      "tense": "presente",
+      "answers": [
+        "organizo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pais] {blank} a [festa] junina da escola todo ano.",
+      "verb": "organizar",
+      "tense": "presente",
+      "answers": [
+        "organizam"
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -32,14 +32,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} de mais [informações|informação] sobre o evento.",
+      "sentence": "Eu {blank} de mais [informações|informação] sobre o evento.",
       "verb": "precisar",
       "tense": "futuro",
       "answers": [
-        "precisará",
-        "vai precisar"
+        "precisarei",
+        "vou precisar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} de [apoio] durante a [mudança].",
@@ -92,14 +92,34 @@
       "person": "ele"
     },
     {
-      "sentence": "Meu pai {blank} de ajuda com o [carro].",
+      "sentence": "Nós {blank} de ajuda com o [carro].",
       "verb": "precisar",
       "tense": "futuro",
       "answers": [
-        "precisará",
-        "vai precisar"
+        "precisaremos",
+        "vamos precisar"
       ],
-      "person": "ele"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} de uma [jaqueta] para o [inverno] em Lisboa.",
+      "verb": "precisar",
+      "tense": "futuro",
+      "answers": [
+        "precisarei",
+        "vou precisar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} de um [laptop] para o curso.",
+      "verb": "precisar",
+      "tense": "futuro",
+      "answers": [
+        "precisarão",
+        "vão precisar"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} de um [plano] melhor para o projeto.",
@@ -147,13 +167,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} de [informações|informação] adicionais sobre o [curso].",
+      "sentence": "Eu {blank} de [informações|informação] adicionais sobre o [curso].",
       "verb": "precisar",
       "tense": "presente",
       "answers": [
-        "precisa"
+        "preciso"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ana {blank} de um [carro] novo para ir ao trabalho.",
@@ -183,13 +203,31 @@
       "person": "nós"
     },
     {
-      "sentence": "Marcos {blank} de [apoio] para sua nova [ideia].",
+      "sentence": "Os [artistas|artista] {blank} de [apoio] para suas novas [ideias|ideia].",
       "verb": "precisar",
       "tense": "presente",
       "answers": [
-        "precisa"
+        "precisam"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} de um [café] para acordar.",
+      "verb": "precisar",
+      "tense": "presente",
+      "answers": [
+        "preciso"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "As [plantas|planta] {blank} de sol e água.",
+      "verb": "precisar",
+      "tense": "presente",
+      "answers": [
+        "precisam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} de [ajuda] para terminar o [projeto].",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} de um [carro] para ir ao trabalho ontem.",
+      "sentence": "Eu {blank} de um [carro] para ir ao trabalho ontem.",
       "verb": "precisar",
       "tense": "pretérito perfeito",
       "answers": [
-        "precisou"
+        "precisei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} de mais tempo para terminar a [tarefa].",
@@ -274,6 +312,24 @@
     },
     {
       "sentence": "Elas {blank} de [apoio] emocional durante o [processo].",
+      "verb": "precisar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "precisaram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} de [óculos] para ler as legendas.",
+      "verb": "precisar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "precisei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [médicos|médico] {blank} de mais [equipamentos|equipamento] no hospital.",
       "verb": "precisar",
       "tense": "pretérito perfeito",
       "answers": [

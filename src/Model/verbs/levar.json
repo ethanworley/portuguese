@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} uma hora para chegar ao [trabalho].",
+      "verb": "levar",
+      "tense": "presente",
+      "answers": [
+        "levo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [sobremesa] para o [almoço] de domingo.",
+      "verb": "levar",
+      "tense": "presente",
+      "answers": [
+        "levamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Ela {blank} os [livros|livro] para a [biblioteca].",
       "verb": "levar",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a bolsa para a [escola] na semana passada.",
+      "sentence": "Eu {blank} a bolsa para a [escola] na semana passada.",
       "verb": "levar",
       "tense": "pretérito perfeito",
       "answers": [
-        "levou"
+        "levei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} o [carro] para o mecânico.",
@@ -173,13 +191,31 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} [frutas|fruta] frescas para o [piquenique].",
+      "sentence": "Nós {blank} [frutas|fruta] frescas para o [piquenique].",
       "verb": "levar",
       "tense": "pretérito perfeito",
       "answers": [
-        "levou"
+        "levamos"
       ],
-      "person": "ele"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} dois anos para terminar o [livro].",
+      "verb": "levar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "levei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} [vinho] para o [jantar].",
+      "verb": "levar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "levaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} os [livros|livro] para a [biblioteca] amanhã.",
@@ -192,14 +228,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} seu irmão para o [show] na próxima semana.",
+      "sentence": "Eu {blank} meu irmão para o [show] na próxima semana.",
       "verb": "levar",
       "tense": "futuro",
       "answers": [
-        "levará",
-        "vai levar"
+        "levarei",
+        "vou levar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as [crianças|criança] ao [parque] no sábado.",
@@ -280,6 +316,26 @@
         "vamos levar"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a [mala] grande na [viagem].",
+      "verb": "levar",
+      "tense": "futuro",
+      "answers": [
+        "levarei",
+        "vou levar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [pais] {blank} a [sobremesa] para o [jantar].",
+      "verb": "levar",
+      "tense": "futuro",
+      "answers": [
+        "levarão",
+        "vão levar"
+      ],
+      "person": "eles"
     }
   ]
 }

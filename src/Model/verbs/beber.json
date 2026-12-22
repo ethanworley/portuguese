@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito refrigerante na festa de [aniversário].",
+      "sentence": "Eu {blank} muito refrigerante na festa de [aniversário].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
-        "bebeu"
+        "bebi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Lucas {blank} vinho tinto em seu [jantar].",
@@ -65,13 +65,13 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} um chá relaxante à [noite].",
+      "sentence": "João e Ana {blank} um chá relaxante à [noite].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
-        "bebeu"
+        "beberam"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} muita água durante a [trilha].",
@@ -90,6 +90,24 @@
         "bebeu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} um [vinho] português delicioso em [Lisboa].",
+      "verb": "beber",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "bebi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [limonada] no [piquenique].",
+      "verb": "beber",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "bebemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} um [copo] de água antes da [reunião].",
@@ -162,14 +180,14 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} chá gelado no [verão].",
+      "sentence": "Vocês {blank} chá gelado no [verão].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
-        "beberá",
-        "vai beber"
+        "beberão",
+        "vão beber"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} cerveja na próxima [festa].",
@@ -190,6 +208,26 @@
         "vão beber"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} menos [café] a partir de segunda-feira.",
+      "verb": "beber",
+      "tense": "futuro",
+      "answers": [
+        "beberei",
+        "vou beber"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} água de coco quando chegarmos à [praia].",
+      "verb": "beber",
+      "tense": "futuro",
+      "answers": [
+        "beberemos",
+        "vamos beber"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} água todos os [dias|dia].",
@@ -228,13 +266,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} água mineral no [trabalho].",
+      "sentence": "Eu {blank} água mineral no [trabalho].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
-        "bebe"
+        "bebo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Maria {blank} chá todos os [dias|dia].",
@@ -280,6 +318,24 @@
         "bebe"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} [leite] quente quando estou com [frio].",
+      "verb": "beber",
+      "tense": "presente",
+      "answers": [
+        "bebo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [avós] {blank} chá de [erva] cidreira à noite.",
+      "verb": "beber",
+      "tense": "presente",
+      "answers": [
+        "bebem"
+      ],
+      "person": "eles"
     }
   ]
 }

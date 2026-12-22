@@ -32,14 +32,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} [resolver] esse [problema] rapidamente.",
+      "sentence": "Eu {blank} [resolver] esse [problema] rapidamente.",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
-        "conseguirá",
-        "vai conseguir"
+        "conseguirei",
+        "vou conseguir"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} encontrar uma [solução] para a [disputa].",
@@ -102,6 +102,26 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} correr a [maratona] inteira desta vez.",
+      "verb": "conseguir",
+      "tense": "futuro",
+      "answers": [
+        "conseguirei",
+        "vou conseguir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} terminar o [mural] até sexta.",
+      "verb": "conseguir",
+      "tense": "futuro",
+      "answers": [
+        "conseguirão",
+        "vão conseguir"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} sempre concluir meus [projetos|projeto] [a tempo].",
       "verb": "conseguir",
       "tense": "presente",
@@ -156,13 +176,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} praticar o idioma todos os [dias|dia].",
+      "sentence": "Eu {blank} praticar o idioma todos os [dias|dia].",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
-        "consegue"
+        "consigo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} manter o foco nos [estudos|estudo].",
@@ -192,6 +212,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu não {blank} dormir com [barulho].",
+      "verb": "conseguir",
+      "tense": "presente",
+      "answers": [
+        "consigo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} ver as notas no [site].",
+      "verb": "conseguir",
+      "tense": "presente",
+      "answers": [
+        "conseguem"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} [resolver] o [problema] rapidamente.",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} encontrar o caminho [certo] para o [restaurante].",
+      "sentence": "Eu {blank} encontrar o caminho [certo] para o [restaurante].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
-        "conseguiu"
+        "consegui"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "João {blank} comprar os ingressos para o [show].",
@@ -280,6 +318,24 @@
         "conseguiu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu finalmente {blank} um [emprego] na minha área.",
+      "verb": "conseguir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "consegui"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [médicos|médico] {blank} salvar o paciente.",
+      "verb": "conseguir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "conseguiram"
+      ],
+      "person": "eles"
     }
   ]
 }

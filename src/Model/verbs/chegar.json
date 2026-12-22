@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} à [cidade] pela [manhã].",
+      "sentence": "Nós {blank} à [cidade] pela [manhã].",
       "verb": "chegar",
       "tense": "pretérito perfeito",
       "answers": [
-        "chegou"
+        "chegamos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} até a [escola] juntos ontem.",
@@ -90,6 +90,24 @@
         "chegamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} ao [aeroporto] três horas antes do [voo].",
+      "verb": "chegar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "cheguei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} atrasados ao [casamento].",
+      "verb": "chegar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "chegaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} na [festa] mais tarde.",
@@ -152,14 +170,14 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} em São Paulo na [sexta-feira].",
+      "sentence": "Eu {blank} a [São Paulo] na [sexta-feira].",
       "verb": "chegar",
       "tense": "futuro",
       "answers": [
-        "chegará",
-        "vai chegar"
+        "chegarei",
+        "vou chegar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Luiz e eu {blank} ao [parque] mais tarde.",
@@ -192,6 +210,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} um pouco atrasado ao [jantar].",
+      "verb": "chegar",
+      "tense": "futuro",
+      "answers": [
+        "chegarei",
+        "vou chegar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} ao [hotel] antes da meia-noite.",
+      "verb": "chegar",
+      "tense": "futuro",
+      "answers": [
+        "chegaremos",
+        "vamos chegar"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} à festa no [sábado].",
       "verb": "chegar",
       "tense": "presente",
@@ -201,13 +239,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} cedo todos os [dias|dia].",
+      "sentence": "Eu {blank} cedo todos os [dias|dia].",
       "verb": "chegar",
       "tense": "presente",
       "answers": [
-        "chega"
+        "chego"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sempre [pontual].",
@@ -274,6 +312,24 @@
     },
     {
       "sentence": "Vocês {blank} [felizes|feliz] na escola.",
+      "verb": "chegar",
+      "tense": "presente",
+      "answers": [
+        "chegam"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu sempre {blank} atrasado à [aula] de segunda.",
+      "verb": "chegar",
+      "tense": "presente",
+      "answers": [
+        "chego"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [ônibus] {blank} lotados no [horário] de pico.",
       "verb": "chegar",
       "tense": "presente",
       "answers": [

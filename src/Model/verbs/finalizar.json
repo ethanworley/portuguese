@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} suas [tarefas|tarefa] diárias.",
+      "sentence": "Eu {blank} minhas [tarefas|tarefa] diárias antes das seis.",
       "verb": "finalizar",
       "tense": "presente",
       "answers": [
-        "finaliza"
+        "finalizo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a lição de casa antes do [jantar].",
@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} a [compra] pelo [aplicativo].",
+      "verb": "finalizar",
+      "tense": "presente",
+      "answers": [
+        "finalizo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [contrato] com o [cliente] amanhã.",
+      "verb": "finalizar",
+      "tense": "presente",
+      "answers": [
+        "finalizamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} o [relatório] antes do [prazo].",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [apresentação] ontem.",
+      "sentence": "Eu {blank} a [apresentação] ontem.",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
-        "finalizou"
+        "finalizei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} o [curso] com sucesso.",
@@ -174,6 +192,24 @@
     },
     {
       "sentence": "Os [alunos|aluno] {blank} as atividades a tempo.",
+      "verb": "finalizar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "finalizaram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} o [desenho] do [mural] na sexta.",
+      "verb": "finalizar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "finalizei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pedreiros|pedreiro] {blank} a [reforma] do [prédio].",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -272,14 +308,34 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os ajustes finais até o fim do [dia].",
+      "sentence": "Eu {blank} os ajustes finais até o fim do [dia].",
       "verb": "finalizar",
       "tense": "futuro",
       "answers": [
-        "finalizará",
-        "vai finalizar"
+        "finalizarei",
+        "vou finalizar"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [inscrição] para o [intercâmbio] hoje à noite.",
+      "verb": "finalizar",
+      "tense": "futuro",
+      "answers": [
+        "finalizarei",
+        "vou finalizar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [diretores|diretor] {blank} o [planejamento] do ano em dezembro.",
+      "verb": "finalizar",
+      "tense": "futuro",
+      "answers": [
+        "finalizarão",
+        "vão finalizar"
+      ],
+      "person": "eles"
     }
   ]
 }

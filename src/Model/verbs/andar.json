@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito bem na [trilha].",
+      "sentence": "Eu {blank} devagar na [trilha] para ver os [pássaros|pássaro].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
-        "anda"
+        "ando"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} de skate após as [aulas|aula].",
@@ -90,6 +90,24 @@
         "andamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} [cansado] ultimamente.",
+      "verb": "andar",
+      "tense": "presente",
+      "answers": [
+        "ando"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [ônibus] {blank} sempre lotados nesta [rua].",
+      "verb": "andar",
+      "tense": "presente",
+      "answers": [
+        "andam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} na [praia] durante as férias.",
@@ -173,13 +191,31 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} pela [casa] procurando suas chaves.",
+      "sentence": "Eu {blank} pela [casa] procurando minhas chaves.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
-        "andou"
+        "andei"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} de [barco] no [lago].",
+      "verb": "andar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "andamos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Meus [avós] {blank} de [trem] pela primeira vez.",
+      "verb": "andar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "andaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} pelo [parque] amanhã.",
@@ -272,14 +308,34 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} com seus amigos no [parque] na próxima semana.",
+      "sentence": "Eu {blank} com meus amigos no [parque] na próxima semana.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
-        "andará",
-        "vai andar"
+        "andarei",
+        "vou andar"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} de [metrô] até o [aeroporto].",
+      "verb": "andar",
+      "tense": "futuro",
+      "answers": [
+        "andarei",
+        "vou andar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} pela [trilha] com um guia.",
+      "verb": "andar",
+      "tense": "futuro",
+      "answers": [
+        "andarão",
+        "vão andar"
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} com meus primos na [casa] da avó.",
+      "verb": "brincar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "brinquei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} com o [cachorro] na [grama] molhada.",
+      "verb": "brincar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "brinquei"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} no [parque] com meus amigos.",
       "verb": "brincar",
       "tense": "presente",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito bem com as [crianças|criança].",
+      "sentence": "Eu {blank} com as [crianças|criança] depois do [jantar].",
       "verb": "brincar",
       "tense": "presente",
       "answers": [
-        "brinca"
+        "brinco"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} no [colégio] durante o [recreio].",
@@ -180,6 +198,24 @@
         "brincamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu só {blank}, não fique com [raiva]!",
+      "verb": "brincar",
+      "tense": "presente",
+      "answers": [
+        "brinco"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [gatos|gato] {blank} com a [cortina] o dia todo.",
+      "verb": "brincar",
+      "tense": "presente",
+      "answers": [
+        "brincam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} com os meus amigos no [parque] amanhã.",
@@ -280,6 +316,26 @@
         "vamos brincar"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} de [esconde-esconde] com meu sobrinho.",
+      "verb": "brincar",
+      "tense": "futuro",
+      "answers": [
+        "brincarei",
+        "vou brincar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} na [piscina] com as [crianças|criança].",
+      "verb": "brincar",
+      "tense": "futuro",
+      "answers": [
+        "brincarei",
+        "vou brincar"
+      ],
+      "person": "eu"
     }
   ]
 }

@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} para o [hotel] todas as [noites|noite]?",
+      "sentence": "Nós {blank} para o [hotel] todas as [noites|noite].",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
-        "voltam"
+        "voltamos"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a pé do [trabalho] quando o tempo está bom.",
+      "verb": "voltar",
+      "tense": "presente",
+      "answers": [
+        "volto"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu sempre {blank} [cansado] da [academia].",
+      "verb": "voltar",
+      "tense": "presente",
+      "answers": [
+        "volto"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} para casa ontem à [noite].",
@@ -173,13 +191,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} para o [hotel] após o [passeio]?",
+      "sentence": "Nós {blank} para o [hotel] após o [passeio].",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
-        "voltaram"
+        "voltamos"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a [estudar] depois de dez anos.",
+      "verb": "voltar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "voltei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} de [Lisboa] com a mala cheia.",
+      "verb": "voltar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "voltei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} para [casa] mais tarde.",
@@ -272,14 +308,34 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} para o [hotel] após o [passeio]?",
+      "sentence": "Nós {blank} para o [hotel] após o [passeio].",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
-        "voltarão",
-        "vão voltar"
+        "voltaremos",
+        "vamos voltar"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} a este [restaurante] com certeza.",
+      "verb": "voltar",
+      "tense": "futuro",
+      "answers": [
+        "voltarei",
+        "vou voltar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} das [férias] na segunda-feira.",
+      "verb": "voltar",
+      "tense": "futuro",
+      "answers": [
+        "voltarei",
+        "vou voltar"
+      ],
+      "person": "eu"
     }
   ]
 }

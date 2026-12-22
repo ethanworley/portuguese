@@ -102,6 +102,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} meu próprio [negócio] um dia.",
+      "verb": "possuir",
+      "tense": "futuro",
+      "answers": [
+        "possuirei",
+        "vou possuir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} uma [coleção] completa de [selos|selo] até o fim do ano.",
+      "verb": "possuir",
+      "tense": "futuro",
+      "answers": [
+        "possuirei",
+        "vou possuir"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} um [carro] novo.",
       "verb": "possuir",
       "tense": "presente",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um talento [especial] para a [música].",
+      "sentence": "Eu {blank} um talento [especial] para a [música].",
       "verb": "possuir",
       "tense": "presente",
       "answers": [
-        "possui"
+        "possuo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} um [time] de [futebol].",
@@ -192,6 +212,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} uma [casa] no interior.",
+      "verb": "possuir",
+      "tense": "presente",
+      "answers": [
+        "possuo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} um [terreno] perto do [lago].",
+      "verb": "possuir",
+      "tense": "presente",
+      "answers": [
+        "possuímos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} um [carro] novo no ano passado.",
       "verb": "possuir",
       "tense": "pretérito perfeito",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um cachorro quando era [criança].",
+      "sentence": "Eu {blank} um cachorro quando era [criança].",
       "verb": "possuir",
       "tense": "pretérito perfeito",
       "answers": [
-        "possuiu"
+        "possuí"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} uma [coleção] de [selos|selo] raros.",
@@ -280,6 +318,24 @@
         "possuiu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} uma [fábrica] de sapatos nos anos 90.",
+      "verb": "possuir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "possuí"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} um [barco] durante muitos anos.",
+      "verb": "possuir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "possuímos"
+      ],
+      "person": "nós"
     }
   ]
 }

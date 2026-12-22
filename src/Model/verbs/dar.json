@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre boas [sugestões|sugestão].",
+      "sentence": "Eu sempre {blank} boas [sugestões|sugestão] aos novos colegas.",
       "verb": "dar",
       "tense": "presente",
       "answers": [
-        "dá"
+        "dou"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} uma festa de [aniversário] este mês.",
@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} muitos elogios ao seu [trabalho].",
+      "sentence": "Os [clientes|cliente] {blank} muitos elogios ao seu [trabalho].",
       "verb": "dar",
       "tense": "presente",
       "answers": [
-        "dá"
+        "dão"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} comida ao [gato] duas vezes por dia.",
+      "verb": "dar",
+      "tense": "presente",
+      "answers": [
+        "dou"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} uma [festa] no [quintal] todo verão.",
+      "verb": "dar",
+      "tense": "presente",
+      "answers": [
+        "damos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} um [presente] para o meu amigo no [aniversário] dele.",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [resposta] correta na [prova].",
+      "sentence": "Vocês {blank} a [resposta] correta na [prova].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
-        "deu"
+        "deram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} uma ótima apresentação na [conferência].",
@@ -180,6 +198,24 @@
         "dei"
       ],
       "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} meu [lugar] a uma senhora no [ônibus].",
+      "verb": "dar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "dei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} os [brinquedos|brinquedo] antigos para as [crianças|criança] do bairro.",
+      "verb": "dar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "demos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} um [presente] para você no seu [aniversário].",
@@ -272,14 +308,34 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muitos conselhos úteis para seus [amigos|amigo] na próxima semana.",
+      "sentence": "Eu {blank} alguns conselhos úteis aos meus [amigos|amigo] na próxima semana.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
-        "dará",
-        "vai dar"
+        "darei",
+        "vou dar"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} uma [palestra] sobre [reciclagem] na escola.",
+      "verb": "dar",
+      "tense": "futuro",
+      "answers": [
+        "darei",
+        "vou dar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [pais] {blank} um [jantar] para comemorar o [casamento] deles.",
+      "verb": "dar",
+      "tense": "futuro",
+      "answers": [
+        "darão",
+        "vão dar"
+      ],
+      "person": "eles"
     }
   ]
 }

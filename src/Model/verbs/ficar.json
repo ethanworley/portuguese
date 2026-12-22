@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre ocupado com o [trabalho].",
+      "sentence": "Eu {blank} sempre [ocupado] com o [trabalho].",
       "verb": "ficar",
       "tense": "presente",
       "answers": [
-        "fica"
+        "fico"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} juntos durante o [recreio].",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} em [casa] quando chove.",
+      "verb": "ficar",
+      "tense": "presente",
+      "answers": [
+        "fico"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} num [hotel] perto da [praia] nas férias.",
+      "verb": "ficar",
+      "tense": "presente",
+      "answers": [
+        "ficamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} em [casa] durante o final de semana passado.",
       "verb": "ficar",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} contente ao receber os [amigos|amigo].",
+      "sentence": "Eu {blank} contente ao receber os [amigos|amigo].",
       "verb": "ficar",
       "tense": "pretérito perfeito",
       "answers": [
-        "ficou"
+        "fiquei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "João {blank} em dúvida sobre a [decisão].",
@@ -174,6 +192,24 @@
     },
     {
       "sentence": "As [crianças|criança] {blank} muito empolgadas com o brinquedo novo.",
+      "verb": "ficar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "ficaram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} sem [luz] durante a [tempestade].",
+      "verb": "ficar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fiquei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} até tarde no [churrasco].",
       "verb": "ficar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -280,6 +316,26 @@
         "vai ficar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} na casa da minha [avó] no Natal.",
+      "verb": "ficar",
+      "tense": "futuro",
+      "answers": [
+        "ficarei",
+        "vou ficar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} [pronto] em cinco minutos.",
+      "verb": "ficar",
+      "tense": "futuro",
+      "answers": [
+        "ficarei",
+        "vou ficar"
+      ],
+      "person": "eu"
     }
   ]
 }

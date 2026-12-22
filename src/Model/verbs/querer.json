@@ -92,14 +92,34 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} [ajudar] com os preparativos da festa.",
+      "sentence": "Nós {blank} [ajudar] com os preparativos da festa.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "quererá",
-        "vai querer"
+        "quereremos",
+        "vamos querer"
       ],
-      "person": "ele"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} ver as [fotos|foto] do [casamento].",
+      "verb": "querer",
+      "tense": "futuro",
+      "answers": [
+        "quererei",
+        "vou querer"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} uma [explicação] para esse atraso.",
+      "verb": "querer",
+      "tense": "futuro",
+      "answers": [
+        "quererei",
+        "vou querer"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} viajar para o [Brasil] no próximo mês.",
@@ -192,6 +212,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} um [café] com [leite], por favor.",
+      "verb": "querer",
+      "tense": "presente",
+      "answers": [
+        "quero"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} aprender a [língua] dos meus avós.",
+      "verb": "querer",
+      "tense": "presente",
+      "answers": [
+        "quero"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} [ajudar], mas não deu tempo.",
       "verb": "querer",
       "tense": "pretérito perfeito",
@@ -273,13 +311,31 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} comer [sobremesa] antes do [jantar].",
+      "sentence": "Eu {blank} comer [sobremesa] antes do [jantar].",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
         "quis"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} sair mais cedo, mas o [chefe] não deixou.",
+      "verb": "querer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "quis"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [pais] não {blank} vender a [casa].",
+      "verb": "querer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "quiseram"
+      ],
+      "person": "eles"
     }
   ]
 }

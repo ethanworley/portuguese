@@ -20,6 +20,10 @@ Each verb has a file in `src/Model/verbs/<verb>.json`, listed in `src/Model/verb
 
 The verb ending (`-ar`, `-er`, `-ir`) is not stored; it is derived from the infinitive.
 
+### Balance
+
+Every verb has exactly 3 sentences for each person in each tense: 12 per tense, 36 per verb **(validated)**. This keeps any filter combination useful, and gives `eu` as much practice as the others even though its forms are often the most irregular (*faço*, *tenho*, *sei*, *fiz*). `haver` is exempt because it is impersonal: all of its sentences are `ele`.
+
 Definitions live in `src/Model/Definitions.json`: `verbsDictionary` (one entry per practiced verb) and `keywords` (vocabulary). Both use `{ description, en: { translation, description } }`.
 
 ## Filters

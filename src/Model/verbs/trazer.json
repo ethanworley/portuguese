@@ -74,13 +74,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} as bebidas para o [churrasco]?",
+      "sentence": "Nós {blank} as bebidas para o [churrasco].",
       "verb": "trazer",
       "tense": "presente",
       "answers": [
-        "trazem"
+        "trazemos"
       ],
-      "person": "eles"
+      "person": "nós"
     },
     {
       "sentence": "João e Maria {blank} [música] para animar a festa.",
@@ -90,6 +90,24 @@
         "trazem"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu sempre {blank} um [vinho] quando sou convidado para [jantar].",
+      "verb": "trazer",
+      "tense": "presente",
+      "answers": [
+        "trago"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} [doces|doce] do [Brasil] para os colegas.",
+      "verb": "trazer",
+      "tense": "presente",
+      "answers": [
+        "trago"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} meu [almoço] para o trabalho ontem.",
@@ -164,13 +182,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} as bebidas para o [churrasco] no domingo?",
+      "sentence": "Nós {blank} as bebidas para o [churrasco] no domingo.",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
-        "trouxeram"
+        "trouxemos"
       ],
-      "person": "eles"
+      "person": "nós"
     },
     {
       "sentence": "João e Maria {blank} [música] para animar a festa ontem à [noite].",
@@ -180,6 +198,24 @@
         "trouxeram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} um [presente] da [viagem] para você.",
+      "verb": "trazer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "trouxe"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} meu [violão] para tocar no [acampamento].",
+      "verb": "trazer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "trouxe"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} meu [almoço] para o trabalho amanhã.",
@@ -262,14 +298,14 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} as bebidas para o [churrasco] no domingo?",
+      "sentence": "Nós {blank} as bebidas para o [churrasco] no domingo.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
-        "trarão",
-        "vão trazer"
+        "traremos",
+        "vamos trazer"
       ],
-      "person": "eles"
+      "person": "nós"
     },
     {
       "sentence": "João e Maria {blank} [música] para animar a festa amanhã à [noite].",
@@ -280,6 +316,26 @@
         "vão trazer"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} a [salada] para o [almoço] de sábado.",
+      "verb": "trazer",
+      "tense": "futuro",
+      "answers": [
+        "trarei",
+        "vou trazer"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} [café] de Minas para você provar.",
+      "verb": "trazer",
+      "tense": "futuro",
+      "answers": [
+        "trarei",
+        "vou trazer"
+      ],
+      "person": "eu"
     }
   ]
 }

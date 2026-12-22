@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} com meu [irmão] por causa do [videogame].",
+      "verb": "discutir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "discuti"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [prazo] do projeto com o [diretor].",
+      "verb": "discutir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "discuti"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} sobre o novo projeto com a [equipe].",
       "verb": "discutir",
       "tense": "presente",
@@ -180,6 +198,24 @@
         "discutem"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} [política] com meu pai todo domingo.",
+      "verb": "discutir",
+      "tense": "presente",
+      "answers": [
+        "discuto"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu nunca {blank} com o [chefe] na frente dos [colegas|colega].",
+      "verb": "discutir",
+      "tense": "presente",
+      "answers": [
+        "discuto"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} sobre o projeto na próxima [reunião].",
@@ -280,6 +316,26 @@
         "vão discutir"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} o [aluguel] com o [proprietário] amanhã.",
+      "verb": "discutir",
+      "tense": "futuro",
+      "answers": [
+        "discutirei",
+        "vou discutir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [livro] com a [turma] na quinta.",
+      "verb": "discutir",
+      "tense": "futuro",
+      "answers": [
+        "discutirei",
+        "vou discutir"
+      ],
+      "person": "eu"
     }
   ]
 }

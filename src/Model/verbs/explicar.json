@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} como funciona o novo [sistema], não foi?",
+      "sentence": "Eu {blank} como funciona o novo [sistema] para os [colegas|colega].",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
-        "explicou"
+        "expliquei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as dúvidas que surgiram na [aula].",
@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} sobre a importância da leitura para os [alunos|aluno].",
+      "sentence": "As professoras {blank} a importância da leitura para os [alunos|aluno].",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
-        "explicou"
+        "explicaram"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} o [erro] para o [cliente] com calma.",
+      "verb": "explicar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "expliquei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [mapa] da trilha para o [grupo].",
+      "verb": "explicar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "explicamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a lição de matemática todos os [dias|dia].",
@@ -182,6 +200,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} o [caminho] para os turistas perdidos.",
+      "verb": "explicar",
+      "tense": "presente",
+      "answers": [
+        "explico"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [receita] passo a passo no meu canal.",
+      "verb": "explicar",
+      "tense": "presente",
+      "answers": [
+        "explico"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Nós {blank} a lição de [casa] amanhã.",
       "verb": "explicar",
       "tense": "futuro",
@@ -192,14 +228,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o conceito na próxima [aula].",
+      "sentence": "Eu {blank} o [conceito] na próxima [aula].",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
-        "explicará",
-        "vai explicar"
+        "explicarei",
+        "vou explicar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as normas do projeto no [sábado].",
@@ -280,6 +316,26 @@
         "vamos explicar"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o [motivo] do meu atraso amanhã.",
+      "verb": "explicar",
+      "tense": "futuro",
+      "answers": [
+        "explicarei",
+        "vou explicar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [médicos|médico] {blank} os resultados do [exame] à [família].",
+      "verb": "explicar",
+      "tense": "futuro",
+      "answers": [
+        "explicarão",
+        "vão explicar"
+      ],
+      "person": "eles"
     }
   ]
 }

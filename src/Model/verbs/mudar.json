@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} de [opinião] sobre o [assunto].",
+      "sentence": "Eu nunca {blank} de [opinião] sobre esse [assunto].",
       "verb": "mudar",
       "tense": "presente",
       "answers": [
-        "muda"
+        "mudo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} de [estilo] musical com frequência.",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} o [sofá] de lugar toda semana.",
+      "verb": "mudar",
+      "tense": "presente",
+      "answers": [
+        "mudo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} para o [apartamento] novo no sábado.",
+      "verb": "mudar",
+      "tense": "presente",
+      "answers": [
+        "mudamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} de [cidade] no ano passado.",
       "verb": "mudar",
       "tense": "pretérito perfeito",
@@ -101,13 +119,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} de [ideia] sobre o projeto.",
+      "sentence": "Eu {blank} de [ideia] sobre o projeto.",
       "verb": "mudar",
       "tense": "pretérito perfeito",
       "answers": [
-        "mudou"
+        "mudei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o [endereço] do evento.",
@@ -182,6 +200,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} muito depois do [intercâmbio].",
+      "verb": "mudar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "mudei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [pais] {blank} para o interior em 2020.",
+      "verb": "mudar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "mudaram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} para uma nova [cidade] no próximo mês.",
       "verb": "mudar",
       "tense": "futuro",
@@ -192,14 +228,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} de [emprego] na semana que vem.",
+      "sentence": "Vocês {blank} de [emprego] na semana que vem.",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [
-        "mudará",
-        "vai mudar"
+        "mudarão",
+        "vão mudar"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} seu [nome] no [documento] amanhã.",
@@ -280,6 +316,26 @@
         "vai mudar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} o [horário] da academia para de manhã.",
+      "verb": "mudar",
+      "tense": "futuro",
+      "answers": [
+        "mudarei",
+        "vou mudar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} de [bairro] quando o [bebê] nascer.",
+      "verb": "mudar",
+      "tense": "futuro",
+      "answers": [
+        "mudaremos",
+        "vamos mudar"
+      ],
+      "person": "nós"
     }
   ]
 }

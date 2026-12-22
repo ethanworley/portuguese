@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ao [documentário] que passou na TV?",
+      "sentence": "Eu {blank} ao [documentário] que passou na TV.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
-        "assistiu"
+        "assisti"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Meus [amigos|amigo] {blank} a final do campeonato juntos.",
@@ -90,6 +90,24 @@
         "assistiu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} ao [pôr do sol] na [praia] ontem.",
+      "verb": "assistir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "assisti"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} à [cerimônia] em silêncio.",
+      "verb": "assistir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "assistiram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} ao [filme] no próximo sábado.",
@@ -192,6 +210,26 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} à [palestra] sobre [tecnologia] na quarta-feira.",
+      "verb": "assistir",
+      "tense": "futuro",
+      "answers": [
+        "assistirei",
+        "vou assistir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} ao [jogo] com meu [irmão] no estádio.",
+      "verb": "assistir",
+      "tense": "futuro",
+      "answers": [
+        "assistirei",
+        "vou assistir"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} todos os [episódios|episódio] da série nova.",
       "verb": "assistir",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ao meu podcast [frequentemente].",
+      "sentence": "Eu {blank} a [vídeos|vídeo] de culinária [frequentemente].",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
-        "assiste"
+        "assisto"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os [jogos|jogo] do campeonato todos os sábados.",
@@ -255,13 +293,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} às [notícias|notícia] pela [manhã] todos os dias.",
+      "sentence": "Vocês {blank} ao jornal pela [manhã] todos os dias.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
-        "assiste"
+        "assistem"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "A gente {blank} ao [documentário] sobre [natureza] hoje.",
@@ -280,6 +318,24 @@
         "assiste"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} a um [filme] antes de dormir quase todas as noites.",
+      "verb": "assistir",
+      "tense": "presente",
+      "answers": [
+        "assisto"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} às [aulas|aula] de português às terças.",
+      "verb": "assistir",
+      "tense": "presente",
+      "answers": [
+        "assistimos"
+      ],
+      "person": "nós"
     }
   ]
 }

@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} muito a [trabalho]?",
+      "sentence": "Nós {blank} muito a [trabalho].",
       "verb": "viajar",
       "tense": "presente",
       "answers": [
-        "viajam"
+        "viajamos"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} de [ônibus] para visitar minha [avó].",
+      "verb": "viajar",
+      "tense": "presente",
+      "answers": [
+        "viajo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} sozinho pelo menos uma vez por [ano].",
+      "verb": "viajar",
+      "tense": "presente",
+      "answers": [
+        "viajo"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} para a [Europa] no ano passado.",
@@ -173,13 +191,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} muito a trabalho no [ano] passado?",
+      "sentence": "Nós {blank} muito a trabalho no [ano] passado.",
       "verb": "viajar",
       "tense": "pretérito perfeito",
       "answers": [
-        "viajaram"
+        "viajamos"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} de [trem] pela [Europa] durante um mês.",
+      "verb": "viajar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "viajei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} para [Lisboa] com meus [pais].",
+      "verb": "viajar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "viajei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} para a [Europa] no próximo ano.",
@@ -272,14 +308,34 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} muito a trabalho no [ano] que vem?",
+      "sentence": "Nós {blank} muito a trabalho no [ano] que vem.",
       "verb": "viajar",
       "tense": "futuro",
       "answers": [
-        "viajarão",
-        "vão viajar"
+        "viajaremos",
+        "vamos viajar"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} para o [deserto] do Atacama em julho.",
+      "verb": "viajar",
+      "tense": "futuro",
+      "answers": [
+        "viajarei",
+        "vou viajar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} de [barco] até a ilha nas [férias].",
+      "verb": "viajar",
+      "tense": "futuro",
+      "answers": [
+        "viajarei",
+        "vou viajar"
+      ],
+      "person": "eu"
     }
   ]
 }

@@ -20,13 +20,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} muito bem na [apresentação] de dança.",
+      "sentence": "Eu {blank} muito mal na [apresentação] de dança.",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
-        "dançou"
+        "dancei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com alegria no festival de [música].",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} [balé] durante a [infância].",
+      "verb": "dançar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "dancei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} na [chuva] depois do show.",
+      "verb": "dançar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "dançamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} na festa de [aniversário] da Maria.",
       "verb": "dançar",
       "tense": "presente",
@@ -128,13 +146,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} todos os [sábados|sábado] na escola de dança.",
+      "sentence": "Eu {blank} todos os [sábados|sábado] na escola de dança.",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
-        "dança"
+        "danço"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ana e eu {blank} por horas na [festa].",
@@ -155,13 +173,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} com a namorada durante a [festa].",
+      "sentence": "Meus irmãos {blank} com as namoradas durante a [festa].",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
-        "dança"
+        "dançam"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Esther {blank} a [música] favorita dela.",
@@ -180,6 +198,24 @@
         "dança"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu não {blank} bem, mas adoro [música].",
+      "verb": "dançar",
+      "tense": "presente",
+      "answers": [
+        "danço"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} na [cozinha] enquanto cozinhamos.",
+      "verb": "dançar",
+      "tense": "presente",
+      "answers": [
+        "dançamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} na festa de [aniversário] do João no próximo mês.",
@@ -280,6 +316,26 @@
         "vai dançar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} a primeira [música] com a noiva no [casamento].",
+      "verb": "dançar",
+      "tense": "futuro",
+      "answers": [
+        "dançarei",
+        "vou dançar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} no [palco] pela primeira vez.",
+      "verb": "dançar",
+      "tense": "futuro",
+      "answers": [
+        "dançarei",
+        "vou dançar"
+      ],
+      "person": "eu"
     }
   ]
 }

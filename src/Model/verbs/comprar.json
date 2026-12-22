@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um [carro] novo recentemente.",
+      "sentence": "Eu {blank} um [carro] novo recentemente.",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
-        "comprou"
+        "comprei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} [roupas|roupa] novas para o inverno.",
@@ -90,6 +90,24 @@
         "comprou"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} um [sofá] novo para a [sala].",
+      "verb": "comprar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "comprei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [pais] {blank} um [apartamento] na praia.",
+      "verb": "comprar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "compraram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um [presente] para você no seu [aniversário].",
@@ -152,14 +170,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Carlos {blank} um novo celular no próximo [ano].",
+      "sentence": "Eu {blank} um novo [celular] no próximo [ano].",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
-        "comprará",
-        "vai comprar"
+        "comprarei",
+        "vou comprar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} aquele traje elegante para a [cerimônia].",
@@ -192,6 +210,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} [óculos] novos depois da [consulta].",
+      "verb": "comprar",
+      "tense": "futuro",
+      "answers": [
+        "comprarei",
+        "vou comprar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [clientes|cliente] {blank} mais na época do Natal.",
+      "verb": "comprar",
+      "tense": "futuro",
+      "answers": [
+        "comprarão",
+        "vão comprar"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} um [presente] para o meu amigo.",
       "verb": "comprar",
       "tense": "presente",
@@ -201,13 +239,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} frutas frescas no [mercado]?",
+      "sentence": "Eu {blank} frutas frescas no [mercado] aos sábados.",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
-        "compra"
+        "compro"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} [roupas|roupa] novas para a viagem.",
@@ -237,13 +275,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os ingressos para o [show]?",
+      "sentence": "Vocês {blank} os ingressos para o [show]?",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
-        "compra"
+        "compram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "A Maria {blank} pão toda [manhã].",
@@ -280,6 +318,24 @@
         "compra"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} [verduras|verdura] na [feira] toda semana.",
+      "verb": "comprar",
+      "tense": "presente",
+      "answers": [
+        "compro"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} os [presentes|presente] de Natal em novembro.",
+      "verb": "comprar",
+      "tense": "presente",
+      "answers": [
+        "compramos"
+      ],
+      "person": "nós"
     }
   ]
 }

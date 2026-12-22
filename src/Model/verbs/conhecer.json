@@ -12,14 +12,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} novas culturas durante a [viagem].",
+      "sentence": "Eu {blank} novas culturas durante a [viagem].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
-        "conhecerá",
-        "vai conhecer"
+        "conhecerei",
+        "vou conhecer"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o novo [professor] na próxima semana.",
@@ -100,6 +100,26 @@
         "vamos conhecer"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} os pais da minha [namorada|namorado] no domingo.",
+      "verb": "conhecer",
+      "tense": "futuro",
+      "answers": [
+        "conhecerei",
+        "vou conhecer"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} o [museu] durante a [excursão].",
+      "verb": "conhecer",
+      "tense": "futuro",
+      "answers": [
+        "conhecerão",
+        "vão conhecer"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} muitas pessoas interessantes no meu [trabalho].",
@@ -192,6 +212,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} um ótimo [restaurante] perto daqui.",
+      "verb": "conhecer",
+      "tense": "presente",
+      "answers": [
+        "conheço"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu ainda não {blank} ninguém no novo [bairro].",
+      "verb": "conhecer",
+      "tense": "presente",
+      "answers": [
+        "conheço"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} Maria na festa de [aniversário].",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
@@ -280,6 +318,24 @@
         "conheceram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} meu melhor amigo na [faculdade].",
+      "verb": "conhecer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "conheci"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [Lisboa] durante o [intercâmbio].",
+      "verb": "conhecer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "conhecemos"
+      ],
+      "person": "nós"
     }
   ]
 }

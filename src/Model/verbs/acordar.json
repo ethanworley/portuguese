@@ -20,13 +20,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} com uma boa [disposição].",
+      "sentence": "Eu {blank} com uma boa [disposição].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
-        "acorda"
+        "acordo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} [felizes|feliz] no fim de semana.",
@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} [cansado] todos os dias.",
+      "sentence": "Nós {blank} [cansados|cansado] todos os dias.",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
-        "acorda"
+        "acordamos"
       ],
-      "person": "ele"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} com o [barulho] dos vizinhos.",
+      "verb": "acordar",
+      "tense": "presente",
+      "answers": [
+        "acordo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} com o [sino] da igreja aos domingos.",
+      "verb": "acordar",
+      "tense": "presente",
+      "answers": [
+        "acordamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} cedo para o [trabalho] na segunda-feira.",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} antes das 7 horas [ontem].",
+      "sentence": "Eu {blank} antes das 7 horas [ontem].",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
-        "acordou"
+        "acordei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ele {blank} e já [começou|começar] a [trabalhar].",
@@ -173,13 +191,31 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} com muita [energia] hoje.",
+      "sentence": "Elas {blank} com muita [energia] hoje.",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
-        "acordou"
+        "acordaram"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} no meio da [noite] com sede.",
+      "verb": "acordar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "acordei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} com a [chuva] batendo na janela.",
+      "verb": "acordar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "acordamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} cedo [amanhã].",
@@ -242,14 +278,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} no [hotel] amanhã de [manhã].",
+      "sentence": "Nós {blank} no [hotel] amanhã de [manhã].",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
-        "acordará",
-        "vai acordar"
+        "acordaremos",
+        "vamos acordar"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} depois que a [luz] do sol nascer.",
@@ -280,6 +316,26 @@
         "vão acordar"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} as [crianças|criança] às sete.",
+      "verb": "acordar",
+      "tense": "futuro",
+      "answers": [
+        "acordarei",
+        "vou acordar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} mais cedo para ver o [amanhecer] na [praia].",
+      "verb": "acordar",
+      "tense": "futuro",
+      "answers": [
+        "acordarei",
+        "vou acordar"
+      ],
+      "person": "eu"
     }
   ]
 }

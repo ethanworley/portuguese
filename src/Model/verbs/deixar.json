@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um [recado] para mim.",
+      "sentence": "Eu {blank} um [recado] na sua [caixa] de mensagens.",
       "verb": "deixar",
       "tense": "pretérito perfeito",
       "answers": [
-        "deixou"
+        "deixei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} uma [mensagem] importante no [grupo].",
@@ -84,6 +84,24 @@
     },
     {
       "sentence": "As garotas {blank} o projeto para o [professor].",
+      "verb": "deixar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "deixaram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} meu [boné] no [táxi].",
+      "verb": "deixar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "deixei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} a [cozinha] uma bagunça.",
       "verb": "deixar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,6 +200,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} o [carro] na [rua] quando a garagem está cheia.",
+      "verb": "deixar",
+      "tense": "presente",
+      "answers": [
+        "deixo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} as [crianças|criança] na [escola] às sete.",
+      "verb": "deixar",
+      "tense": "presente",
+      "answers": [
+        "deixamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} as chaves na mesa [amanhã].",
       "verb": "deixar",
       "tense": "futuro",
@@ -212,14 +248,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [porta] aberta ao sair.",
+      "sentence": "Eu {blank} a [porta] aberta para o gato.",
       "verb": "deixar",
       "tense": "futuro",
       "answers": [
-        "deixará",
-        "vai deixar"
+        "deixarei",
+        "vou deixar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a [comida] pronta para vocês.",
@@ -272,14 +308,34 @@
       "person": "nós"
     },
     {
-      "sentence": "A professora {blank} a [tarefa] fácil para a próxima aula.",
+      "sentence": "Os [professores|professor] {blank} a [tarefa] fácil para a próxima aula.",
       "verb": "deixar",
       "tense": "futuro",
       "answers": [
-        "deixará",
-        "vai deixar"
+        "deixarão",
+        "vão deixar"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} o [emprego] no fim do ano.",
+      "verb": "deixar",
+      "tense": "futuro",
+      "answers": [
+        "deixarei",
+        "vou deixar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [cachorro] com a vizinha durante a [viagem].",
+      "verb": "deixar",
+      "tense": "futuro",
+      "answers": [
+        "deixaremos",
+        "vamos deixar"
+      ],
+      "person": "nós"
     }
   ]
 }

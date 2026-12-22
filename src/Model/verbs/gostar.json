@@ -92,14 +92,34 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} das [músicas|música] que vão tocar no [show].",
+      "sentence": "Você {blank} das [músicas|música] que vão tocar no [show].",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
-        "gostaremos",
-        "vamos gostar"
+        "gostará",
+        "vai gostar"
       ],
-      "person": "nós"
+      "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} de conhecer seus [pais].",
+      "verb": "gostar",
+      "tense": "futuro",
+      "answers": [
+        "gostarei",
+        "vou gostar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} de morar em [Lisboa], tenho certeza.",
+      "verb": "gostar",
+      "tense": "futuro",
+      "answers": [
+        "gostarei",
+        "vou gostar"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} muito de [arte moderna].",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} de ler [livros|livro] de ficção científica.",
+      "sentence": "Eu {blank} de ler [livros|livro] de ficção científica.",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
-        "gosta"
+        "gosto"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} de jogar [futebol] aos sábados.",
@@ -192,6 +212,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu não {blank} de acordar [cedo].",
+      "verb": "gostar",
+      "tense": "presente",
+      "answers": [
+        "gosto"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [avós] {blank} de [jardinagem].",
+      "verb": "gostar",
+      "tense": "presente",
+      "answers": [
+        "gostam"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} do novo [filme] que assistimos ontem.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
@@ -201,13 +239,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} da apresentação da [equipe].",
+      "sentence": "Eu {blank} da apresentação da [equipe].",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
-        "gostou"
+        "gostei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} da festa de [aniversário] do Carlos.",
@@ -274,6 +312,24 @@
     },
     {
       "sentence": "Vocês {blank} muito das atividades do final de [semana].",
+      "verb": "gostar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "gostaram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} muito do [hotel] em que ficamos.",
+      "verb": "gostar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "gostei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} da [feijoada].",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [

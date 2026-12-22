@@ -29,22 +29,22 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} pelo [aplicativo] quando percebeu o [erro].",
+      "sentence": "Eu {blank} pelo [aplicativo] e percebi o [erro].",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [
-        "navegou"
+        "naveguei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
-      "sentence": "Ele {blank} no [lago] durante o [acampamento].",
+      "sentence": "Eles {blank} no [lago] durante o [acampamento].",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [
-        "navegou"
+        "navegaram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} em muitos blogs sobre [tecnologia].",
@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} de [barco] até a ilha.",
+      "verb": "navegar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "naveguei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} pelo [site] do museu durante a aula.",
+      "verb": "navegar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "navegaram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} pelo site da [empresa] todos os dias.",
       "verb": "navegar",
       "tense": "presente",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} no seu tablet [frequentemente].",
+      "sentence": "Eu {blank} no meu tablet [frequentemente].",
       "verb": "navegar",
       "tense": "presente",
       "answers": [
-        "navega"
+        "navego"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} por [diferentes|diferente] sites de viagem.",
@@ -180,6 +198,24 @@
         "navegam"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} na internet antes de [dormir].",
+      "verb": "navegar",
+      "tense": "presente",
+      "answers": [
+        "navego"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} de [barco] pelos rios da Amazônia todo ano.",
+      "verb": "navegar",
+      "tense": "presente",
+      "answers": [
+        "navegamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} pelo rio no próximo [verão].",
@@ -280,6 +316,26 @@
         "vão navegar"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} pela [plataforma] nova no fim de semana.",
+      "verb": "navegar",
+      "tense": "futuro",
+      "answers": [
+        "navegarei",
+        "vou navegar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} até a ilha no [barco] do meu tio.",
+      "verb": "navegar",
+      "tense": "futuro",
+      "answers": [
+        "navegarei",
+        "vou navegar"
+      ],
+      "person": "eu"
     }
   ]
 }

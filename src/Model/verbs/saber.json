@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} da nova regra do [jogo]?",
+      "sentence": "Eu {blank} da nova regra do [jogo] ontem.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
         "soube"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "João {blank} que precisava [estudar] mais.",
@@ -84,6 +84,24 @@
     },
     {
       "sentence": "Eles {blank} quais eram as [opções|opção] disponíveis.",
+      "verb": "saber",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "souberam"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} da [notícia] pelo jornal.",
+      "verb": "saber",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "soube"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pais] {blank} do [acidente] só no dia seguinte.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -152,14 +170,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as novidades sobre a [empresa] na próxima [visita].",
+      "sentence": "Eu {blank} as novidades sobre a [empresa] na próxima [visita].",
       "verb": "saber",
       "tense": "futuro",
       "answers": [
-        "saberá",
-        "vai saber"
+        "saberei",
+        "vou saber"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Elas {blank} o que [aconteceu] na festa no final de semana.",
@@ -192,6 +210,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} o [resultado] do [exame] na segunda.",
+      "verb": "saber",
+      "tense": "futuro",
+      "answers": [
+        "saberei",
+        "vou saber"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} as notas do [semestre] na sexta.",
+      "verb": "saber",
+      "tense": "futuro",
+      "answers": [
+        "saberão",
+        "vão saber"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} a [resposta] correta para a [pergunta].",
       "verb": "saber",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a data da festa de [aniversário].",
+      "sentence": "Eu {blank} a data da festa de [aniversário].",
       "verb": "saber",
       "tense": "presente",
       "answers": [
-        "sabe"
+        "sei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} como chegar ao [restaurante].",
@@ -264,13 +302,13 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} como jogar [futebol].",
+      "sentence": "Vocês {blank} jogar [futebol]?",
       "verb": "saber",
       "tense": "presente",
       "answers": [
-        "sabe"
+        "sabem"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Joana e Luiza {blank} que vão viajar [amanhã].",
@@ -280,6 +318,24 @@
         "sabem"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} [cozinhar] muito bem.",
+      "verb": "saber",
+      "tense": "presente",
+      "answers": [
+        "sei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [caminho] de cor.",
+      "verb": "saber",
+      "tense": "presente",
+      "answers": [
+        "sabemos"
+      ],
+      "person": "nós"
     }
   ]
 }

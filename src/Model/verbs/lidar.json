@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} melhor com os [desafios|desafio] diários.",
+      "sentence": "Eu {blank} melhor com os [desafios|desafio] diários agora.",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
-        "lida"
+        "lido"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} com os [problemas|problema] de forma eficaz.",
@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} com [clientes|cliente] difíceis todos os dias.",
+      "verb": "lidar",
+      "tense": "presente",
+      "answers": [
+        "lido"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} com o [trânsito] todas as manhãs.",
+      "verb": "lidar",
+      "tense": "presente",
+      "answers": [
+        "lidamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} com a [situação] delicada na reunião.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} perfeitamente com a [situação] difícil.",
+      "sentence": "Eu {blank} perfeitamente com a [situação] difícil.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
-        "lidou"
+        "lidei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Os [alunos|aluno] {blank} com a pressão das [provas|prova].",
@@ -155,13 +173,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} com a [situação] complicada sem dificuldades.",
+      "sentence": "Eles {blank} com a [situação] complicada sem dificuldades.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
-        "lidou"
+        "lidaram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} com a [crítica] de forma construtiva.",
@@ -182,6 +200,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} com a [saudade] da família durante o [intercâmbio].",
+      "verb": "lidar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "lidei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} com a [tempestade] da melhor forma possível.",
+      "verb": "lidar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "lidamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} melhor com os novos [desafios|desafio] no trabalho.",
       "verb": "lidar",
       "tense": "futuro",
@@ -192,14 +228,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} com a [situação] delicada na próxima reunião.",
+      "sentence": "Eu {blank} com a [situação] delicada na próxima reunião.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
-        "lidará",
-        "vai lidar"
+        "lidarei",
+        "vou lidar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com os [problemas|problema] de forma eficiente.",
@@ -280,6 +316,26 @@
         "vai lidar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} com as [consequências|consequência] da minha [decisão].",
+      "verb": "lidar",
+      "tense": "futuro",
+      "answers": [
+        "lidarei",
+        "vou lidar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} com os [preparativos|preparativo] do [casamento] juntos.",
+      "verb": "lidar",
+      "tense": "futuro",
+      "answers": [
+        "lidaremos",
+        "vamos lidar"
+      ],
+      "person": "nós"
     }
   ]
 }

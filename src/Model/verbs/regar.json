@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a horta [ontem].",
+      "sentence": "Nós {blank} a horta antes da [viagem].",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
-        "regou"
+        "regamos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as [plantas|planta] que estavam secas.",
@@ -90,6 +90,24 @@
         "regaram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} as samambaias da minha [avó].",
+      "verb": "regar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "reguei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [jardim] com a água da [chuva].",
+      "verb": "regar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "reguei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} as [plantas|planta] no próximo fim de semana.",
@@ -152,14 +170,14 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os pés de tomate esta [semana].",
+      "sentence": "Nós {blank} os pés de tomate esta [semana].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
-        "regará",
-        "vai regar"
+        "regaremos",
+        "vamos regar"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Eu e o João {blank} as [ervas|erva] da horta amanhã à [noite].",
@@ -190,6 +208,26 @@
         "vai regar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} as [flores|flor] do [quintal] quando voltar.",
+      "verb": "regar",
+      "tense": "futuro",
+      "answers": [
+        "regarei",
+        "vou regar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [bonsai] com cuidado durante o [inverno].",
+      "verb": "regar",
+      "tense": "futuro",
+      "answers": [
+        "regarei",
+        "vou regar"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} as [plantas|planta] toda semana.",
@@ -280,6 +318,24 @@
         "regamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu só {blank} o [jardim] quando não chove.",
+      "verb": "regar",
+      "tense": "presente",
+      "answers": [
+        "rego"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [grama] do [quintal] à noite no verão.",
+      "verb": "regar",
+      "tense": "presente",
+      "answers": [
+        "rego"
+      ],
+      "person": "eu"
     }
   ]
 }

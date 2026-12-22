@@ -56,13 +56,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as [chaves|chave] na mesa da [cozinha]?",
+      "sentence": "Eu {blank} as [chaves|chave] na mesa da [cozinha] antes de sair.",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
-        "pega"
+        "pego"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} sempre carona na volta da [escola].",
@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} as [crianças|criança] na escola às cinco.",
+      "verb": "pegar",
+      "tense": "presente",
+      "answers": [
+        "pego"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [trem] das sete para o trabalho.",
+      "verb": "pegar",
+      "tense": "presente",
+      "answers": [
+        "pegamos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} o [livro] que você me pediu.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o melhor assento no [cinema].",
+      "sentence": "Eu {blank} o melhor assento no [cinema].",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
-        "pegou"
+        "peguei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as [malas|mala] antes de viajar.",
@@ -173,13 +191,31 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} o primeiro lugar na [competição].",
+      "sentence": "Nós {blank} o primeiro lugar na [competição].",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
-        "pegou"
+        "pegamos"
       ],
-      "person": "ele"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} sol demais na [praia].",
+      "verb": "pegar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "peguei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} [emprestados|emprestado] vários livros.",
+      "verb": "pegar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pegaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o [carro] na oficina amanhã.",
@@ -232,14 +268,14 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} muita coisa nova no [curso] no próximo mês.",
+      "sentence": "Eu {blank} o ritmo do [curso] em pouco tempo.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
-        "pegará",
-        "vai pegar"
+        "pegarei",
+        "vou pegar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} algumas [dicas|dica] valiosas durante a [palestra].",
@@ -273,6 +309,26 @@
     },
     {
       "sentence": "Vocês {blank} as melhores cadeiras para o [show].",
+      "verb": "pegar",
+      "tense": "futuro",
+      "answers": [
+        "pegarão",
+        "vão pegar"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} você no [aeroporto] às dez.",
+      "verb": "pegar",
+      "tense": "futuro",
+      "answers": [
+        "pegarei",
+        "vou pegar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} um [táxi] depois da festa.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [

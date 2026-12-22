@@ -92,14 +92,34 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um pouco de frustração com a [situação].",
+      "sentence": "Nós {blank} um pouco de frustração com a [situação].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
-        "sentirá",
-        "vai sentir"
+        "sentiremos",
+        "vamos sentir"
       ],
-      "person": "ele"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} [saudade] desta [cidade].",
+      "verb": "sentir",
+      "tense": "futuro",
+      "answers": [
+        "sentirei",
+        "vou sentir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pais] {blank} muito [orgulho] na [cerimônia].",
+      "verb": "sentir",
+      "tense": "futuro",
+      "answers": [
+        "sentirão",
+        "vão sentir"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} uma emoção forte ao ouvir a [música].",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ansiedade antes da [prova].",
+      "sentence": "Eu {blank} ansiedade antes da [prova].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
-        "sente"
+        "sinto"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a dor da perda do [amigo].",
@@ -192,6 +212,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} [frio] mesmo no [verão].",
+      "verb": "sentir",
+      "tense": "presente",
+      "answers": [
+        "sinto"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [cachorros|cachorro] {blank} quando o dono está triste.",
+      "verb": "sentir",
+      "tense": "presente",
+      "answers": [
+        "sentem"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} uma grande felicidade ao receber a [notícia].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} uma confusão ao ler o [documento].",
+      "sentence": "Eu {blank} uma confusão ao ler o [documento].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
-        "sentiu"
+        "senti"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} muita emoção ao ver o [show].",
@@ -274,6 +312,24 @@
     },
     {
       "sentence": "Os [alunos|aluno] {blank} a pressão antes do [exame].",
+      "verb": "sentir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "sentiram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} muita [saudade] de casa no primeiro mês.",
+      "verb": "sentir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "senti"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} [orgulho] do trabalho final.",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [

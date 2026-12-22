@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} para a [avó] todo domingo?",
+      "sentence": "Eu {blank} para a minha [avó] todo domingo.",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
-        "liga"
+        "ligo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} para o trabalho toda [manhã].",
@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} o [computador] assim que chego ao escritório.",
+      "verb": "ligar",
+      "tense": "presente",
+      "answers": [
+        "ligo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [clientes|cliente] {blank} para reclamar do [produto].",
+      "verb": "ligar",
+      "tense": "presente",
+      "answers": [
+        "ligam"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} para o [restaurante] ontem à [noite].",
       "verb": "ligar",
       "tense": "pretérito perfeito",
@@ -101,13 +119,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} para mim no [sábado] passado.",
+      "sentence": "Nós {blank} para você no [sábado] passado.",
       "verb": "ligar",
       "tense": "pretérito perfeito",
       "answers": [
-        "ligou"
+        "ligamos"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} para a amiga dela na [terça-feira].",
@@ -180,6 +198,24 @@
         "ligaram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} para o [banco] para cancelar o cartão.",
+      "verb": "ligar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "liguei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} três vezes, mas ninguém atendeu o [telefone].",
+      "verb": "ligar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "liguei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} para você [amanhã].",
@@ -272,14 +308,34 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} para o [cliente] se houver [problemas|problema].",
+      "sentence": "Eu {blank} para o [cliente] se houver [problemas|problema].",
       "verb": "ligar",
       "tense": "futuro",
       "answers": [
-        "vai ligar",
-        "ligará"
+        "ligarei",
+        "vou ligar"
       ],
-      "person": "ele"
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o forno quinze minutos antes de assar o [pudim].",
+      "verb": "ligar",
+      "tense": "futuro",
+      "answers": [
+        "ligarei",
+        "vou ligar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [médicos|médico] {blank} para você quando o [resultado] sair.",
+      "verb": "ligar",
+      "tense": "futuro",
+      "answers": [
+        "ligarão",
+        "vão ligar"
+      ],
+      "person": "eles"
     }
   ]
 }

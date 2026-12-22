@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [mudança] de [planos|plano] de última hora.",
+      "sentence": "Eu {blank} a [mudança] de [planos|plano] de última hora.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
-        "fez"
+        "fiz"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} uma [apresentação] excelente na reunião.",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} uma [pergunta] difícil ao [professor].",
+      "verb": "fazer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fiz"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} um [mural] na parede da escola.",
+      "verb": "fazer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fizeram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} o trabalho de casa todos os [dias|dia].",
       "verb": "fazer",
       "tense": "presente",
@@ -137,13 +155,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} um ótimo trabalho nas [apresentações|apresentação].",
+      "sentence": "Eu {blank} as [apresentações|apresentação] da equipe toda semana.",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
-        "faz"
+        "faço"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "O Paulo {blank} um ótimo trabalho na [empresa].",
@@ -182,6 +200,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} [caminhada] todas as manhãs.",
+      "verb": "fazer",
+      "tense": "presente",
+      "answers": [
+        "faço"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [avós] {blank} aniversário de casamento hoje.",
+      "verb": "fazer",
+      "tense": "presente",
+      "answers": [
+        "fazem"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} o [relatório] até amanhã.",
       "verb": "fazer",
       "tense": "futuro",
@@ -212,14 +248,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [tarefa] de casa mais tarde.",
+      "sentence": "Eu {blank} a [tarefa] de casa mais tarde.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
-        "fará",
-        "vai fazer"
+        "farei",
+        "vou fazer"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} o que for necessário para [ajudar].",
@@ -280,6 +316,26 @@
         "vamos fazer"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} uma [feijoada] para os amigos no sábado.",
+      "verb": "fazer",
+      "tense": "futuro",
+      "answers": [
+        "farei",
+        "vou fazer"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pedreiros|pedreiro] {blank} a [reforma] do banheiro em março.",
+      "verb": "fazer",
+      "tense": "futuro",
+      "answers": [
+        "farão",
+        "vão fazer"
+      ],
+      "person": "eles"
     }
   ]
 }

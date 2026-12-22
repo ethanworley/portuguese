@@ -12,14 +12,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} concluir a [tarefa] até sexta-feira.",
+      "sentence": "Eu {blank} concluir a [tarefa] até sexta-feira.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
-        "poderá",
-        "vai poder"
+        "poderei",
+        "vou poder"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} [participar] da [reunião] na próxima semana.",
@@ -102,6 +102,26 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu {blank} te dar uma [resposta] na semana que vem.",
+      "verb": "poder",
+      "tense": "futuro",
+      "answers": [
+        "poderei",
+        "vou poder"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [clientes|cliente] {blank} pagar em dez [parcelas|parcela].",
+      "verb": "poder",
+      "tense": "futuro",
+      "answers": [
+        "poderão",
+        "vão poder"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} ir à festa hoje à [noite].",
       "verb": "poder",
       "tense": "presente",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} fazer as [compras|compra] hoje?",
+      "sentence": "Eu {blank} fazer as [compras|compra] hoje, se você quiser.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
-        "pode"
+        "posso"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Pedro e Maria {blank} assistir ao [filme] juntos.",
@@ -192,6 +212,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu não {blank} sair agora, estou em [reunião].",
+      "verb": "poder",
+      "tense": "presente",
+      "answers": [
+        "posso"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [convidados|convidado] {blank} estacionar na [rua].",
+      "verb": "poder",
+      "tense": "presente",
+      "answers": [
+        "podem"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} [ajudar] meus amigos com o projeto.",
       "verb": "poder",
       "tense": "pretérito perfeito",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} [participar] da [reunião].",
+      "sentence": "Eu não {blank} [participar] da [reunião].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
-        "pôde"
+        "pude"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} finalizar o [projeto] [a tempo].",
@@ -274,6 +312,24 @@
     },
     {
       "sentence": "As meninas {blank} completar a [tarefa] antes do [prazo].",
+      "verb": "poder",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "puderam"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu finalmente {blank} descansar no [feriado].",
+      "verb": "poder",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pude"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] não {blank} entrar no [prédio] sem crachá.",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [

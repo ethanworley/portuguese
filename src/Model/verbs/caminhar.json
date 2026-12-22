@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito [rápido] na última corrida.",
+      "sentence": "Eu {blank} muito [rápido] na última [caminhada].",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
-        "caminhou"
+        "caminhei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Maria {blank} até a escola pela [manhã].",
@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} pela [estrada] até a próxima [cidade].",
+      "verb": "caminhar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "caminhei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [avós] {blank} devagar até a [feira].",
+      "verb": "caminhar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "caminharam"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} na trilha amanhã de [manhã].",
       "verb": "caminhar",
       "tense": "futuro",
@@ -122,14 +140,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} na [praia] durante as férias.",
+      "sentence": "Eu {blank} na [praia] durante as férias.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
-        "caminhará",
-        "vai caminhar"
+        "caminharei",
+        "vou caminhar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} para a [cidade] na próxima [quinta-feira].",
@@ -190,6 +208,26 @@
         "vamos caminhar"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} até a [colina] para ver o [pôr do sol].",
+      "verb": "caminhar",
+      "tense": "futuro",
+      "answers": [
+        "caminharei",
+        "vou caminhar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} pela [natureza] durante a [excursão].",
+      "verb": "caminhar",
+      "tense": "futuro",
+      "answers": [
+        "caminharão",
+        "vão caminhar"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} todos os dias no [parque].",
@@ -280,6 +318,24 @@
         "caminhamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} até o [metrô] todas as manhãs.",
+      "verb": "caminhar",
+      "tense": "presente",
+      "answers": [
+        "caminho"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} com meu [cachorro] depois do [jantar].",
+      "verb": "caminhar",
+      "tense": "presente",
+      "answers": [
+        "caminho"
+      ],
+      "person": "eu"
     }
   ]
 }

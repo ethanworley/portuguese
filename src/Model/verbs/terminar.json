@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} seu [trabalho] sempre a tempo.",
+      "sentence": "Eu sempre {blank} meu [trabalho] a tempo.",
       "verb": "terminar",
       "tense": "presente",
       "answers": [
-        "termina"
+        "termino"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} o [projeto] com [sucesso].",
@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} seus [estudos|estudo] antes do [exame].",
+      "sentence": "Elas {blank} os [estudos|estudo] antes do [exame].",
       "verb": "terminar",
       "tense": "presente",
       "answers": [
-        "termina"
+        "terminam"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} de trabalhar às cinco na [sexta-feira].",
+      "verb": "terminar",
+      "tense": "presente",
+      "answers": [
+        "termino"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [jantar] e lavamos a [louça].",
+      "verb": "terminar",
+      "tense": "presente",
+      "answers": [
+        "terminamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o [projeto] [a tempo].",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} de ler o [livro] que recomendei?",
+      "sentence": "Eu {blank} de ler o [livro] que você recomendou.",
       "verb": "terminar",
       "tense": "pretérito perfeito",
       "answers": [
-        "terminou"
+        "terminei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a [reunião] mais [cedo].",
@@ -182,6 +200,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} com meu [namorado] em março.",
+      "verb": "terminar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "terminei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pedreiros|pedreiro] {blank} a [obra] antes do prazo.",
+      "verb": "terminar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "terminaram"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} meu [projeto] na próxima semana.",
       "verb": "terminar",
       "tense": "futuro",
@@ -212,14 +248,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a leitura do [livro] esta semana.",
+      "sentence": "Nós {blank} a leitura do [livro] esta semana.",
       "verb": "terminar",
       "tense": "futuro",
       "answers": [
-        "terminará",
-        "vai terminar"
+        "terminaremos",
+        "vamos terminar"
       ],
-      "person": "ele"
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} o trabalho em [grupo] na próxima aula.",
@@ -280,6 +316,26 @@
         "vai terminar"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} de pintar o [quarto] no domingo.",
+      "verb": "terminar",
+      "tense": "futuro",
+      "answers": [
+        "terminarei",
+        "vou terminar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [série] antes do novo [episódio] sair.",
+      "verb": "terminar",
+      "tense": "futuro",
+      "answers": [
+        "terminarei",
+        "vou terminar"
+      ],
+      "person": "eu"
     }
   ]
 }

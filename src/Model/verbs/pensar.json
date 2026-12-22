@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} que o [projeto] é [importante]?",
+      "sentence": "Eu {blank} que o [projeto] é [importante].",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
-        "pensa"
+        "penso"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} em como melhorar a [equipe].",
@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} que é uma boa [ideia]?",
+      "sentence": "Vocês {blank} que é uma boa [ideia]?",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
-        "pensa"
+        "pensam"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} muito na minha [família] quando viajo.",
+      "verb": "pensar",
+      "tense": "presente",
+      "answers": [
+        "penso"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} em adotar um [cachorro].",
+      "verb": "pensar",
+      "tense": "presente",
+      "answers": [
+        "pensamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} que era uma boa [ideia].",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sobre o que falou [ontem].",
+      "sentence": "Eu {blank} sobre o que você falou [ontem].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
-        "pensou"
+        "pensei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} nas [consequências|consequência] de suas [ações|ação].",
@@ -180,6 +198,24 @@
         "pensamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} em desistir da [maratona], mas continuei.",
+      "verb": "pensar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pensei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pais] {blank} em tudo para a [festa].",
+      "verb": "pensar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pensaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} em como vamos [organizar] o [projeto].",
@@ -280,6 +316,26 @@
         "vão pensar"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} melhor depois de uma boa [noite] de sono.",
+      "verb": "pensar",
+      "tense": "futuro",
+      "answers": [
+        "pensarei",
+        "vou pensar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} no assunto e te dou uma [resposta] amanhã.",
+      "verb": "pensar",
+      "tense": "futuro",
+      "answers": [
+        "pensarei",
+        "vou pensar"
+      ],
+      "person": "eu"
     }
   ]
 }

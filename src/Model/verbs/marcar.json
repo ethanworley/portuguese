@@ -56,13 +56,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o [jantar] para hoje à [noite]?",
+      "sentence": "Eu {blank} o [jantar] para hoje à [noite].",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
-        "marca"
+        "marco"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Os alunos {blank} a [resposta] certa na [prova].",
@@ -92,6 +92,24 @@
       "person": "ele"
     },
     {
+      "sentence": "Eu sempre {blank} [consulta] com o [dentista] em janeiro.",
+      "verb": "marcar",
+      "tense": "presente",
+      "answers": [
+        "marco"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os dois [times|time] {blank} muitos gols neste [torneio].",
+      "verb": "marcar",
+      "tense": "presente",
+      "answers": [
+        "marcam"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} um [horário] para a [reunião].",
       "verb": "marcar",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um [evento] importante com os amigos.",
+      "sentence": "Eu {blank} um [evento] importante com os amigos.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
-        "marcou"
+        "marquei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Marco {blank} a [visita] ao [museu] no sábado.",
@@ -180,6 +198,24 @@
         "marcamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o gol da [vitória] no último minuto.",
+      "verb": "marcar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "marquei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [colegas|colega] {blank} um [churrasco] para sábado.",
+      "verb": "marcar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "marcaram"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} uma [consulta] médica para a próxima semana.",
@@ -242,14 +278,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [entrega] do [projeto] para [segunda-feira].",
+      "sentence": "Eu {blank} a [entrega] do [projeto] para [segunda-feira].",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
-        "marcará",
-        "vai marcar"
+        "marcarei",
+        "vou marcar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a [apresentação] para o próximo mês.",
@@ -280,6 +316,26 @@
         "vamos marcar"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o [encontro] com a [turma] antiga para dezembro.",
+      "verb": "marcar",
+      "tense": "futuro",
+      "answers": [
+        "marcarei",
+        "vou marcar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [professores|professor] {blank} a [prova] para o fim do mês.",
+      "verb": "marcar",
+      "tense": "futuro",
+      "answers": [
+        "marcarão",
+        "vão marcar"
+      ],
+      "person": "eles"
     }
   ]
 }

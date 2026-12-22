@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} com meus [avós] durante a [faculdade].",
+      "verb": "morar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "morei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} num [prédio] sem [elevador] por cinco anos.",
+      "verb": "morar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "moramos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} em São Paulo no próximo [ano].",
       "verb": "morar",
       "tense": "futuro",
@@ -122,14 +140,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} com seus amigos no próximo [semestre].",
+      "sentence": "Eu {blank} com meus [amigos|amigo] no próximo [semestre].",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morará",
-        "vai morar"
+        "morarei",
+        "vou morar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} em um [apartamento] maior no próximo ano.",
@@ -192,6 +210,26 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} mais perto do [trabalho] depois da [mudança].",
+      "verb": "morar",
+      "tense": "futuro",
+      "answers": [
+        "morarei",
+        "vou morar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [pais] {blank} perto da [montanha] quando se aposentarem.",
+      "verb": "morar",
+      "tense": "futuro",
+      "answers": [
+        "morarão",
+        "vão morar"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} em [São Paulo].",
       "verb": "morar",
       "tense": "presente",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} perto da [escola].",
+      "sentence": "Eu {blank} perto da [escola] dos meus filhos.",
       "verb": "morar",
       "tense": "presente",
       "answers": [
-        "mora"
+        "moro"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} em um [apartamento].",
@@ -280,6 +318,24 @@
         "moram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} sozinho num [apartamento] pequeno.",
+      "verb": "morar",
+      "tense": "presente",
+      "answers": [
+        "moro"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} no [andar de cima].",
+      "verb": "morar",
+      "tense": "presente",
+      "answers": [
+        "moramos"
+      ],
+      "person": "nós"
     }
   ]
 }

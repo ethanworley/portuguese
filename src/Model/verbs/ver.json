@@ -102,6 +102,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} você na [festa] de sábado.",
+      "verb": "ver",
+      "tense": "futuro",
+      "answers": [
+        "verei",
+        "vou ver"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o que posso fazer para [ajudar].",
+      "verb": "ver",
+      "tense": "futuro",
+      "answers": [
+        "verei",
+        "vou ver"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} o [filme] que você recomendou.",
       "verb": "ver",
       "tense": "presente",
@@ -165,13 +185,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} as [mudanças|mudança] que aconteceram?",
+      "sentence": "Vocês {blank} as [mudanças|mudança] que aconteceram?",
       "verb": "ver",
       "tense": "presente",
       "answers": [
-        "vê"
+        "veem"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o que acontece [ao seu redor|ao redor].",
@@ -190,6 +210,24 @@
         "vemos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} o mar da [janela] do meu quarto.",
+      "verb": "ver",
+      "tense": "presente",
+      "answers": [
+        "vejo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu não {blank} bem sem [óculos].",
+      "verb": "ver",
+      "tense": "presente",
+      "answers": [
+        "vejo"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} o [filme] que você me recomendou.",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} como ele tocava [piano].",
+      "sentence": "Eu {blank} como ele tocava [piano].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
-        "viu"
+        "vi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} um [acidente] na [estrada].",
@@ -274,6 +312,24 @@
     },
     {
       "sentence": "Os [alunos|aluno] {blank} a palestra interessante.",
+      "verb": "ver",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "viram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} o [pôr do sol] do alto da [colina].",
+      "verb": "ver",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "vi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Meus [pais] {blank} o [show] da primeira fila.",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [

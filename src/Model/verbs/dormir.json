@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} bem à [noite]?",
+      "sentence": "Eu {blank} mal quando tomo [café] à noite.",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
-        "dorme"
+        "durmo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito para se [recuperar].",
@@ -74,13 +74,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} tranquilo antes do [exame].",
+      "sentence": "Vocês {blank} tranquilos antes do [exame]?",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
-        "dorme"
+        "dormem"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "João {blank} muito quando tem [férias].",
@@ -90,6 +90,24 @@
         "dorme"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} oito horas por [noite].",
+      "verb": "dormir",
+      "tense": "presente",
+      "answers": [
+        "durmo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} com a [janela] aberta no verão.",
+      "verb": "dormir",
+      "tense": "presente",
+      "answers": [
+        "dormimos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} cedo ontem à [noite].",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} como um [bebê] na sua [cama].",
+      "sentence": "Eu {blank} como um [bebê] na minha [cama] nova.",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
-        "dormiu"
+        "dormi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} durante a [viagem] toda.",
@@ -180,6 +198,24 @@
         "dormiram"
       ],
       "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} no [ônibus] e perdi o ponto.",
+      "verb": "dormir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "dormi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} ao ar livre no [acampamento].",
+      "verb": "dormir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "dormimos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} bem esta [noite].",
@@ -280,6 +316,26 @@
         "vamos dormir"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} na casa da minha [avó] no sábado.",
+      "verb": "dormir",
+      "tense": "futuro",
+      "answers": [
+        "dormirei",
+        "vou dormir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} cedo para estar [pronto] para a [viagem].",
+      "verb": "dormir",
+      "tense": "futuro",
+      "answers": [
+        "dormirei",
+        "vou dormir"
+      ],
+      "person": "eu"
     }
   ]
 }

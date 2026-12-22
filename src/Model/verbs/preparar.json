@@ -38,13 +38,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} o [relatório] final antes do [prazo].",
+      "sentence": "Eu {blank} o [relatório] final antes do [prazo].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
-        "preparou"
+        "preparei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} várias [receitas|receita] novas para o [almoço].",
@@ -90,6 +90,24 @@
         "preparamos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} uma [sopa] de legumes para minha mãe.",
+      "verb": "preparar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "preparei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [alunos|aluno] {blank} um [mural] sobre a [natureza].",
+      "verb": "preparar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "prepararam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o [relatório] para a reunião amanhã.",
@@ -192,6 +210,26 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} um [pudim] para a [sobremesa].",
+      "verb": "preparar",
+      "tense": "futuro",
+      "answers": [
+        "prepararei",
+        "vou preparar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} as [perguntas|pergunta] para a [entrevista].",
+      "verb": "preparar",
+      "tense": "futuro",
+      "answers": [
+        "prepararei",
+        "vou preparar"
+      ],
+      "person": "eu"
+    },
+    {
       "sentence": "Eu {blank} o [jantar] para nós esta [noite].",
       "verb": "preparar",
       "tense": "presente",
@@ -228,13 +266,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os [alunos|aluno] para o [teste] final.",
+      "sentence": "Eu {blank} os [alunos|aluno] para o [teste] final.",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
-        "prepara"
+        "preparo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as malas para a [viagem].",
@@ -280,6 +318,24 @@
         "prepara"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} o [almoço] da semana no domingo.",
+      "verb": "preparar",
+      "tense": "presente",
+      "answers": [
+        "preparo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} uma [limonada] bem gelada no [verão].",
+      "verb": "preparar",
+      "tense": "presente",
+      "answers": [
+        "preparamos"
+      ],
+      "person": "nós"
     }
   ]
 }

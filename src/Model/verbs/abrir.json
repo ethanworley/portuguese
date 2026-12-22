@@ -92,6 +92,24 @@
       "person": "nós"
     },
     {
+      "sentence": "Eu {blank} a [geladeira] e não encontrei nada.",
+      "verb": "abrir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "abri"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} os [presentes|presente] depois do [jantar].",
+      "verb": "abrir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "abrimos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} a [janela] todas as [manhãs|manhã].",
       "verb": "abrir",
       "tense": "presente",
@@ -180,6 +198,24 @@
         "abro"
       ],
       "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} a [caixa] de correio quando chego em [casa].",
+      "verb": "abrir",
+      "tense": "presente",
+      "answers": [
+        "abro"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [escritório] às oito da manhã.",
+      "verb": "abrir",
+      "tense": "presente",
+      "answers": [
+        "abrimos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a [loja] cedo amanhã.",
@@ -272,14 +308,34 @@
       "person": "ele"
     },
     {
-      "sentence": "As [lojas|loja] {blank} mais tarde durante o [feriado].",
+      "sentence": "Nós {blank} a [loja] mais tarde durante o [feriado].",
       "verb": "abrir",
       "tense": "futuro",
       "answers": [
-        "abrirão",
-        "vão abrir"
+        "abriremos",
+        "vamos abrir"
       ],
-      "person": "eles"
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} as [cortinas|cortina] quando o sol nascer.",
+      "verb": "abrir",
+      "tense": "futuro",
+      "answers": [
+        "abrirei",
+        "vou abrir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} as [inscrições|inscrição] para o [curso] na segunda-feira.",
+      "verb": "abrir",
+      "tense": "futuro",
+      "answers": [
+        "abriremos",
+        "vamos abrir"
+      ],
+      "person": "nós"
     }
   ]
 }

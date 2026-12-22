@@ -29,13 +29,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as [escadas|escada] com suas amigas.",
+      "sentence": "Eu {blank} as [escadas|escada] até o quinto andar todo dia.",
       "verb": "subir",
       "tense": "presente",
       "answers": [
-        "sobe"
+        "subo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as [informações|informação] na plataforma online.",
@@ -92,6 +92,24 @@
       "person": "eles"
     },
     {
+      "sentence": "Eu {blank} no [ônibus] pela porta da frente.",
+      "verb": "subir",
+      "tense": "presente",
+      "answers": [
+        "subo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [custos|custo] {blank} todo ano.",
+      "verb": "subir",
+      "tense": "presente",
+      "answers": [
+        "sobem"
+      ],
+      "person": "eles"
+    },
+    {
       "sentence": "Eu {blank} a [escada] para consertar o [telhado].",
       "verb": "subir",
       "tense": "pretérito perfeito",
@@ -119,13 +137,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a [colina] rapidamente.",
+      "sentence": "Eu {blank} a [colina] rapidamente.",
       "verb": "subir",
       "tense": "pretérito perfeito",
       "answers": [
-        "subiu"
+        "subi"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} para o [andar de cima] do prédio.",
@@ -180,6 +198,24 @@
         "subiu"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} as [fotos|foto] da viagem na [rede social].",
+      "verb": "subir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "subi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} ao [topo] do prédio para ver a [cidade].",
+      "verb": "subir",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "subimos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a montanha no próximo fim de [semana].",
@@ -242,14 +278,14 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ao pódio na próxima [competição].",
+      "sentence": "Eu {blank} ao pódio na próxima [competição].",
       "verb": "subir",
       "tense": "futuro",
       "answers": [
-        "subirá",
-        "vai subir"
+        "subirei",
+        "vou subir"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a montanha juntos no [verão].",
@@ -280,6 +316,26 @@
         "vai subir"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} as [malas|mala] para o [quarto].",
+      "verb": "subir",
+      "tense": "futuro",
+      "answers": [
+        "subirei",
+        "vou subir"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [artistas|artista] {blank} ao [palco] às nove.",
+      "verb": "subir",
+      "tense": "futuro",
+      "answers": [
+        "subirão",
+        "vão subir"
+      ],
+      "person": "eles"
     }
   ]
 }

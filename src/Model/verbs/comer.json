@@ -11,13 +11,13 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} um [lanche] [saudável] agora.",
+      "sentence": "Eu {blank} um [lanche] [saudável] à tarde.",
       "verb": "comer",
       "tense": "presente",
       "answers": [
-        "come"
+        "como"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} frutas todos os [sábados|sábado].",
@@ -83,13 +83,31 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} muito bem para a [saúde].",
+      "sentence": "Vocês {blank} muito bem para a [saúde].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
-        "come"
+        "comem"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu não {blank} carne, sou [vegetariano].",
+      "verb": "comer",
+      "tense": "presente",
+      "answers": [
+        "como"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [verdura] em todas as [refeições|refeição].",
+      "verb": "comer",
+      "tense": "presente",
+      "answers": [
+        "comemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} uma pizza deliciosa ontem à [noite].",
@@ -182,6 +200,24 @@
       "person": "eu"
     },
     {
+      "sentence": "Eu {blank} demais no [churrasco].",
+      "verb": "comer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "comi"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} [frutas|fruta] no café da manhã do [hotel].",
+      "verb": "comer",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "comemos"
+      ],
+      "person": "nós"
+    },
+    {
       "sentence": "Eu {blank} uma salada para o [jantar] amanhã.",
       "verb": "comer",
       "tense": "futuro",
@@ -192,14 +228,14 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} pizza no sábado à [noite].",
+      "sentence": "Eu {blank} pizza no sábado à [noite].",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
-        "comerá",
-        "vai comer"
+        "comerei",
+        "vou comer"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} [sobremesa] depois do [almoço].",
@@ -272,14 +308,34 @@
       "person": "ele"
     },
     {
-      "sentence": "A [equipe] {blank} todos os pratos do buffet.",
+      "sentence": "Os [convidados|convidado] {blank} todos os pratos do buffet.",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
-        "comerá",
-        "vai comer"
+        "comerão",
+        "vão comer"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} menos [doces|doce] a partir de amanhã.",
+      "verb": "comer",
+      "tense": "futuro",
+      "answers": [
+        "comerei",
+        "vou comer"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} no [restaurante] do [hotel] hoje à noite.",
+      "verb": "comer",
+      "tense": "futuro",
+      "answers": [
+        "comeremos",
+        "vamos comer"
+      ],
+      "person": "nós"
     }
   ]
 }

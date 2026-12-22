@@ -72,14 +72,14 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a [cozinha] antes de cozinhar.",
+      "sentence": "Eu {blank} a [cozinha] antes de cozinhar.",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
-        "vai arrumar",
-        "arrumará"
+        "arrumarei",
+        "vou arrumar"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Ana {blank} os [documentos|documento] para a reunião amanhã.",
@@ -100,6 +100,26 @@
         "arrumaremos"
       ],
       "person": "nós"
+    },
+    {
+      "sentence": "Eu {blank} um [emprego] novo até o fim do ano.",
+      "verb": "arrumar",
+      "tense": "futuro",
+      "answers": [
+        "arrumarei",
+        "vou arrumar"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Os [pedreiros|pedreiro] {blank} o [telhado] na segunda-feira.",
+      "verb": "arrumar",
+      "tense": "futuro",
+      "answers": [
+        "arrumarão",
+        "vão arrumar"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meu quarto toda [semana].",
@@ -129,13 +149,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} seu [carro] de vez em quando.",
+      "sentence": "Eu {blank} meu [carro] de vez em quando.",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
-        "arruma"
+        "arrumo"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os [documentos|documento] para a reunião.",
@@ -183,13 +203,31 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a [área de lazer] para os [convidados|convidado].",
+      "sentence": "Vocês {blank} a [área de lazer] para os [convidados|convidado].",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
-        "arruma"
+        "arrumam"
       ],
-      "person": "ele"
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} a [cama] assim que acordo.",
+      "verb": "arrumar",
+      "tense": "presente",
+      "answers": [
+        "arrumo"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} a [cozinha] depois do [almoço].",
+      "verb": "arrumar",
+      "tense": "presente",
+      "answers": [
+        "arrumamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} meu quarto antes da [visita].",
@@ -219,13 +257,13 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os [livros|livro] na estante.",
+      "sentence": "Eu {blank} os [livros|livro] na estante.",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
-        "arrumou"
+        "arrumei"
       ],
-      "person": "ele"
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os detalhes do [evento].",
@@ -264,13 +302,13 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} seu armário no fim de [semana].",
+      "sentence": "Elas {blank} o armário no fim de [semana].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
-        "arrumou"
+        "arrumaram"
       ],
-      "person": "ele"
+      "person": "eles"
     },
     {
       "sentence": "Meu irmão {blank} a garagem [ontem].",
@@ -280,6 +318,24 @@
         "arrumou"
       ],
       "person": "ele"
+    },
+    {
+      "sentence": "Eu {blank} a [mala] em dez minutos.",
+      "verb": "arrumar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "arrumei"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Nós {blank} o [quintal] depois da [tempestade].",
+      "verb": "arrumar",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "arrumamos"
+      ],
+      "person": "nós"
     }
   ]
 }
