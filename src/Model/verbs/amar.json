@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "amo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os livros que lê com paixão.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "ama"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} viajar em família durante as férias.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "amamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os animais que têm em casa.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "amam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} cada momento ao lado dos amigos.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "ama"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} música clássica e toca piano.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "ama"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o que fazemos e nos dedicamos todos os dias.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "amamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a natureza e passeia muito por ela.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "ama"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} fazer novas amizades e sempre se esforçam.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "amam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Ana {blank} praticar esportes juntos.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "amam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} muito a minha família durante a pandemia.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} de verdade o seu novo cachorro.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os livros de história na escola.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as flores do seu jardim.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o novo restaurante do bairro.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} muito a música brasileira.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o filme que assistimos ontem.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} juntos até agora.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e Maria {blank} as roupas novas que compraram.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} muito este lugar.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "amamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} muito você na próxima semana.",
@@ -168,16 +188,18 @@
       "answers": [
         "amarei",
         "vou amar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sempre sua família no Natal.",
       "verb": "amar",
       "tense": "futuro",
       "answers": [
-        "amarão",
-        "vão amar"
-      ]
+        "amará",
+        "vai amar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os amigos que vierem à festa.",
@@ -186,7 +208,8 @@
       "answers": [
         "amaremos",
         "vamos amar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a música nova no próximo mês.",
@@ -195,16 +218,18 @@
       "answers": [
         "amarão",
         "vão amar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a vida que construiu até agora.",
       "verb": "amar",
       "tense": "futuro",
       "answers": [
-        "amarão",
-        "vão amar"
-      ]
+        "amará",
+        "vai amar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} nossa amizade para sempre.",
@@ -213,34 +238,38 @@
       "answers": [
         "amaremos",
         "vamos amar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} os animais do abrigo no próximo verão.",
       "verb": "amar",
       "tense": "futuro",
       "answers": [
-        "amarão",
-        "vão amar"
-      ]
+        "amará",
+        "vai amar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a história do Brasil na próxima aula.",
       "verb": "amar",
       "tense": "futuro",
       "answers": [
-        "amacaremos",
+        "amaremos",
         "vamos amar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} seu novo projeto a partir do mês que vem.",
       "verb": "amar",
       "tense": "futuro",
       "answers": [
-        "amarão",
-        "vão amar"
-      ]
+        "amará",
+        "vai amar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} nosso time na competição do ano que vem.",
@@ -249,7 +278,8 @@
       "answers": [
         "amarão",
         "vão amar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

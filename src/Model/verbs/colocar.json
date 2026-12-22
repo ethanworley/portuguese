@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "coloco"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a mesa para o jantar.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "coloca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} as frutas na geladeira.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "coloca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as cadeiras ao redor da mesa.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "colocamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os equipamentos de volta no lugar.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "colocam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a música para tocar durante a festa.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "coloca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} a foto do aniversário na parede.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "coloca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} os planos na mesa.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "colocamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} os brinquedos no chão.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "colocam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} suas expectativas nesta proposta.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "colocam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} os quadros na parede da sala.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "coloquei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o livro na estante.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as cadeiras na mesa para o jantar.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a música para tocar na festa.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os pratos na mesa antes de servir.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o vestido novo para a festa.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} o relógio no pulso antes de sair.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as malas no carro antes da viagem.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} as plantas no jardim.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} os brinquedos na caixa.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "colocaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} os livros na estante amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "colocarei",
         "vou colocar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} as cadeiras na sala de aula na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "colocará",
         "vai colocar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} as fotos no álbum no sábado.",
@@ -186,7 +208,8 @@
       "answers": [
         "colocará",
         "vai colocar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os materiais na mesa durante a palestra.",
@@ -195,7 +218,8 @@
       "answers": [
         "colocaremos",
         "vamos colocar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as novas regras na reunião de amanhã.",
@@ -204,7 +228,8 @@
       "answers": [
         "colocarão",
         "vão colocar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} os brinquedos na caixa depois de brincar.",
@@ -213,7 +238,8 @@
       "answers": [
         "colocaremos",
         "vamos colocar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} as peças do quebra-cabeça no lugar certo.",
@@ -222,7 +248,8 @@
       "answers": [
         "colocará",
         "vai colocar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e Ana {blank} as lanches na mesa para o piquenique.",
@@ -231,7 +258,8 @@
       "answers": [
         "colocarão",
         "vão colocar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} os projetos no mural na próxima reunião.",
@@ -240,7 +268,8 @@
       "answers": [
         "colocarão",
         "vão colocar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} as informações no relatório até sexta-feira.",
@@ -249,7 +278,8 @@
       "answers": [
         "colocará",
         "vai colocar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

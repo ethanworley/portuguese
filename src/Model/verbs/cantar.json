@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} no concurso de talentos na escola.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos no chá de bebê da Maria.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} uma canção linda durante a festa.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} no coro da igreja na semana passada.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Ana {blank} sua música favorita no karaokê.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} felizes durante a apresentação da escola.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e o João {blank} juntos no evento de caridade.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} no aniversário do Pedro no mês passado.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela e suas amigas {blank} uma canção famosa no verão.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cantaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} todos os dias no chuveiro.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "canto"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito bem quando está feliz.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "canta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos durante as festas.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "cantamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a música nova da banda.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "canta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} em coro durante a apresentação.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "cantam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} com sua banda no festival.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "canta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} em um dueto.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "cantamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as músicas antigas na festa.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "cantam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} as canções que aprendemos na escola.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "cantamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Lucas {blank} muito bem no concurso.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "canta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} na festa de aniversário do João.",
@@ -168,7 +188,8 @@
       "answers": [
         "cantarei",
         "vou cantar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} uma canção nova no próximo show.",
@@ -177,7 +198,8 @@
       "answers": [
         "cantará",
         "vai cantar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos no evento de música.",
@@ -186,7 +208,8 @@
       "answers": [
         "cantaremos",
         "vamos cantar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} um dueto na próxima apresentação.",
@@ -195,7 +218,8 @@
       "answers": [
         "cantarão",
         "vão cantar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e Maria {blank} na competição de talentos.",
@@ -204,7 +228,8 @@
       "answers": [
         "cantaremos",
         "vamos cantar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} suas músicas favoritas na festa.",
@@ -213,7 +238,8 @@
       "answers": [
         "cantará",
         "vai cantar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} para o público no próximo mês.",
@@ -222,7 +248,8 @@
       "answers": [
         "cantarão",
         "vão cantar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um solo impressionante na próxima gravação.",
@@ -231,7 +258,8 @@
       "answers": [
         "cantarei",
         "vou cantar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela e eu {blank} em um evento beneficente este verão.",
@@ -240,7 +268,8 @@
       "answers": [
         "cantaremos",
         "vamos cantar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} todos os clássicos na próxima reunião.",
@@ -249,7 +278,8 @@
       "answers": [
         "cantarão",
         "vão cantar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -6,90 +6,100 @@
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "quero",
+        "quererei",
         "vou querer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um novo emprego até o próximo mês.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "quer",
+        "quererá",
         "vai querer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} assistir ao filme no fim de semana.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "queremos",
+        "quereremos",
         "vamos querer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} fazer um passeio pela cidade amanhã.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "querem",
+        "quererão",
         "vão querer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} comprar um carro novo em breve.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "quer",
+        "quererá",
         "vai querer"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Tu {blank} participar da reunião na próxima semana.",
+      "sentence": "Você {blank} participar da reunião na próxima semana.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "queres",
-        "vais querer"
-      ]
+        "quererá",
+        "vai querer"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e José {blank} se encontrar para estudar amanhã.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "querem",
+        "quererão",
         "vão querer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} aquela sobremesa deliciosa no jantar.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "queremos",
+        "quereremos",
         "vamos querer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} brincar no parque no sábado.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "querem",
+        "quererão",
         "vão querer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} ajudar com os preparativos da festa.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
-        "quer",
+        "quererá",
         "vai querer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} viajar para o Brasil no próximo mês.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "quero"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} uma nova roupa para a festa?",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "quer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} aprender a tocar violão.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "quer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ter um dia de folga na próxima semana.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "queremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} ir ao cinema hoje à noite.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "querem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} comprar um carro novo.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "quer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} uma casa maior.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "querem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} fazer uma viagem juntos.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "queremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e eu {blank} participar do projeto.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "queremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} assistir aquele novo filme.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "querem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um novo plano para o projeto.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quis"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} ir ao cinema ontem à noite.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quis"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} viajar nas férias passadas.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quisemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} mudar de emprego no ano passado.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quis"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} comprar um carro novo recentemente.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quiseram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Amanda {blank} ajudar na organização do evento.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quis"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} fazer uma surpresa para o João.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quisemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} participar da competição.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quiseram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e eu {blank} conhecer mais sobre a cultura.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quisemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} comer sobremesa antes do jantar.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "quis"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

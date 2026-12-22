@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprendi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} muito sobre a história da arte.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} a dançar no ano passado.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a cozinhar pratos deliciosos juntos.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a tocar violão durante as férias.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprenderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a programar no último semestre.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} muitas coisas novas na conferência.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} a falar francês rapidamente.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} a respeitar os mais velhos.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprenderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} o que realmente importa na vida.",
@@ -79,16 +88,18 @@
       "tense": "pretérito perfeito",
       "answers": [
         "aprendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} uma nova habilidade no próximo semestre.",
       "verb": "aprender",
       "tense": "futuro",
       "answers": [
-        "aprenderai",
+        "aprenderei",
         "vou aprender"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} sobre matemática avançada na próxima aula.",
@@ -97,7 +108,8 @@
       "answers": [
         "aprenderão",
         "vão aprender"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} a importância da reciclagem no futuro.",
@@ -106,7 +118,8 @@
       "answers": [
         "aprenderá",
         "vai aprender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} novas línguas durante a viagem seguinte.",
@@ -115,7 +128,8 @@
       "answers": [
         "aprenderemos",
         "vamos aprender"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a tocar violão em breve.",
@@ -124,7 +138,8 @@
       "answers": [
         "aprenderá",
         "vai aprender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} sobre história no próximo mês.",
@@ -133,7 +148,8 @@
       "answers": [
         "aprenderão",
         "vão aprender"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} a programar em uma semana.",
@@ -142,7 +158,8 @@
       "answers": [
         "aprenderá",
         "vai aprender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a importância da saúde mental no futuro.",
@@ -151,7 +168,8 @@
       "answers": [
         "aprenderemos",
         "vamos aprender"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} sobre culinária italiana em sua próxima aula de cozinha.",
@@ -160,7 +178,8 @@
       "answers": [
         "aprenderá",
         "vai aprender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} a dançar juntos na próxima festa.",
@@ -169,7 +188,8 @@
       "answers": [
         "aprenderemos",
         "vamos aprender"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} muito sobre a história do Brasil.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "aprendo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} francês na escola todos os dias.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "aprende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} novas técnicas de trabalho.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "aprendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a tocar violão muito bem.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "aprende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} sobre as mudanças climáticas.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "aprendem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} matemática com facilidade.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "aprende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} sobre programação juntos.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "aprendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} muito nos últimos meses.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "aprendem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Ana {blank} a dançar balé agora.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "aprende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} como cozinhar pratos novos.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "aprendem"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

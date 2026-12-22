@@ -6,8 +6,9 @@
       "verb": "encontrar",
       "tense": "pretérito perfeito",
       "answers": [
-        "encontrou"
-      ]
+        "encontrei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o livro que estava procurando.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontrou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um ótimo restaurante no centro.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as chaves que perdeu?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontrou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a informação que precisavam.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a resposta correta na prova.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontrou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um lugar tranquilo para descansar.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} muitos amigos em comum.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} um presente perfeito para a festa.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontrou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a cidade que tanto queriam visitar.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "encontraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meus amigos à festa.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "encontro"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a solução para o problema.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "encontra"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} sempre a resposta certa.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "encontra"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os livros que precisamos para estudar.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "encontramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} novos caminhos na cidade.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "encontram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o endereço da escola.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "encontra"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} um bom restaurante no centro.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "encontramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a chave que estava perdida?",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "encontram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu irmão {blank} os amigos dele na praia.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "encontra"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As meninas {blank} novas brincadeiras para o parque.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "encontram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o meu amigo na festa na próxima semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "encontrarei",
         "vou encontrar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} as chaves que estão perdidas.",
@@ -177,7 +198,8 @@
       "answers": [
         "encontrarão",
         "vão encontrar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} o livro que perdeu ontem.",
@@ -186,7 +208,8 @@
       "answers": [
         "encontrará",
         "vai encontrar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a solução para o problema em breve.",
@@ -195,7 +218,8 @@
       "answers": [
         "encontraremos",
         "vamos encontrar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} alguém interessante na viagem.",
@@ -204,7 +228,8 @@
       "answers": [
         "encontrará",
         "vai encontrar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} um bom restaurante para o jantar.",
@@ -213,7 +238,8 @@
       "answers": [
         "encontrarão",
         "vão encontrar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um novo hobby que me faça feliz.",
@@ -222,7 +248,8 @@
       "answers": [
         "encontrarei",
         "vou encontrar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ana e eu {blank} as respostas corretas para o teste.",
@@ -231,7 +258,8 @@
       "answers": [
         "encontraremos",
         "vamos encontrar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os documentos que precisam amanhã.",
@@ -240,7 +268,8 @@
       "answers": [
         "encontrarão",
         "vão encontrar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} seus fones de ouvido na casa da Maria.",
@@ -249,7 +278,8 @@
       "answers": [
         "encontrará",
         "vai encontrar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

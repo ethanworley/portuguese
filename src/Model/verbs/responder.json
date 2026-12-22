@@ -8,7 +8,8 @@
       "answers": [
         "responderei",
         "vou responder"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as perguntas no final da reunião.",
@@ -17,7 +18,8 @@
       "answers": [
         "responderá",
         "vai responder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} todos os [e-mails] até o próximo mês.",
@@ -26,7 +28,8 @@
       "answers": [
         "responderemos",
         "vamos responder"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} ao cliente na próxima terça-feira.",
@@ -35,7 +38,8 @@
       "answers": [
         "responderão",
         "vão responder"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} às suas dúvidas amanhã.",
@@ -44,7 +48,8 @@
       "answers": [
         "responderá",
         "vai responder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} a essa questão na próxima aula.",
@@ -53,7 +58,8 @@
       "answers": [
         "responderemos",
         "vamos responder"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Um dos professores {blank} aos alunos depois da aula.",
@@ -62,7 +68,8 @@
       "answers": [
         "responderá",
         "vai responder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} a pesquisa até o final da semana.",
@@ -71,7 +78,8 @@
       "answers": [
         "responderá",
         "vai responder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} as cartas que receberam do correio.",
@@ -80,7 +88,8 @@
       "answers": [
         "responderão",
         "vão responder"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e a Ana {blank} aos pedidos de ajuda amanhã.",
@@ -89,7 +98,8 @@
       "answers": [
         "responderemos",
         "vamos responder"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} todas as perguntas durante a reunião.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "respondo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} rapidamente aos [e-mails] que recebe.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "responde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} sempre as dúvidas dos alunos.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "respondemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} com clareza as perguntas feitas.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "respondem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} às críticas de forma construtiva.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "respondem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} honestamente às indagações do professor.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "responde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} as mensagens dos amigos rapidamente.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "responde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} todas as questões da prova com facilidade.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "responde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ao público após a apresentação.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "respondemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} às propostas de forma muito clara.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "respondem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} à sua pergunta rapidamente.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "respondi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todas as cartas na semana passada.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "respondeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ao cliente sobre o problema.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "respondemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} às mensagens ontem à noite.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "responderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} ao professor sobre a atividade.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "respondeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana {blank} a todos os convites que recebeu.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "respondeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} à pesquisa da empresa.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "respondemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} corretamente às perguntas do teste.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "respondeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} ao [e-mail] do gerente hoje de manhã.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "responderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} sobre as estratégias do projeto.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "respondemos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

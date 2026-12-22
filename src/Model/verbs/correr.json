@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "corri"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na maratona no mês passado.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "correu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos na competição.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "corremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} muito bem na corrida ontem.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "correram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} na pista de atletismo.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "correu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} durante todo o treino.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "corremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} para o estádio na última semana.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "correram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} na trilha no fim de semana passado.",
@@ -63,15 +70,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "correu"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Nós {blank} pra escola todos os dias.",
+      "sentence": "Nós {blank} até a escola ontem de manhã.",
       "verb": "correr",
       "tense": "pretérito perfeito",
       "answers": [
-        "corríamos"
-      ]
+        "corremos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} para pegar o ônibus.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "correu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a corrida amanhã cedo.",
@@ -88,7 +98,8 @@
       "answers": [
         "correrei",
         "vou correr"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a maratona no próximo mês.",
@@ -97,7 +108,8 @@
       "answers": [
         "correrá",
         "vai correr"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} muito mais rápido na próxima prova.",
@@ -106,16 +118,18 @@
       "answers": [
         "correrão",
         "vão correr"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} juntos pela cidade no fim de semana.",
       "verb": "correr",
       "tense": "futuro",
       "answers": [
-        "corrermos",
+        "correremos",
         "vamos correr"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A Ana {blank} para o trabalho na próxima semana.",
@@ -124,7 +138,8 @@
       "answers": [
         "correrá",
         "vai correr"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} muito longe no domingo.",
@@ -133,7 +148,8 @@
       "answers": [
         "correremos",
         "vamos correr"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} na pista após a aula.",
@@ -142,7 +158,8 @@
       "answers": [
         "correrão",
         "vão correr"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Maria e o João {blank} na competição no mês que vem.",
@@ -151,7 +168,8 @@
       "answers": [
         "correrão",
         "vão correr"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e minha irmã {blank} todos os dias no verão.",
@@ -160,7 +178,8 @@
       "answers": [
         "correremos",
         "vamos correr"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} no parque amanhã à tarde.",
@@ -169,7 +188,8 @@
       "answers": [
         "correrá",
         "vai correr"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} todos os dias no parque.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "corro"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito rápido durante a corrida.",
@@ -185,15 +206,17 @@
       "tense": "presente",
       "answers": [
         "corre"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos na maratona.",
       "verb": "correr",
       "tense": "presente",
       "answers": [
-        "corrermos"
-      ]
+        "corremos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} sempre para se manter saudável.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "corre"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a pista todos os sábados.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "correm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} todos os dias pela manhã.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "corre"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Mariana e eu {blank} uma vez por semana.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "corremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e Carlos {blank} na competição este mês.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "correm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "As crianças {blank} no parque depois da escola.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "correm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu pai {blank} muito bem por causa do treino.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "corre"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

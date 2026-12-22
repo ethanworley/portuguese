@@ -2,67 +2,74 @@
   "verb": "haver",
   "problems": [
     {
-      "sentence": "Haverá uma festa na casa de Ana no sábado.",
+      "sentence": "{blank} uma festa na casa de Ana no sábado.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Nós {blank} muitas oportunidades no próximo mês.",
+      "sentence": "{blank} muitas oportunidades no próximo mês.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Você {blank} uma explicação sobre o projeto amanhã.",
+      "sentence": "Amanhã {blank} uma explicação sobre o projeto.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Eles {blank} uma solução para o problema até a reunião.",
+      "sentence": "{blank} uma solução para o problema até a reunião.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um novo sistema de trabalho no próximo ano.",
+      "sentence": "No próximo ano, {blank} um novo sistema de trabalho.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} muitos desafios pela frente.",
+      "sentence": "{blank} muitos desafios pela frente.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Sara {blank} um novo projeto em andamento em breve.",
+      "sentence": "Em breve {blank} um novo projeto em andamento.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "No próximo semestre, {blank} uma grande mudança na escola.",
@@ -71,185 +78,208 @@
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "As crianças {blank} muitas atividades divertidas no verão.",
+      "sentence": "No verão {blank} muitas atividades divertidas para as crianças.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Nós {blank} alguma novidade sobre a viagem em breve.",
+      "sentence": "Em breve {blank} alguma novidade sobre a viagem.",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
         "haverá",
         "vai haver"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Eu {blank} certeza de que vamos vencer.",
+      "sentence": "Não {blank} dúvida de que vamos vencer.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Você {blank} muitos livros interessantes na estante.",
+      "sentence": "{blank} muitos livros interessantes na estante.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Ela {blank} uma explicação para a situação.",
+      "sentence": "{blank} uma explicação para a situação.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Nós {blank} cinco opções para escolher.",
+      "sentence": "{blank} cinco opções para escolher.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Eles {blank} bastante tempo para estudar.",
+      "sentence": "Ainda {blank} bastante tempo para estudar.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "João {blank} uma grande ideia para o projeto.",
+      "sentence": "{blank} uma grande ideia por trás do projeto.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} muitos desafios pela frente.",
+      "sentence": "{blank} muitos desafios nesta profissão.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Maria {blank} um plano para o fim de semana.",
+      "sentence": "{blank} um plano para o fim de semana.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um evento importante amanhã.",
+      "sentence": "{blank} um evento importante amanhã.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Carlos {blank} uma nova oportunidade de trabalho.",
+      "sentence": "{blank} uma nova oportunidade de trabalho na empresa.",
       "verb": "haver",
       "tense": "presente",
       "answers": [
         "há"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um ótimo dia ontem.",
+      "sentence": "{blank} um ótimo show ontem.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Ela {blank} várias oportunidades na conferência.",
+      "sentence": "{blank} várias oportunidades na conferência.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um grande progresso no projeto.",
+      "sentence": "{blank} um grande progresso no projeto.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} muitas pessoas na festa.",
+      "sentence": "{blank} muitas pessoas na festa.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} uma discussão interessante na aula.",
+      "sentence": "{blank} uma discussão interessante na aula.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Meu amigo {blank} muitas ideias boas para o evento.",
+      "sentence": "{blank} muitas ideias boas para o evento.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Ana e João {blank} um encontro importante na semana passada.",
+      "sentence": "{blank} um encontro importante na semana passada.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} uma grande chance de vencer.",
+      "sentence": "{blank} uma grande chance de vencer.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Eu {blank} uma reunião com o gerente ontem.",
+      "sentence": "Ontem {blank} uma reunião com o gerente.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Ela {blank} várias dificuldades ao longo do ano.",
+      "sentence": "{blank} várias dificuldades ao longo do ano.",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [
         "houve"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

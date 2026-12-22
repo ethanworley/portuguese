@@ -8,7 +8,8 @@
       "answers": [
         "vou arrumar",
         "arrumarei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a sala para receber os convidados.",
@@ -17,7 +18,8 @@
       "answers": [
         "vai arrumar",
         "arrumará"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os arquivos na próxima reunião.",
@@ -26,7 +28,8 @@
       "answers": [
         "vamos arrumar",
         "arrumaremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as malas antes de viajar.",
@@ -35,7 +38,8 @@
       "answers": [
         "vão arrumar",
         "arrumarão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} seu quarto no próximo sábado.",
@@ -44,7 +48,8 @@
       "answers": [
         "vai arrumar",
         "arrumará"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} tudo para a apresentação.",
@@ -53,7 +58,8 @@
       "answers": [
         "vamos arrumar",
         "arrumaremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os livros na biblioteca.",
@@ -62,7 +68,8 @@
       "answers": [
         "vão arrumar",
         "arrumarão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} a cozinha antes de cozinhar.",
@@ -71,7 +78,8 @@
       "answers": [
         "vai arrumar",
         "arrumará"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana {blank} os documentos para a reunião amanhã.",
@@ -80,7 +88,8 @@
       "answers": [
         "vai arrumar",
         "arrumará"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as cadeiras para o evento.",
@@ -89,7 +98,8 @@
       "answers": [
         "vamos arrumar",
         "arrumaremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} meu quarto toda semana.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "arrumo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a casa antes da festa.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "arruma"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as coisas para a viagem.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "arrumamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} seu carro de vez em quando.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "arruma"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os documentos para a reunião.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "arrumam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Ana {blank} a mochila antes de ir para a escola.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "arruma"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} o escritório juntos.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "arrumamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o espaço para o evento amanhã.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "arrumam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu irmão {blank} seu quarto sempre que pode.",
@@ -161,15 +179,17 @@
       "tense": "presente",
       "answers": [
         "arruma"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Tu {blank} a área de lazer para os convidados.",
+      "sentence": "Você {blank} a área de lazer para os convidados.",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
-        "arrumas"
-      ]
+        "arruma"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} meu quarto antes da visita.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as coisas para a viagem.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a casa para a festa.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os livros na estante.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os detalhes do evento.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} o carro antes da viagem.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} tudo para a apresentação.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os materiais para o projeto.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} seu armário no fim de semana.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meu irmão {blank} a garagem ontem.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "arrumou"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

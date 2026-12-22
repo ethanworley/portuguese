@@ -8,7 +8,8 @@
       "answers": [
         "precisarei",
         "vou precisar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} de um tempo para estudar melhor.",
@@ -17,7 +18,8 @@
       "answers": [
         "precisará",
         "vai precisar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de mais recursos para a pesquisa.",
@@ -26,7 +28,8 @@
       "answers": [
         "precisaremos",
         "vamos precisar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} de mais informações sobre o evento.",
@@ -35,7 +38,8 @@
       "answers": [
         "precisará",
         "vai precisar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} de apoio durante a mudança.",
@@ -44,7 +48,8 @@
       "answers": [
         "precisarão",
         "vão precisar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} de férias assim que possível.",
@@ -53,7 +58,8 @@
       "answers": [
         "precisará",
         "vai precisar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} de uma resposta rápida.",
@@ -62,7 +68,8 @@
       "answers": [
         "precisaremos",
         "vamos precisar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} de verificar os horários de voos.",
@@ -71,7 +78,8 @@
       "answers": [
         "precisarão",
         "vão precisar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A equipe {blank} de se reunir para discutir o plano.",
@@ -80,7 +88,8 @@
       "answers": [
         "precisará",
         "vai precisar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meu pai {blank} de ajuda com o carro.",
@@ -89,7 +98,8 @@
       "answers": [
         "precisará",
         "vai precisar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} de um plano melhor para o projeto.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "preciso"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} de ajuda para terminar a apresentação.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "precisa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de mais tempo para finalizar o relatório.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "precisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} se organizar melhor para os estudos.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "precisam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} de um novo par de sapatos.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "precisa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} de informações adicionais sobre o curso.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "precisa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana {blank} de um carro novo para ir ao trabalho.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "precisa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de um lugar tranquilo para estudar.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "precisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} de pensar em uma solução.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "precisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Marcos {blank} de apoio para sua nova ideia.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "precisa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} de ajuda para terminar o projeto.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito da sua sabedoria para nos ajudar.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} levar um lanche para a viagem.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} de um carro para ir ao trabalho ontem.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} de mais tempo para terminar a tarefa.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} de uma pausa após o almoço.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de novas informações para a pesquisa.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} encontrar um bom restaurante.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Paulo {blank} de muita paciência para lidar com a situação.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} de apoio emocional durante o processo.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "precisaram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

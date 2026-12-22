@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "visito"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o museu regularmente.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "visita"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} diferentes países nas férias.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "visitamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} amigos em outras cidades.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "visitam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} a biblioteca toda semana.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "visita"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} novos lugares durante as férias?",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "visita"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} museus de [arte moderna].",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "visitam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a exposição amanhã.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "visitamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} o zoológico na primavera.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "visitam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} parentes em outras cidades?",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "visitam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meus avós no fim de semana passado.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o museu ontem.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} diferentes países nas últimas férias.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} amigos em outras cidades no ano passado.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} a biblioteca na semana passada.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} novos lugares durante as férias?",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} museus de [arte moderna].",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a exposição ontem.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} o zoológico na primavera passada.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} parentes em outras cidades?",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "visitaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meus avós no próximo fim de semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "visitarei",
         "vou visitar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o museu amanhã.",
@@ -177,7 +198,8 @@
       "answers": [
         "visitará",
         "vai visitar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} diferentes países nas próximas férias.",
@@ -186,7 +208,8 @@
       "answers": [
         "visitaremos",
         "vamos visitar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} amigos em outras cidades no ano que vem.",
@@ -195,7 +218,8 @@
       "answers": [
         "visitarão",
         "vão visitar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} a biblioteca amanhã.",
@@ -204,7 +228,8 @@
       "answers": [
         "visitará",
         "vai visitar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} novos lugares durante as férias?",
@@ -213,7 +238,8 @@
       "answers": [
         "visitará",
         "vai visitar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} museus de [arte moderna].",
@@ -222,7 +248,8 @@
       "answers": [
         "visitarão",
         "vão visitar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a exposição amanhã.",
@@ -231,7 +258,8 @@
       "answers": [
         "visitaremos",
         "vamos visitar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} o zoológico na próxima primavera.",
@@ -240,7 +268,8 @@
       "answers": [
         "visitarão",
         "vão visitar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} parentes em outras cidades?",
@@ -249,7 +278,8 @@
       "answers": [
         "visitarão",
         "vão visitar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -6,9 +6,10 @@
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
-        "organizarai",
+        "organizarei",
         "vou organizar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} os eventos para o próximo ano.",
@@ -17,7 +18,8 @@
       "answers": [
         "organizará",
         "vai organizar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} a conferência em dezembro.",
@@ -26,7 +28,8 @@
       "answers": [
         "organizará",
         "vai organizar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o calendário de atividades em breve.",
@@ -35,7 +38,8 @@
       "answers": [
         "organizaremos",
         "vamos organizar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} uma reunião para discutir o projeto.",
@@ -44,7 +48,8 @@
       "answers": [
         "organizarão",
         "vão organizar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O João {blank} um workshop para a equipe.",
@@ -53,7 +58,8 @@
       "answers": [
         "organizará",
         "vai organizar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a logística do evento até a próxima semana.",
@@ -62,7 +68,8 @@
       "answers": [
         "organizaremos",
         "vamos organizar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e eu {blank} um jantar para os amigos.",
@@ -71,7 +78,8 @@
       "answers": [
         "organizaremos",
         "vamos organizar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} a arrecadação de fundos para a ONG.",
@@ -80,7 +88,8 @@
       "answers": [
         "organizará",
         "vai organizar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} um seminário no próximo semestre.",
@@ -89,7 +98,8 @@
       "answers": [
         "organizaremos",
         "vamos organizar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a festa do meu amigo no sábado passado.",
@@ -97,7 +107,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a reunião de trabalho na semana passada.",
@@ -105,7 +116,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} um evento para a comunidade há dois dias.",
@@ -113,7 +125,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} uma campanha de arrecadação no mês passado.",
@@ -121,7 +134,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} uma excursão para as montanhas recentemente.",
@@ -129,7 +143,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} um almoço especial para o nosso pai.",
@@ -137,7 +152,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} a festa surpresa para o Pedro no ano passado.",
@@ -145,7 +161,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} uma exposição de arte na escola.",
@@ -153,7 +170,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} a conferência de tecnologia no último mês.",
@@ -161,7 +179,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e Ana {blank} um jantar beneficente ontem à noite.",
@@ -169,7 +188,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "organizaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a festa de aniversário do João.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "organizo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os detalhes da apresentação.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "organiza"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um evento especial para o fim de ano.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "organizamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a equipe para o projeto.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "organiza"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a agenda de reuniões semanalmente.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "organizam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Ana {blank} as tarefas diárias no trabalho.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "organiza"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} um plano de ação conjunto.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "organizamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os meninos {blank} tudo para a viagem.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "organizam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} os arquivos no computador.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "organiza"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as informações para o relatório.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "organizamos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "answers": [
         "gostarei",
         "vou gostar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} da festa de aniversário dela.",
@@ -17,7 +18,8 @@
       "answers": [
         "gostaremos",
         "vamos gostar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} do filme que está no cinema.",
@@ -26,7 +28,8 @@
       "answers": [
         "gostarão",
         "vão gostar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Elas {blank} do novo restaurante na cidade.",
@@ -35,7 +38,8 @@
       "answers": [
         "gostarão",
         "vão gostar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} do jogo que lançaram ontem.",
@@ -44,7 +48,8 @@
       "answers": [
         "gostará",
         "vai gostar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} das novidades do mês passado.",
@@ -53,7 +58,8 @@
       "answers": [
         "gostaremos",
         "vamos gostar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} da coleção de livros dela.",
@@ -62,7 +68,8 @@
       "answers": [
         "gostará",
         "vai gostar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e Luís {blank} do passeio que fizemos.",
@@ -71,7 +78,8 @@
       "answers": [
         "gostarão",
         "vão gostar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} da nova exposição no museu.",
@@ -80,7 +88,8 @@
       "answers": [
         "gostaremos",
         "vamos gostar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} das músicas que tocaram no show.",
@@ -89,7 +98,8 @@
       "answers": [
         "gostaremos",
         "vamos gostar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} muito de arte moderna.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "gosto"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} de assistir filmes de comédia.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "gosta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de viajar nas férias.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "gostamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} de ler livros de ficção científica.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "gosta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} de jogar futebol aos sábados.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "gostam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} de cozinhar juntas.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "gostamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Carlos {blank} muito de estudar matemática.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "gosta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} de ir ao parque no domingo.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "gostam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} de tocar guitarra à noite.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "gosta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de passar tempo em família.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "gostamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} do novo filme que assistimos ontem.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} da apresentação da equipe.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} da festa de aniversário do Carlos.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} muito da viagem para o Rio de Janeiro.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} daquele restaurante novo.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} da música que tocou.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A Ana {blank} da nova coleção de roupas.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "O João {blank} do livro que leu na semana passada.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós dois {blank} da ideia que você trouxe.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} muito das atividades do final de semana.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "gostaram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

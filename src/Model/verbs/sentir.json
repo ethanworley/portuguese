@@ -8,7 +8,8 @@
       "answers": [
         "sentirei",
         "vou sentir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} saudades da escola quando voltar de férias.",
@@ -17,7 +18,8 @@
       "answers": [
         "sentirá",
         "vai sentir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um alívio ao saber que você está bem.",
@@ -26,7 +28,8 @@
       "answers": [
         "sentiremos",
         "vamos sentir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} um pouco de medo na apresentação amanhã.",
@@ -35,7 +38,8 @@
       "answers": [
         "sentirão",
         "vão sentir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} felicidade ao encontrar o presente.",
@@ -44,7 +48,8 @@
       "answers": [
         "sentirá",
         "vai sentir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} um grande carinho por você sempre.",
@@ -53,7 +58,8 @@
       "answers": [
         "sentirei",
         "vou sentir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} tristeza com a despedida.",
@@ -62,7 +68,8 @@
       "answers": [
         "sentirão",
         "vão sentir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} muitas lembranças boas da infância.",
@@ -71,7 +78,8 @@
       "answers": [
         "sentirá",
         "vai sentir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} compaixão pelos que estão sofrendo.",
@@ -80,7 +88,8 @@
       "answers": [
         "sentiremos",
         "vamos sentir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} um pouco de frustração com a situação.",
@@ -89,7 +98,8 @@
       "answers": [
         "sentirá",
         "vai sentir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} uma emoção forte ao ouvir a música.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "sinto"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muita felicidade quando recebe flores.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "sente"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um grande alívio após a notícia.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "sentimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} ansiedade antes da prova.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "sente"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a dor da perda do amigo.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "sentem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} saudade da infância.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "sente"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} uma grande conexão.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "sentimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} raiva quando o trânsito está ruim.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "sentem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} alegria em compartilhar momentos especiais.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "sente"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela e eu {blank} um apreço pela natureza.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "sentimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} uma grande felicidade ao receber a notícia.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "senti"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um alívio depois de terminar o projeto.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} uma tristeza profunda na despedida.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} uma confusão ao ler o documento.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} muita emoção ao ver o show.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} uma dor forte depois da corrida.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} um orgulho imenso ao ver sua filha formada.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um entusiasmo contagiante durante a festa.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} uma conexão especial durante a conversa.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} a pressão antes do exame.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "sentiram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

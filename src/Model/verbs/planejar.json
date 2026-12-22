@@ -8,7 +8,8 @@
       "answers": [
         "planejarei",
         "vou planejar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} um evento especial para o aniversário dela.",
@@ -17,7 +18,8 @@
       "answers": [
         "planejaremos",
         "vamos planejar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} todos os detalhes da festa de formatura.",
@@ -26,7 +28,8 @@
       "answers": [
         "planejará",
         "vai planejar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} uma viagem incrível para o próximo feriado.",
@@ -35,7 +38,8 @@
       "answers": [
         "planejarão",
         "vão planejar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} nosso projeto de trabalho em grupo.",
@@ -44,7 +48,8 @@
       "answers": [
         "planejaremos",
         "vamos planejar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a construção da nova escola até o mês que vem.",
@@ -53,7 +58,8 @@
       "answers": [
         "planejarão",
         "vão planejar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a festa surpresa para a Maria.",
@@ -62,7 +68,8 @@
       "answers": [
         "planejará",
         "vai planejar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} uma nova estratégia para o projeto.",
@@ -71,7 +78,8 @@
       "answers": [
         "planejaremos",
         "vamos planejar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} uma reunião na próxima sexta-feira.",
@@ -80,7 +88,8 @@
       "answers": [
         "planejarão",
         "vão planejar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} suas próximas férias durante o verão.",
@@ -89,7 +98,8 @@
       "answers": [
         "planejará",
         "vai planejar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a viagem para o próximo mês.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "planejo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a festa de aniversário do João.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "planeja"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as atividades do projeto juntos.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "planejamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a apresentação para a reunião.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "planeja"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} um encontro para discutir os planos.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "planejam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} a viagem de férias na praia.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "planejamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e sua irmã {blank} um surpresa para a mãe.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "planejam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O professor {blank} as aulas para o próximo semestre.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "planeja"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} um projeto em grupo para a escola.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "planejam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} o evento com bastante antecedência.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "planeja"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} todos os detalhes do evento.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a festa surpresa para o amigo.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} uma viagem incrível para as férias.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o lançamento do novo produto.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a formação do time de futebol.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} todos os passos do projeto.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As meninas {blank} uma surpresa para a professora.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu pai {blank} as despesas da casa cuidadosamente.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o roteiro da nossa viagem ao Brasil.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e seu irmão {blank} o aniversário do pai.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "planejaram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

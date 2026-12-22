@@ -7,15 +7,17 @@
       "tense": "presente",
       "answers": [
         "durmo"
-      ]
+      ],
+      "person": "eu"
     },
     {
-      "sentence": "Você {blank} bem durante a viagem?",
+      "sentence": "Você {blank} bem à noite?",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
-        "dormiu"
-      ]
+        "dorme"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} muito para se recuperar.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "dorme"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o suficiente para sermos produtivos.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "dormimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} no sofá depois do jantar.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "dormem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} mais cedo amanhã.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "dormimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} bem toda noite.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "dorme"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} a tarde toda.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "dormem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} tranquilo antes do exame.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "dorme"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} muito quando tem férias.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "dorme"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} cedo ontem à noite.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito durante o final de semana.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} bem na casa de praia.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} como um bebê na sua cama.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} durante a viagem toda.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} tarde na noite de sexta-feira.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} bem na última noite.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A gente {blank} no sofá durante o filme.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} na sala de aula ontem.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} tarde demais para acordar a tempo.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dormiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} bem esta noite.",
@@ -168,7 +188,8 @@
       "answers": [
         "dormirei",
         "vou dormir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} cedo amanhã.",
@@ -177,7 +198,8 @@
       "answers": [
         "dormirá",
         "vai dormir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a tarde inteira no sofá.",
@@ -186,7 +208,8 @@
       "answers": [
         "dormiremos",
         "vamos dormir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} em casa amanhã à noite.",
@@ -195,7 +218,8 @@
       "answers": [
         "dormirá",
         "vai dormir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} depois do almoço.",
@@ -204,7 +228,8 @@
       "answers": [
         "dormirão",
         "vão dormir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} bem depois do trabalho.",
@@ -213,7 +238,8 @@
       "answers": [
         "dormirá",
         "vai dormir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} no carro durante a viagem.",
@@ -222,7 +248,8 @@
       "answers": [
         "dormiremos",
         "vamos dormir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} pelas nuvens enquanto assistem ao filme.",
@@ -231,7 +258,8 @@
       "answers": [
         "dormirão",
         "vão dormir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos e Ana {blank} depois da festa.",
@@ -240,7 +268,8 @@
       "answers": [
         "dormirão",
         "vão dormir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} em um hotel durante as férias.",
@@ -249,7 +278,8 @@
       "answers": [
         "dormiremos",
         "vamos dormir"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

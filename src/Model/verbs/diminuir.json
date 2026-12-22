@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "diminuo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o tempo que dedica ao trabalho.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "diminui"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a velocidade do carro para economizar combustível.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "diminuímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os gastos com alimentação este mês.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "diminui"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a quantidade de plástico que utilizam.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "diminuem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} a frequência de treinos na academia.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "diminui"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as reuniões para ser mais produtivos.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "diminuímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} nossos custos mensais juntos.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "diminuímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} a quantidade de horas que passa no celular.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "diminui"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela e suas amigas {blank} o uso de maquiagem.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "diminuem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o barulho antes de sair de casa.",
@@ -87,15 +97,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "diminuí"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a intensidade da luz no escritório.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
-        "diminuíu"
-      ]
+        "diminuiu"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a velocidade do carro na estrada.",
@@ -103,15 +115,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "diminuímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} o consumo de energia em casa.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
-        "diminuíu"
-      ]
+        "diminuiu"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} a quantidade de açúcar na receita.",
@@ -119,15 +133,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "diminuíram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Maria {blank} as despesas do mês passado.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
-        "diminiu"
-      ]
+        "diminuiu"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a poluição na cidade.",
@@ -135,15 +151,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "diminuímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o barulho na festa.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
-        "diminuíu"
-      ]
+        "diminuiu"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os problemas na empresa.",
@@ -151,15 +169,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "diminuíram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O João {blank} a produção no último mês.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
-        "diminiu"
-      ]
+        "diminuiu"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o meu consumo de açúcar na próxima semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "diminuirei",
         "vou diminuir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} o barulho ao lado do seu escritório amanhã.",
@@ -177,7 +198,8 @@
       "answers": [
         "diminuirá",
         "vai diminuir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} a quantidade de café que toma durante o dia.",
@@ -186,7 +208,8 @@
       "answers": [
         "diminuirá",
         "vai diminuir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o consumo de energia em casa no próximo mês.",
@@ -195,7 +218,8 @@
       "answers": [
         "diminuiremos",
         "vamos diminuir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os preços dos ingressos para o show.",
@@ -204,7 +228,8 @@
       "answers": [
         "diminuirão",
         "vão diminuir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a quantidade de plástico que usamos.",
@@ -213,7 +238,8 @@
       "answers": [
         "diminuiremos",
         "vamos diminuir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Joana e Pedro {blank} a frequência das reuniões na empresa.",
@@ -222,7 +248,8 @@
       "answers": [
         "diminuirão",
         "vão diminuir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} a velocidade da apresentação do projeto.",
@@ -231,7 +258,8 @@
       "answers": [
         "diminuiremos",
         "vamos diminuir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "O governo {blank} os impostos sobre os produtos básicos.",
@@ -240,7 +268,8 @@
       "answers": [
         "diminuirá",
         "vai diminuir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana {blank} o tempo que passa jogando videogame.",
@@ -249,7 +278,8 @@
       "answers": [
         "diminuirá",
         "vai diminuir"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

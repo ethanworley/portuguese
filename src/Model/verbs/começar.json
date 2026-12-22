@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comecei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a aula mais cedo ontem.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a reunião às 10 horas.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a leitura do livro na terça.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a festa sem avisar ninguém.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o curso de francês recentemente.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a atividade logo após o almoço.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} a prática de esportes juntos.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Pedro {blank} a escrever seu livro há um mês.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As aulas {blank} com uma dinâmica interessante.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "começaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um novo projeto no próximo mês.",
@@ -88,7 +98,8 @@
       "answers": [
         "começarei",
         "vou começar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a apresentação na semana que vem.",
@@ -97,7 +108,8 @@
       "answers": [
         "começará",
         "vai começar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a reunião às 10 horas amanhã.",
@@ -106,7 +118,8 @@
       "answers": [
         "começaremos",
         "vamos começar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a leitura do livro na sexta-feira.",
@@ -115,7 +128,8 @@
       "answers": [
         "começarão",
         "vão começar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu amigo {blank} um curso de inglês em breve.",
@@ -124,7 +138,8 @@
       "answers": [
         "começará",
         "vai começar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} a nova dieta na próxima semana.",
@@ -133,7 +148,8 @@
       "answers": [
         "começaremos",
         "vamos começar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} a trabalhar no projeto na próxima aula.",
@@ -142,7 +158,8 @@
       "answers": [
         "começarão",
         "vão começar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A professora {blank} a explicar o novo tema amanhã.",
@@ -151,7 +168,8 @@
       "answers": [
         "começará",
         "vai começar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a preparar a festa no próximo fim de semana.",
@@ -160,7 +178,8 @@
       "answers": [
         "começaremos",
         "vamos começar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a praticar para o campeonato na próxima semana.",
@@ -169,7 +188,8 @@
       "answers": [
         "começarão",
         "vão começar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a minha nova rotina hoje.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "começo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o projeto assim que tiver tempo.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "começa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a estudar para as provas na próxima semana.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "começamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a entender melhor a matéria agora?",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "começa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Carlos {blank} a trabalhar em um novo projeto hoje.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "começa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} a planejar a viagem para o próximo mês.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "começam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Pedro {blank} o treinamento na próxima segunda-feira.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "começam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} a reunir informações sobre o projeto.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "começam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A professora {blank} a explicar a nova matéria agora.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "começa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a cuidar do jardim neste fim de semana.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "começamos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

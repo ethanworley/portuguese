@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brinquei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com os amigos na semana passada.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} muito durante as férias.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} no clube ontem à noite.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} na chuva no sábado.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Josué {blank} com seu cachorro na sexta-feira.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de esconde-esconde no quintal.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} de bola no campo ontem.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e João {blank} na festa de aniversário.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} muito juntos na infância.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "brincamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} no parque com meus amigos.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "brinco"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com os brinquedos novos.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "brinca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos todo fim de semana.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "brincamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} muito bem com as crianças.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "brinca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} no colégio durante o recreio.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "brincam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} com os amigos na festa.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "brinca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} de esconde-esconde.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "brincamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} felizes no parque de diversões.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "brincam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Ana {blank} com o seu cachorro no quintal.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "brinca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de futebol no intervalo.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "brincamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} com os meus amigos no parque amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "brincarei",
         "vou brincar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com seus filhos durante o feriado.",
@@ -177,7 +198,8 @@
       "answers": [
         "brincará",
         "vai brincar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} na praia na próxima semana.",
@@ -186,7 +208,8 @@
       "answers": [
         "brincaremos",
         "vamos brincar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} com os jogos novos no sábado.",
@@ -195,7 +218,8 @@
       "answers": [
         "brincarão",
         "vão brincar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} na escola no próximo mês.",
@@ -204,7 +228,8 @@
       "answers": [
         "brincarão",
         "vão brincar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} com os colegas na festa no domingo.",
@@ -213,7 +238,8 @@
       "answers": [
         "brincará",
         "vai brincar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} no parque infantil na próxima sexta.",
@@ -222,7 +248,8 @@
       "answers": [
         "brincaremos",
         "vamos brincar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} com o cachorro amanhã à tarde.",
@@ -231,7 +258,8 @@
       "answers": [
         "brincará",
         "vai brincar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} juntas na competição de dança.",
@@ -240,7 +268,8 @@
       "answers": [
         "brincarão",
         "vão brincar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} com os novos brinquedos este mês.",
@@ -249,7 +278,8 @@
       "answers": [
         "brincaremos",
         "vamos brincar"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

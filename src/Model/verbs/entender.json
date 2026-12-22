@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entendi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} tudo sobre o projeto na reunião.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as instruções depois de revisar o material.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a matéria para o teste na semana passada.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a situação e decidiram atuar.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entenderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} a gravidade da situação após a explicação.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} todos os conceitos apresentados na aula.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a importância daquele evento para a comunidade.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as regras do jogo antes de começarem a jogar.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entenderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} o que era esperado de nós naquele momento.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o que você está dizendo.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "entendo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito bem as instruções.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "entende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a situação atual do projeto.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "entendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os conceitos apresentados na aula.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "entende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} que a tarefa é importante.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "entendem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} melhor depois da explicação.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "entende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Carlos e eu {blank} bem a mensagem.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "entendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as regras do jogo?",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "entendem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a importância de estudar regularmente.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "entende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meu irmão {blank} tudo o que acontece na escola.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "entende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a matéria antes do exame.",
@@ -168,7 +188,8 @@
       "answers": [
         "entenderei",
         "vou entender"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todos os conceitos na aula de amanhã.",
@@ -177,7 +198,8 @@
       "answers": [
         "entenderá",
         "vai entender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} melhor as instruções no próximo encontro.",
@@ -186,7 +208,8 @@
       "answers": [
         "entenderemos",
         "vamos entender"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a explicação do professor na semana que vem.",
@@ -195,7 +218,8 @@
       "answers": [
         "entenderão",
         "vão entender"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} tudo o que eu disser na próxima vez.",
@@ -204,7 +228,8 @@
       "answers": [
         "entenderá",
         "vai entender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o seu ponto de vista na reunião de amanhã.",
@@ -213,7 +238,8 @@
       "answers": [
         "entenderei",
         "vou entender"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela e eu {blank} as regras do jogo no próximo encontro.",
@@ -222,7 +248,8 @@
       "answers": [
         "entenderemos",
         "vamos entender"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e seu amigo {blank} o tema da apresentação posteriormente.",
@@ -231,7 +258,8 @@
       "answers": [
         "entenderão",
         "vão entender"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A professora {blank} a dúvida dos alunos na próxima aula.",
@@ -240,7 +268,8 @@
       "answers": [
         "entenderá",
         "vai entender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} como resolver o problema até lá.",
@@ -249,7 +278,8 @@
       "answers": [
         "entenderemos",
         "vamos entender"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

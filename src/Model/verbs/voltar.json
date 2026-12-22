@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "volto"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} do trabalho de ônibus.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "volta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} da escola juntos.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "voltamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} para o Brasil no próximo mês.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "voltam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} para a faculdade após o almoço.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "volta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} para casa de carro?",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "volta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} para o escritório após a reunião.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "voltam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} para a academia depois do trabalho.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "voltamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} da escola às 15h.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "voltam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} para o hotel todas as noites?",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "voltam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} para casa ontem à noite.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} do trabalho mais cedo.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} da viagem na semana passada.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} para o Brasil no mês passado.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} para a faculdade após as férias.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} para casa de carro ontem?",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} para o escritório após a conferência.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} para a academia depois do trabalho.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} da escola às 15h ontem.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} para o hotel após o passeio?",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voltaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} para casa mais tarde.",
@@ -168,7 +188,8 @@
       "answers": [
         "voltarei",
         "vou voltar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} do trabalho às 18h.",
@@ -177,7 +198,8 @@
       "answers": [
         "voltará",
         "vai voltar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} da viagem no próximo mês.",
@@ -186,7 +208,8 @@
       "answers": [
         "voltaremos",
         "vamos voltar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} para o Brasil em breve.",
@@ -195,7 +218,8 @@
       "answers": [
         "voltarão",
         "vão voltar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} para a faculdade após as férias.",
@@ -204,7 +228,8 @@
       "answers": [
         "voltará",
         "vai voltar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} para casa de carro amanhã?",
@@ -213,7 +238,8 @@
       "answers": [
         "voltará",
         "vai voltar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} para o escritório após o almoço.",
@@ -222,7 +248,8 @@
       "answers": [
         "voltarão",
         "vão voltar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} para a academia depois do trabalho.",
@@ -231,7 +258,8 @@
       "answers": [
         "voltaremos",
         "vamos voltar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} da escola às 15h amanhã.",
@@ -240,7 +268,8 @@
       "answers": [
         "voltarão",
         "vão voltar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} para o hotel após o passeio?",
@@ -249,7 +278,8 @@
       "answers": [
         "voltarão",
         "vão voltar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

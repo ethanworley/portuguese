@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "morei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na casa da avó durante a infância.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "morou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos por muito tempo.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "moramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} na praia durante o verão passado.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "morou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} em São Paulo antes de se mudarem.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "moraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e João {blank} no mesmo bairro.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "moraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} em uma pequena cidade até os dez anos.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "morei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você e eu {blank} em apartamentos diferentes na faculdade.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "moramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} em Londres durante o intercâmbio.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "morou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os estudantes {blank} no campus durante o semestre passado.",
@@ -79,43 +88,48 @@
       "tense": "pretérito perfeito",
       "answers": [
         "moraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} em São Paulo no próximo ano.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morrerei",
+        "morarei",
         "vou morar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} perto da praia na próxima semana.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morarão",
-        "vão morar"
-      ]
+        "morará",
+        "vai morar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} em uma casa nova no próximo mês.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morreremos",
+        "moraremos",
         "vamos morar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} com seus amigos no próximo semestre.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morarão",
-        "vão morar"
-      ]
+        "morará",
+        "vai morar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} em um apartamento maior no próximo ano.",
@@ -124,7 +138,8 @@
       "answers": [
         "morarão",
         "vão morar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana e Carlos {blank} juntos no próximo ano.",
@@ -133,43 +148,48 @@
       "answers": [
         "morarão",
         "vão morar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} em uma cidade diferente em breve.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morreremos",
+        "moraremos",
         "vamos morar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} com seus pais no próximo mês.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morarão",
-        "vão morar"
-      ]
+        "morará",
+        "vai morar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} em Lisboa no próximo verão.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morarão",
-        "vão morar"
-      ]
+        "morará",
+        "vai morar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos em uma nova casa na primavera.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
-        "morreremos",
+        "moraremos",
         "vamos morar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} em São Paulo.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "moro"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com os pais.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "mora"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} no centro da cidade.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "moramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} perto da escola.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "mora"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} em um apartamento.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "moram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} com a avó.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "mora"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} na mesma rua.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "moramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} nas montanhas.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "moram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} em Lisboa.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "mora"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e você {blank} em casas diferentes.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "moram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

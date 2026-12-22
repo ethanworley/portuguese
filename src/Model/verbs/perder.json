@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "perco"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a chance de viajar este ano.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "perde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} sempre as chaves em casa.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "perde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a paciência com a demora.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "perdemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} o rumo durante a caminhada.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "perdem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} o interesse na conversa.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "perdemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} a luta para se concentrar.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "perde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} a motivação durante os estudos.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "perde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a esperança no futuro.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "perdemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} a brincadeira na chuva.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "perdem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meu celular ontem à noite.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perdi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a chave do carro na festa.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perdeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} o ônibus na manhã passada.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perdeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a oportunidade de fazer o curso.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perdemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a conta do restaurante.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} o acesso à plataforma.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perdeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} o livro que emprestamos.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perdemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} o emprego que tanto gostava.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perdeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meus amigos {blank} a chance de viajar juntos.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} a lembrança do evento especial.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "perdeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o meu celular durante a viagem.",
@@ -168,7 +188,8 @@
       "answers": [
         "perderei",
         "vou perder"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muitos objetos importantes se não tomar cuidado.",
@@ -177,7 +198,8 @@
       "answers": [
         "perderá",
         "vai perder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o jogo se não jogarmos bem.",
@@ -186,7 +208,8 @@
       "answers": [
         "perderemos",
         "vamos perder"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os prazos se não se organizarem.",
@@ -195,7 +218,8 @@
       "answers": [
         "perderão",
         "vão perder"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} muitas oportunidades se não me dedicar.",
@@ -204,7 +228,8 @@
       "answers": [
         "perderei",
         "vou perder"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} a partida amanhã se não treinar.",
@@ -213,7 +238,8 @@
       "answers": [
         "perderão",
         "vão perder"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} o endereço se não prestar atenção.",
@@ -222,7 +248,8 @@
       "answers": [
         "perderá",
         "vai perder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} chance de ganhar se não formos estratégicos.",
@@ -231,7 +258,8 @@
       "answers": [
         "perderemos",
         "vamos perder"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana e Carlos {blank} o ônibus se não se apressarem.",
@@ -240,7 +268,8 @@
       "answers": [
         "perderão",
         "vão perder"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Se você não cuidar do seu livro, {blank} ele.",
@@ -249,7 +278,8 @@
       "answers": [
         "perderá",
         "vai perder"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

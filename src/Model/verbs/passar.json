@@ -8,7 +8,8 @@
       "answers": [
         "passaremos",
         "vamos passar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} por aqui amanhã de manhã.",
@@ -17,7 +18,8 @@
       "answers": [
         "passará",
         "vai passar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} na sua casa no próximo sábado.",
@@ -26,7 +28,8 @@
       "answers": [
         "passarei",
         "vou passar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} muito tempo estudando esta semana.",
@@ -35,7 +38,8 @@
       "answers": [
         "passará",
         "vai passar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} férias em família no próximo verão.",
@@ -44,7 +48,8 @@
       "answers": [
         "passarão",
         "vão passar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} um tempo com os amigos na próxima sexta.",
@@ -53,7 +58,8 @@
       "answers": [
         "passará",
         "vai passar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os dias juntos na próxima viagem.",
@@ -62,7 +68,8 @@
       "answers": [
         "passaremos",
         "vamos passar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} uma boa impressão na apresentação do mês que vem.",
@@ -71,7 +78,8 @@
       "answers": [
         "passará",
         "vai passar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} o fim de semana com a família.",
@@ -80,7 +88,8 @@
       "answers": [
         "passarão",
         "vão passar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana e Pedro {blank} o dia no parque no próximo domingo.",
@@ -89,7 +98,8 @@
       "answers": [
         "passarão",
         "vão passar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um bom tempo com meus amigos no fim de semana.",
@@ -97,7 +107,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} em casa durante as férias.",
@@ -105,7 +116,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} muito tempo estudando para a prova.",
@@ -113,7 +125,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a tarde assistindo filmes.",
@@ -121,7 +134,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a noite jogando videogame.",
@@ -129,7 +143,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} por momentos difíceis, mas superou.",
@@ -137,7 +152,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} as férias viajando pelo Brasil.",
@@ -145,7 +161,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os últimos dias organizando a festa.",
@@ -153,7 +170,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} horas no telefone ontem.",
@@ -161,7 +179,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As meninas {blank} a tarde na piscina.",
@@ -169,7 +188,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "passaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} muito tempo estudando todos os dias.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "passo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os fins de semana na casa da avó.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "passa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} frequentemente pela praça após o trabalho.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "passamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a maior parte do dia em casa.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "passa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as férias na praia.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "passam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} muito tempo juntos no colégio.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "passamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Carlos {blank} horas jogando videogame.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "passa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} tempo demais no telefone.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "passa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a tarde toda no parque.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "passamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} muito tempo planejando a festa.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "passam"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "viajo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} frequentemente a negócios.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "viaja"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos nas férias.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "viajamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} para diferentes países.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "viajam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} muito a trabalho.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "viaja"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} de avião ou de carro?",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "viaja"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} pelo mundo.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "viajam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} juntos nas férias.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "viajamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} com os pais nas férias.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "viajam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} muito a trabalho?",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "viajam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} para a Europa no ano passado.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a trabalho na semana passada.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos nas últimas férias.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} para diferentes países no ano passado.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} muito a trabalho no mês passado.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} de avião ou de carro nas férias?",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} pelo mundo juntos.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} juntos nas férias passadas.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} com os pais nas últimas férias.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} muito a trabalho no ano passado?",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viajaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} para a Europa no próximo ano.",
@@ -168,7 +188,8 @@
       "answers": [
         "viajarei",
         "vou viajar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a trabalho na semana que vem.",
@@ -177,7 +198,8 @@
       "answers": [
         "viajará",
         "vai viajar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos nas próximas férias.",
@@ -186,7 +208,8 @@
       "answers": [
         "viajaremos",
         "vamos viajar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} para diferentes países no ano que vem.",
@@ -195,7 +218,8 @@
       "answers": [
         "viajarão",
         "vão viajar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} muito a trabalho no mês que vem.",
@@ -204,7 +228,8 @@
       "answers": [
         "viajará",
         "vai viajar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} de avião ou de carro nas próximas férias?",
@@ -213,7 +238,8 @@
       "answers": [
         "viajará",
         "vai viajar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} pelo mundo juntos.",
@@ -222,7 +248,8 @@
       "answers": [
         "viajarão",
         "vão viajar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} juntos nas próximas férias.",
@@ -231,7 +258,8 @@
       "answers": [
         "viajaremos",
         "vamos viajar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} com os pais nas próximas férias.",
@@ -240,7 +268,8 @@
       "answers": [
         "viajarão",
         "vão viajar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} muito a trabalho no ano que vem?",
@@ -249,7 +278,8 @@
       "answers": [
         "viajarão",
         "vão viajar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

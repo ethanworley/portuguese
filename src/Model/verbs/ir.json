@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "vou"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} ao supermercado todo sábado.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "vai"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} à praia sempre que podemos.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "vamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a uma festa amanhã?",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "vai"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} ao parque com os amigos.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "vai"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} ao museu no final de semana.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "vão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} ao teatro hoje à noite.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "vamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} ao médico toda quarta-feira.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "vão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} à escola pela manhã.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "vai"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ao jantar de família amanhã.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "vamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} ao cinema com os meus amigos no sábado passado.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fui"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} à festa de aniversário da Maria.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "foi"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ao parque para um piquenique no domingo.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fomos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} à reunião importante ontem.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "foi"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} à escola juntos na semana passada.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "foram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Ana e o Carlos {blank} aos jogos de futebol no último mês.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "foram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} à consulta médica ontem.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "foi"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ao shopping comprar algumas roupas.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fomos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} ao teatro no último fim de semana.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fomos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} à cidade para um evento cultural.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "foram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} ao cinema amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "irei",
         "vou"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} para a festa na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "irá",
         "vai"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} visitar os avós no sábado.",
@@ -186,7 +208,8 @@
       "answers": [
         "iremos",
         "vamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} estudar para a prova na próxima terça.",
@@ -195,7 +218,8 @@
       "answers": [
         "vai",
         "irá"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} à praia no próximo mês.",
@@ -204,7 +228,8 @@
       "answers": [
         "irão",
         "vão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Miguel {blank} ao parque com os amigos mais tarde.",
@@ -213,7 +238,8 @@
       "answers": [
         "vai",
         "irá"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} fazer compras amanhã.",
@@ -222,7 +248,8 @@
       "answers": [
         "vamos",
         "iremos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} ao shopping no final de semana.",
@@ -231,7 +258,8 @@
       "answers": [
         "vão",
         "irão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} viajar para a Europa no verão.",
@@ -240,7 +268,8 @@
       "answers": [
         "vai",
         "irá"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meu pai {blank} ao médico na próxima semana.",
@@ -249,7 +278,8 @@
       "answers": [
         "irá",
         "vai"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

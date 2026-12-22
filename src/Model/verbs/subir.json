@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "subo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} mais rápido do que eu.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "sobe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as escadas em vez de usar o elevador.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "subimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} com suas amigas para o evento amanhã.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "sobe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as informações na plataforma online.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "sobem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} ao palco para se apresentar.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "sobe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} frequentemente para visitar os avós.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "subimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} sempre juntos nas trilhas.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "subimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} bem cedo para o trabalho.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "sobe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} as árvores no parque.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "sobem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a escada para consertar o telhado.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na montanha mais alta do país.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos para ver o pôr do sol.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a colina rapidamente.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} para o andar de cima do prédio.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a ladeira para jogar futebol.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} no elevador ao invés de escada.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e seu irmão {blank} na trilha do parque.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "As crianças {blank} a árvore para colher frutas.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} escadas até chegar no topo.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "subiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a montanha no próximo fim de semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "subirei",
         "vou subir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as escadas rapidamente amanhã.",
@@ -177,7 +198,8 @@
       "answers": [
         "subirá",
         "vai subir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as dificuldades juntos no próximo mês.",
@@ -186,7 +208,8 @@
       "answers": [
         "subiremos",
         "vamos subir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o caminho certo na próxima viagem.",
@@ -195,7 +218,8 @@
       "answers": [
         "subirão",
         "vão subir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a ladeira com facilidade esta semana.",
@@ -204,7 +228,8 @@
       "answers": [
         "subirá",
         "vai subir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} as escadas do prédio amanhã.",
@@ -213,7 +238,8 @@
       "answers": [
         "subiremos",
         "vamos subir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os dados ao próximo nível na próxima competição.",
@@ -222,7 +248,8 @@
       "answers": [
         "subirá",
         "vai subir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a montanha juntos no verão.",
@@ -231,7 +258,8 @@
       "answers": [
         "subirão",
         "vão subir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} ao topo do prédio na próxima semana.",
@@ -240,7 +268,8 @@
       "answers": [
         "subiremos",
         "vamos subir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} as escadas até o escritório amanhã de manhã.",
@@ -249,7 +278,8 @@
       "answers": [
         "subirá",
         "vai subir"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

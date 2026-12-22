@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "desço"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} do ônibus na próxima parada.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "desce"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} para o térreo antes do almoço.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "descemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} um pouco mais cedo hoje.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "descem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a ladeira todos os dias para ir à escola.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "desce"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} juntos para a festa.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "descemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} rapidamente para pegar o ônibus.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "descem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} as escadas ou o elevador?",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "desce"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meu irmão {blank} para brincar com os amigos.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "desce"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós e vocês {blank} juntos no próximo evento.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "descemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} as escadas rapidamente.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "desci"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} do ônibus na parada certa.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "desceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} no elevador, mas ele quebrou.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "descemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} para o andar de baixo com cuidado.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "desceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} da montanha cansados, mas felizes.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "desceram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} as escadas two passos de cada vez.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "desceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} juntos para o evento.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "descemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} do carro antes de entrar na festa.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "desceram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O professor {blank} para a sala de aula antes da aula começar.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "desceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e Maria {blank} e foram sorrindo.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "desceram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} ao andar de escada amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "descerei",
         "vou descer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} as escadas do prédio na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "descerá",
         "vai descer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} para o andar de baixo depois do almoço.",
@@ -186,7 +208,8 @@
       "answers": [
         "desceremos",
         "vamos descer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} para o lobby do hotel na manhã seguinte.",
@@ -195,7 +218,8 @@
       "answers": [
         "descerão",
         "vão descer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} até a recepção amanhã de manhã.",
@@ -204,7 +228,8 @@
       "answers": [
         "descerá",
         "vai descer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} a pista de dança na festa no sábado.",
@@ -213,7 +238,8 @@
       "answers": [
         "descerão",
         "vão descer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ricardo {blank} as escadas rapidamente na próxima terça.",
@@ -222,7 +248,8 @@
       "answers": [
         "descerá",
         "vai descer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} para o jardim depois do jantar.",
@@ -231,7 +258,8 @@
       "answers": [
         "desceremos",
         "vamos descer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Tiago e Ana {blank} para o andar debaixo na próxima hora.",
@@ -240,7 +268,8 @@
       "answers": [
         "descerão",
         "vão descer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A professora {blank} ao escritório depois da aula amanhã.",
@@ -249,7 +278,8 @@
       "answers": [
         "descerá",
         "vai descer"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "acordo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ele {blank} às seis horas da manhã.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "acorda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} com uma boa disposição.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "acorda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} felizes no fim de semana.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "acordamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} sempre bem disposta.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "acorda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} animada para a festa.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "acorda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os meninos {blank} tarde aos sábados.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "acordam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} prontos para o dia.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "acordam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "As crianças {blank} com muito barulho.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "acordam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu irmão {blank} cansado hoje.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "acorda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} cedo para o trabalho na segunda-feira.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} feliz ao ouvir a notícia.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} à mesma hora que sempre.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} antes das 7 horas ontem.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ele {blank} e já começou a trabalhar.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} animadas para a escola.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} antes do amanhecer.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} tarde no sábado passado.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} um pouco assustado esta manhã.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} com muita energia hoje.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "acordou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} cedo amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "acordarei",
         "vou acordar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} para a escola na semana que vem.",
@@ -177,7 +198,8 @@
       "answers": [
         "acordará",
         "vai acordar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} às 7 horas no sábado.",
@@ -186,7 +208,8 @@
       "answers": [
         "acordaremos",
         "vamos acordar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} preparados para o treino na quarta-feira.",
@@ -195,7 +218,8 @@
       "answers": [
         "acordarão",
         "vão acordar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} mais cedo para o trabalho amanhã.",
@@ -204,7 +228,8 @@
       "answers": [
         "acordará",
         "vai acordar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} para a festa no próximo fim de semana.",
@@ -213,7 +238,8 @@
       "answers": [
         "acordaremos",
         "vamos acordar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} no hotel nesta noite.",
@@ -222,7 +248,8 @@
       "answers": [
         "acordará",
         "vai acordar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} depois que a luz do sol nascer.",
@@ -231,7 +258,8 @@
       "answers": [
         "acordarão",
         "vão acordar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} pronto para o exame na próxima semana.",
@@ -240,7 +268,8 @@
       "answers": [
         "acordará",
         "vai acordar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e você {blank} a tempo para o evento.",
@@ -249,7 +278,8 @@
       "answers": [
         "acordarão",
         "vão acordar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

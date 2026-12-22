@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "trago"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sobremesa para a festa.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "traz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os materiais para a aula.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "trazemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os documentos necessários.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "trazem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} seu computador para a reunião?",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "traz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro {blank} os jogos para o encontro.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "traz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} ideias novas para o projeto.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "trazemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} alegria para a casa.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "trazem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} as bebidas para o churrasco?",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "trazem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Maria {blank} música para animar a festa.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "trazem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meu almoço para o trabalho ontem.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxe"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sobremesa para a festa na semana passada.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os materiais para a aula ontem.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os documentos necessários ontem.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} seu computador para a reunião ontem?",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro {blank} os jogos para o encontro no sábado passado.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} ideias novas para o projeto na última reunião.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} alegria para a casa ontem.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} as bebidas para o churrasco no domingo?",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Maria {blank} música para animar a festa ontem à noite.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trouxeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meu almoço para o trabalho amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "trarei",
         "vou trazer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sobremesa para a festa.",
@@ -177,7 +198,8 @@
       "answers": [
         "trará",
         "vai trazer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os materiais para a aula amanhã.",
@@ -186,7 +208,8 @@
       "answers": [
         "traremos",
         "vamos trazer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os documentos necessários amanhã.",
@@ -195,7 +218,8 @@
       "answers": [
         "trarão",
         "vão trazer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} seu computador para a reunião amanhã?",
@@ -204,7 +228,8 @@
       "answers": [
         "trará",
         "vai trazer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro {blank} os jogos para o encontro no sábado.",
@@ -213,7 +238,8 @@
       "answers": [
         "trará",
         "vai trazer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} ideias novas para o projeto.",
@@ -222,7 +248,8 @@
       "answers": [
         "traremos",
         "vamos trazer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} alegria para a casa amanhã.",
@@ -231,7 +258,8 @@
       "answers": [
         "trarão",
         "vão trazer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} as bebidas para o churrasco no domingo?",
@@ -240,7 +268,8 @@
       "answers": [
         "trarão",
         "vão trazer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Maria {blank} música para animar a festa amanhã à noite.",
@@ -249,7 +278,8 @@
       "answers": [
         "trarão",
         "vão trazer"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

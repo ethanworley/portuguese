@@ -8,7 +8,8 @@
       "answers": [
         "terei",
         "vou ter"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um novo carro até o final do ano.",
@@ -17,7 +18,8 @@
       "answers": [
         "terá",
         "vai ter"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a resposta correta na prova.",
@@ -26,7 +28,8 @@
       "answers": [
         "teremos",
         "vamos ter"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} tempo suficiente para terminar o trabalho.",
@@ -35,7 +38,8 @@
       "answers": [
         "terão",
         "vão ter"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} muitos amigos na nova escola.",
@@ -44,7 +48,8 @@
       "answers": [
         "terá",
         "vai ter"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} um bom motivo para celebrar.",
@@ -53,7 +58,8 @@
       "answers": [
         "teremos",
         "vamos ter"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a chance de viajar no próximo mês.",
@@ -62,7 +68,8 @@
       "answers": [
         "terão",
         "vão ter"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} um projeto interessante para apresentar.",
@@ -71,7 +78,8 @@
       "answers": [
         "terá",
         "vai ter"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro e Maria {blank} um novo cachorro em breve.",
@@ -80,7 +88,8 @@
       "answers": [
         "terão",
         "vão ter"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a resposta pronta amanhã.",
@@ -89,7 +98,8 @@
       "answers": [
         "terei",
         "vou ter"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} um novo desafio na escola.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "tenho"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um plano para o fim de semana.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "tem"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} que estudar mais para a prova.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "temos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} um ótimo senso de humor.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "tem"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} muitos amigos na escola.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "têm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} uma coleção impressionante de livros.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "tem"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e José {blank} um sonho de viajar pelo mundo.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "têm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O cachorro {blank} muito carinho de sua família.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "tem"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} várias opções para escolher.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "têm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} um grande desafio pela frente.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "temos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} um novo carro na semana passada.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "tive"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um ótimo desempenho na prova.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "teve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} uma reunião importante ontem.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "tivemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a oportunidade de viajar com a família.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "teve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} um dia incrível na praia.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "tiveram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} uma ideia brilhante para o projeto.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "teve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} uma conversa interessante sobre arte.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "tivemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} um ano desafiador, mas gratificante.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "tiveram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} todos os requisitos para a vaga.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "teve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} que tomar uma decisão rápida.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "tivemos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

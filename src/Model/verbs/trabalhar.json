@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "trabalho"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} muito bem na sua empresa.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "trabalha"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} como professora na escola local.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "trabalha"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos para concluir o projeto.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "trabalhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} em um time de futebol.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "trabalham"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} em tecnologia e inovação.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "trabalham"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} com dedicação todos os dias.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "trabalha"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} em um projeto importante.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "trabalhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria e você {blank} no mesmo escritório.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "trabalham"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós todos {blank} para alcançar nossos objetivos.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "trabalhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} no projeto durante o mês passado.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalhei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito para terminar o relatório.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalhou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos em equipe na semana passada.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} bem no projeto final.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalhou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ele {blank} o dia todo na fábrica.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalhou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} na mesma empresa por anos.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalharam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} com os novos clientes recentemente.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} muito durante o evento.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalharam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} bem naquele projeto.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} duro nas aulas de junho.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "trabalharam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} em um projeto importante na próxima semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "trabalharei",
         "vou trabalhar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na nova empresa a partir do mês que vem.",
@@ -177,7 +198,8 @@
       "answers": [
         "trabalhará",
         "vai trabalhar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos no mesmo time no próximo semestre.",
@@ -186,7 +208,8 @@
       "answers": [
         "trabalharemos",
         "vamos trabalhar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} em um evento especial no sábado.",
@@ -195,7 +218,8 @@
       "answers": [
         "trabalharão",
         "vão trabalhar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Maria {blank} na organização do festival no próximo mês.",
@@ -204,7 +228,8 @@
       "answers": [
         "trabalharão",
         "vão trabalhar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} em casa nos próximos dias.",
@@ -213,7 +238,8 @@
       "answers": [
         "trabalharemos",
         "vamos trabalhar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} em um novo livro até o final do ano.",
@@ -222,7 +248,8 @@
       "answers": [
         "trabalhará",
         "vai trabalhar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} em conjunto para alcançar nossos objetivos.",
@@ -231,7 +258,8 @@
       "answers": [
         "trabalharemos",
         "vamos trabalhar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} de forma remota a partir do próximo mês.",
@@ -240,7 +268,8 @@
       "answers": [
         "trabalharão",
         "vão trabalhar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e eu {blank} em um projeto sustentável no futuro.",
@@ -249,7 +278,8 @@
       "answers": [
         "trabalharemos",
         "vamos trabalhar"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

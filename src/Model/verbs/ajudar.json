@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "ajudo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os amigos sempre que pode.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "ajuda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} nossos colegas em projetos na escola.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "ajudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a comunidade com ações voluntárias.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "ajuda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as crianças no esporte.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "ajudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} sua mãe nas tarefas de casa.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "ajuda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} um ao outro em momentos difíceis.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "ajudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e sua amiga {blank} o time durante o campeonato.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "ajudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "As professoras {blank} os alunos a estudar para as provas.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "ajudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a equipe a alcançar suas metas.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "ajuda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} meu amigo a terminar o projeto.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} seus colegas com a tarefa difícil.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} na organização do evento.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} sua mãe a cozinhar no domingo passado.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} o professor com a apresentação.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} João a estudar para o exame.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e Ana {blank} nossos amigos na mudança.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a comunidade durante a arrecadação.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} sua irmã com os preparativos.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} nosso vizinho a consertar o carro.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ajudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} você com a lição de casa amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "ajudarei",
         "vou ajudar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os amigos a organizar a festa no próximo mês.",
@@ -177,7 +198,8 @@
       "answers": [
         "ajudará",
         "vai ajudar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o time a vencer o campeonato na próxima semana.",
@@ -186,7 +208,8 @@
       "answers": [
         "ajudaremos",
         "vamos ajudar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o professor com a apresentação amanhã.",
@@ -195,7 +218,8 @@
       "answers": [
         "ajudarão",
         "vão ajudar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Maria {blank} os vizinhos a limpar o parque neste sábado.",
@@ -204,7 +228,8 @@
       "answers": [
         "ajudarão",
         "vão ajudar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} seus colegas com o projeto na próxima aula.",
@@ -213,7 +238,8 @@
       "answers": [
         "ajudará",
         "vai ajudar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} os alunos a estudar para a prova na próxima semana.",
@@ -222,7 +248,8 @@
       "answers": [
         "ajudaremos",
         "vamos ajudar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} o irmão mais novo a aprender a andar de bicicleta na próxima semana.",
@@ -231,7 +258,8 @@
       "answers": [
         "ajudará",
         "vai ajudar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os professores {blank} os alunos a se prepararem para o exame no mês que vem.",
@@ -240,7 +268,8 @@
       "answers": [
         "ajudarão",
         "vão ajudar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} sua mãe a fazer o jantar na próxima quarta-feira.",
@@ -249,7 +278,8 @@
       "answers": [
         "ajudará",
         "vai ajudar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

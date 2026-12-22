@@ -8,7 +8,8 @@
       "answers": [
         "direi",
         "vou dizer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a verdade sobre o projeto na próxima semana.",
@@ -17,7 +18,8 @@
       "answers": [
         "dirá",
         "vai dizer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} a resposta correta na próxima prova.",
@@ -26,7 +28,8 @@
       "answers": [
         "dirá",
         "vai dizer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os resultados do teste na segunda-feira.",
@@ -35,7 +38,8 @@
       "answers": [
         "diremos",
         "vamos dizer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o que pensam sobre a nova proposta.",
@@ -44,7 +48,8 @@
       "answers": [
         "dirão",
         "vão dizer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} as novidades para os colegas ainda hoje.",
@@ -53,7 +58,8 @@
       "answers": [
         "dirá",
         "vai dizer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} a mensagem assim que puder.",
@@ -62,7 +68,8 @@
       "answers": [
         "dirá",
         "vai dizer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} o que aconteceu durante a reunião.",
@@ -71,7 +78,8 @@
       "answers": [
         "dirão",
         "vão dizer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a verdade sobre o que fiz na viagem.",
@@ -80,7 +88,8 @@
       "answers": [
         "direi",
         "vou dizer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} como foi a experiência depois do evento.",
@@ -89,7 +98,8 @@
       "answers": [
         "dirá",
         "vai dizer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a verdade sobre a situação.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "digo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sempre o que pensa.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "diz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} aos alunos sobre as novas regras.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "dizemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} que precisam estudar mais.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "dizem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} que vai participar do evento.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "diz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} as instruções claramente.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "diz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} sempre a verdade.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "diz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} que estamos prontos.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "dizemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e Ana {blank} suas opiniões sobre o assunto.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "dizem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} que a situação vai melhorar.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "dizem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a verdade sobre o que aconteceu.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "disse"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} que iria chegar mais cedo.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "disse"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} para eles a nossa decisão.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dissemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} como se sentia naquele dia.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "disse"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} que estavam prontos para sair.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "disseram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} que viria mais tarde.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "disse"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} que a festa foi incrível.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "dissemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e sua irmã {blank} a verdade uns para os outros.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "disseram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A professora {blank} que teríamos prova na semana seguinte.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "disse"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} que entenderam a matéria.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "disseram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

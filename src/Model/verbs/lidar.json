@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "lido"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} sempre com as críticas de forma construtiva.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "lida"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} com várias situações difíceis no trabalho.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "lidamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} melhor com os desafios diários.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "lida"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} com os problemas de forma eficaz.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "lidam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} bem com o estresse da rotina.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "lida"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} juntos com os conflitos.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "lidamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} bem com a mudança.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "lidam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O time {blank} com a pressão nas competições.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "lida"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela e você {blank} com todos os desafios que surgem.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "lidam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} com a situação delicada na reunião.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito bem com os problemas apresentados.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} com as dificuldades da equipe.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} perfeitamente com a situação difícil.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} com a pressão das provas.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Joana {blank} muito bem com o estresse do trabalho.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} com a mudança de planos inesperada.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} com a situação complicadora sem dificuldades.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} com a crítica de forma construtiva.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} muito bem com os desafios do projeto.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lidou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} melhor com os novos desafios no trabalho.",
@@ -168,7 +188,8 @@
       "answers": [
         "lidarei",
         "vou lidar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} com a situação delicada na próxima reunião.",
@@ -177,7 +198,8 @@
       "answers": [
         "lidará",
         "vai lidar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} com os problemas de forma eficiente.",
@@ -186,7 +208,8 @@
       "answers": [
         "lidará",
         "vai lidar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} com as expectativas dos clientes na semana que vem.",
@@ -195,7 +218,8 @@
       "answers": [
         "lidaremos",
         "vamos lidar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} com essa situação complicada juntos.",
@@ -204,7 +228,8 @@
       "answers": [
         "lidarão",
         "vão lidar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} com os desafios da vida adulta.",
@@ -213,7 +238,8 @@
       "answers": [
         "lidaremos",
         "vamos lidar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} com as críticas de maneira profissional.",
@@ -222,7 +248,8 @@
       "answers": [
         "lidará",
         "vai lidar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e Pedro {blank} com a pressão do trabalho em equipe.",
@@ -231,7 +258,8 @@
       "answers": [
         "lidarão",
         "vão lidar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} com qualquer situação que surgir.",
@@ -240,7 +268,8 @@
       "answers": [
         "lidarão",
         "vão lidar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} melhor com os desafios neste novo projeto.",
@@ -249,7 +278,8 @@
       "answers": [
         "lidará",
         "vai lidar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

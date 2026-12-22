@@ -8,7 +8,8 @@
       "answers": [
         "poderei",
         "vou poder"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} concluir a tarefa até sexta-feira.",
@@ -17,7 +18,8 @@
       "answers": [
         "poderá",
         "vai poder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} participar da reunião na próxima semana.",
@@ -26,7 +28,8 @@
       "answers": [
         "poderá",
         "vai poder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ir ao cinema no sábado.",
@@ -35,7 +38,8 @@
       "answers": [
         "poderemos",
         "vamos poder"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} apresentar as ideias no próximo encontro.",
@@ -44,7 +48,8 @@
       "answers": [
         "poderão",
         "vão poder"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} resolver o problema até o final do dia.",
@@ -53,7 +58,8 @@
       "answers": [
         "poderá",
         "vai poder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} visitar a exposição na próxima semana.",
@@ -62,7 +68,8 @@
       "answers": [
         "poderemos",
         "vamos poder"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} viajar nas férias de julho.",
@@ -71,7 +78,8 @@
       "answers": [
         "poderão",
         "vão poder"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} encontrar uma solução para isso.",
@@ -80,7 +88,8 @@
       "answers": [
         "poderemos",
         "vamos poder"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana {blank} ajudar na organização do evento.",
@@ -89,7 +98,8 @@
       "answers": [
         "poderá",
         "vai poder"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} ir à festa hoje à noite.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "posso"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} terminar o trabalho a tempo.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "pode"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ajudar com a mudança amanhã.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "podemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} fazer as compras hoje?",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "pode"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro e Maria {blank} assistir ao filme juntos.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "podem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} ir à praia no sábado.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "podemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} falar três idiomas.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "pode"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} jogar futebol amanhã.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "podem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Lucas {blank} resolver o problema sozinho.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "pode"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} encontrar um lugar melhor para trabalhar.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "podemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} ajudar meus amigos com o projeto.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pude"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} resolver o problema sozinha.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pôde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ir ao cinema ontem à noite.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pudemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} participar da reunião.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pôde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} finalizar o projeto a tempo.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "puderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} encontrar o caminho certo.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pôde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} comprar ingressos para o show.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pôde"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} visitar nossa avó no fim de semana passado.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pudemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} assistir ao filme juntos.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pudemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As meninas {blank} completar a tarefa antes do prazo.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "puderam"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

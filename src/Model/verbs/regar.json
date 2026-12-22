@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "reguei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o jardim no fim de semana passado.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as flores para a festa de aniversário.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as verduras para o almoço ontem.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as plantas que estavam secas.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} os bonsai com muito cuidado.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} os cactos ontem à tarde.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os vasos na varanda antes da chuva.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} as suculentas na semana passada.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a grama do quintal com muito zelo.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "regaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} as plantas no próximo fim de semana.",
@@ -88,7 +98,8 @@
       "answers": [
         "regarei",
         "vou regar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o jardim amanhã de manhã.",
@@ -97,7 +108,8 @@
       "answers": [
         "regará",
         "vai regar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as flores na semana que vem.",
@@ -106,7 +118,8 @@
       "answers": [
         "regaremos",
         "vamos regar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as plantas antes da festa.",
@@ -115,7 +128,8 @@
       "answers": [
         "regarão",
         "vão regar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O Paulo {blank} os vasos neste sábado.",
@@ -124,7 +138,8 @@
       "answers": [
         "regará",
         "vai regar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela e a Maria {blank} o jardim juntas na próxima quarta.",
@@ -133,16 +148,18 @@
       "answers": [
         "regarão",
         "vão regar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} os pés de tomate esta semana.",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
-        "regarás",
+        "regará",
         "vai regar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e o João {blank} as ervas da horta na próxima noite.",
@@ -151,7 +168,8 @@
       "answers": [
         "regaremos",
         "vamos regar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as plantações antes da colheita.",
@@ -160,16 +178,18 @@
       "answers": [
         "regarão",
         "vão regar"
-      ]
+      ],
+      "person": "eles"
     },
     {
-      "sentence": "Tu {blank} as flores do teu jardim neste domingo.",
+      "sentence": "Você {blank} as flores do seu jardim neste domingo.",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
-        "regarás",
-        "vais regar"
-      ]
+        "regará",
+        "vai regar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} as plantas toda semana.",
@@ -177,15 +197,17 @@
       "tense": "presente",
       "answers": [
         "rego"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} as flores no final da tarde.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
-        "regas"
-      ]
+        "rega"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} o jardim com muito carinho.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "rega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a grama do parque em dias de sol.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "regamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as ervas do quintal atualmente.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "regam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} as plantas da sala diariamente.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "rega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} os vasos depois do almoço.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "regamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e Pedro {blank} os bonsais com atenção.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "regam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "As crianças {blank} as árvores no final de semana.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "regam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} as flores da varanda juntos.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "regamos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

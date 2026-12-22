@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comprei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} frutas frescas no mercado.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comprou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os ingressos para o show.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "compramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} um carro novo recentemente.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comprou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} roupas novas para o inverno.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "compraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} tudo que precisava para a festa.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comprou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} um livro interessante na livraria.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "compramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e sua irmã {blank} um presente para a mãe de vocês.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "compraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} alimentos para a semana toda.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "compramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} ingredientes para o jantar.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comprou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} um presente para você no seu aniversário.",
@@ -88,7 +98,8 @@
       "answers": [
         "comprarei",
         "vou comprar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os ingressos para o show na próxima semana.",
@@ -97,7 +108,8 @@
       "answers": [
         "comprará",
         "vai comprar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um carro novo no próximo mês.",
@@ -106,7 +118,8 @@
       "answers": [
         "compraremos",
         "vamos comprar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as flores para a festa de casamento.",
@@ -115,7 +128,8 @@
       "answers": [
         "comprarão",
         "vão comprar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} um laptop melhor em breve.",
@@ -124,16 +138,18 @@
       "answers": [
         "comprará",
         "vai comprar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} uma passagem para a viagem.",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
-        "vamos comprar",
-        "comprarmos"
-      ]
+        "compraremos",
+        "vamos comprar"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Carlos {blank} um novo celular no próximo ano.",
@@ -142,7 +158,8 @@
       "answers": [
         "comprará",
         "vai comprar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} aquele traje elegante para a cerimônia.",
@@ -151,16 +168,18 @@
       "answers": [
         "comprarão",
         "vão comprar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e minha irmã {blank} novos livros para a escola.",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
-        "vamos comprar",
-        "comprarmos"
-      ]
+        "compraremos",
+        "vamos comprar"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana {blank} um vestido bonito para a festa.",
@@ -169,7 +188,8 @@
       "answers": [
         "comprará",
         "vai comprar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} um presente para o meu amigo.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "compro"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} frutas frescas no mercado?",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "compra"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} roupas novas para a viagem.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "compra"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} novos livros para a biblioteca.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "compramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a comida para o jantar.",
@@ -209,15 +233,17 @@
       "tense": "presente",
       "answers": [
         "compram"
-      ]
+      ],
+      "person": "eles"
     },
     {
-      "sentence": "Tu {blank} os ingressos para o show?",
+      "sentence": "Você {blank} os ingressos para o show?",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
-        "compras"
-      ]
+        "compra"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "A Maria {blank} pão toda manhã.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "compra"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} um carro novo juntos.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "compramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} materiais escolares no início do ano.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "compram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O João {blank} um videogame novo esta semana.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "compra"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

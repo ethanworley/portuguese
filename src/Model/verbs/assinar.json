@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todos os papéis que precisávamos.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a proposta durante a reunião.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o documento que enviei?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} o termo de compromisso ontem.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} o acordo na presença de todos.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os contratos com as cláusulas revisadas.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} o registro na semana passada.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} os documentos necessário para a matrícula.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a petição antes do prazo.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assinamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o contrato amanhã.",
@@ -88,7 +98,8 @@
       "answers": [
         "assinarei",
         "vou assinar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} os papéis na próxima semana.",
@@ -97,7 +108,8 @@
       "answers": [
         "assinarão",
         "vão assinar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} o documento importante depois do almoço.",
@@ -106,7 +118,8 @@
       "answers": [
         "assinará",
         "vai assinar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o acordo na próxima reunião.",
@@ -115,7 +128,8 @@
       "answers": [
         "assinaremos",
         "vamos assinar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os termos de serviço no site.",
@@ -124,7 +138,8 @@
       "answers": [
         "assinará",
         "vai assinar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o compromisso com a empresa na sexta-feira.",
@@ -133,7 +148,8 @@
       "answers": [
         "assinarão",
         "vão assinar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o formulário até o final do dia.",
@@ -142,7 +158,8 @@
       "answers": [
         "assinará",
         "vai assinar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} o novo projeto em breve.",
@@ -151,7 +168,8 @@
       "answers": [
         "assinaremos",
         "vamos assinar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a petição até amanhã.",
@@ -160,7 +178,8 @@
       "answers": [
         "assinarão",
         "vão assinar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e eu {blank} o contrato de locação na segunda-feira.",
@@ -169,7 +188,8 @@
       "answers": [
         "assinaremos",
         "vamos assinar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o contrato hoje de manhã.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "assino"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a petição para o juiz.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "assina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} todos os documentos antes do prazo.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "assina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o acordo na próxima reunião.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "assinamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a minuta que você pediu.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "assinam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Lucas {blank} o recibo corretamente.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "assina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} os papéis juntos.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "assinamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As alunas {blank} o projeto na última aula.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "assinam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A diretora {blank} o plano de ação nesta semana.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "assina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} a proposta para o cliente ontem.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "assina"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

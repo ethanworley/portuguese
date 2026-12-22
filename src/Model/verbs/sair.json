@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saí"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} do trabalho mais tarde na sexta-feira.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} rapidamente quando viu a chuva.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos para um jantar no sábado.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} apressadamente após a última aula.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saíram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e João {blank} para a praia na semana passada.",
@@ -47,15 +52,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saíram"
-      ]
+      ],
+      "person": "eles"
     },
     {
-      "sentence": "Tu {blank} antes do amanhecer para a corrida.",
+      "sentence": "Você {blank} antes do amanhecer para a corrida.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
-        "saíste"
-      ]
+        "saiu"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ele {blank} da reunião quando a discussão começou.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "A gente {blank} do cinema logo após o filme.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} para viajar na [quinta-feira] passada.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "saíram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} mais cedo amanhã.",
@@ -88,7 +98,8 @@
       "answers": [
         "sairei",
         "vou sair"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com os amigos no sábado.",
@@ -97,7 +108,8 @@
       "answers": [
         "sairá",
         "vai sair"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} para a festa na próxima semana.",
@@ -106,7 +118,8 @@
       "answers": [
         "sairemos",
         "vamos sair"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} da escola mais tarde.",
@@ -115,7 +128,8 @@
       "answers": [
         "sairá",
         "vai sair"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} para a viagem no domingo.",
@@ -124,7 +138,8 @@
       "answers": [
         "sairão",
         "vão sair"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} com a família na próxima sexta.",
@@ -133,7 +148,8 @@
       "answers": [
         "sairá",
         "vai sair"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} da reunião caso não seja interessante.",
@@ -142,7 +158,8 @@
       "answers": [
         "sairemos",
         "vamos sair"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} para o cinema depois do jantar.",
@@ -151,7 +168,8 @@
       "answers": [
         "sairão",
         "vão sair"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} do trabalho logo após o expediente.",
@@ -160,7 +178,8 @@
       "answers": [
         "sairá",
         "vai sair"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} para o parque assim que der.",
@@ -169,7 +188,8 @@
       "answers": [
         "sairei",
         "vou sair"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} com meus amigos depois da escola.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "saio"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} para o trabalho todos os dias.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "sai"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos para a festa no sábado.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "saímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} da casa cedo pela manhã.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "sai"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} para o cinema à noite.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "saem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} com a família no feriado.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "sai"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} para passear no parque.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "saímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} para a escola a pé.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "saem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana e Miguel {blank} da reunião mais cedo.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "saem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} juntos para o treino.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "saímos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

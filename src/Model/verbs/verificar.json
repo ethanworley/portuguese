@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "verifico"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as mensagens antes de responder.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "verifica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os relatórios juntos.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "verificamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as contas mensalmente.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "verificam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} os dados diariamente.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "verifica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} o documento antes de enviá-lo?",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "verifica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} o estoque toda semana.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "verificam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} as informações juntos.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "verificamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} os deveres antes de brincar.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "verificam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} os resultados do teste?",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "verificam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meus [e-mails] ontem.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verifiquei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as mensagens antes de responder.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os relatórios juntos ontem.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as contas no mês passado.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} os dados na semana passada.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} o documento antes de enviá-lo?",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} o estoque ontem.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} as informações juntos.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} os deveres antes de brincar.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} os resultados do teste?",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "verificaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} meus [e-mails] amanhã cedo.",
@@ -168,7 +188,8 @@
       "answers": [
         "verificarei",
         "vou verificar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as mensagens antes de responder.",
@@ -177,7 +198,8 @@
       "answers": [
         "verificará",
         "vai verificar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os relatórios juntos amanhã.",
@@ -186,7 +208,8 @@
       "answers": [
         "verificaremos",
         "vamos verificar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as contas no próximo mês.",
@@ -195,7 +218,8 @@
       "answers": [
         "verificarão",
         "vão verificar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} os dados na semana que vem.",
@@ -204,7 +228,8 @@
       "answers": [
         "verificará",
         "vai verificar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} o documento antes de enviá-lo?",
@@ -213,7 +238,8 @@
       "answers": [
         "verificará",
         "vai verificar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} o estoque amanhã.",
@@ -222,7 +248,8 @@
       "answers": [
         "verificarão",
         "vão verificar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} as informações juntos.",
@@ -231,7 +258,8 @@
       "answers": [
         "verificaremos",
         "vamos verificar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} os deveres antes de brincar.",
@@ -240,7 +268,8 @@
       "answers": [
         "verificarão",
         "vão verificar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} os resultados do teste?",
@@ -249,7 +278,8 @@
       "answers": [
         "verificarão",
         "vão verificar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todos os relatórios na semana passada.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os presentes para os amigos no Natal.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a mensagem para o grupo rapidamente.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os professores {blank} as avaliações para os alunos.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o convite para a festa.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} o projeto antes do prazo final.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} as fotos da viagem para a família.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os documentos necessários para a aplicação.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A equipe {blank} o relatório completo para a diretoria.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "enviou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o relatório para o chefe hoje.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "envio"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} os detalhes da viagem por [e-mail]?",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "envia"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} os convites para a festa amanhã.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "envia"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as respostas do questionário antes do prazo.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "enviamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} muitos documentos por fax sempre.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "enviam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} as informações corretas ao cliente.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "enviamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} as fotos do evento para os amigos.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "envia"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} um [e-mail] para a equipe semanalmente.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "envia"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} atualizações sobre o projeto frequentemente.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "enviam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} os arquivos importantes pelo aplicativo.",
@@ -159,16 +178,18 @@
       "tense": "presente",
       "answers": [
         "enviamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o relatório amanhã.",
       "verb": "enviar",
       "tense": "futuro",
       "answers": [
-        "envierei",
+        "enviarei",
         "vou enviar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} as informações por [e-mail] na próxima semana.",
@@ -177,16 +198,18 @@
       "answers": [
         "enviará",
         "vai enviar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os convites para a festa em breve.",
       "verb": "enviar",
       "tense": "futuro",
       "answers": [
-        "enviamos",
+        "enviaremos",
         "vamos enviar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} os documentos para a análise amanhã.",
@@ -195,7 +218,8 @@
       "answers": [
         "enviará",
         "vai enviar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os resultados do projeto na semana que vem.",
@@ -204,16 +228,18 @@
       "answers": [
         "enviarão",
         "vão enviar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} as fotos do evento amanhã.",
       "verb": "enviar",
       "tense": "futuro",
       "answers": [
-        "enviamos",
+        "enviaremos",
         "vamos enviar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} a proposta para a reunião na sexta-feira.",
@@ -222,7 +248,8 @@
       "answers": [
         "enviará",
         "vai enviar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e Carla {blank} os detalhes do planejamento em breve.",
@@ -231,16 +258,18 @@
       "answers": [
         "enviarão",
         "vão enviar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} os convites até o fim do dia.",
       "verb": "enviar",
       "tense": "futuro",
       "answers": [
-        "enviamos",
+        "enviaremos",
         "vamos enviar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "O diretor {blank} as instruções para o evento na próxima reunião.",
@@ -249,7 +278,8 @@
       "answers": [
         "enviará",
         "vai enviar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

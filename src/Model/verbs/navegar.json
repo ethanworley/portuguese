@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "naveguei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} nas ondas do mar durante as férias.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} por várias cidades na Europa no verão passado.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} pelo aplicativo quando percebeu o erro.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ele {blank} no lago durante o acampamento.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} em muitos blogs sobre tecnologia.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a plataforma antes da reunião.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} pelo site de compras antes de decidir.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "José {blank} pelo mapa para encontrar o caminho.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} na internet em busca de informações.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "navegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} pelo site da empresa todos os dias.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "navego"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na internet para encontrar informações sobre o curso.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "navega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} por diversas páginas de notícias.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "navegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} no seu tablet frequentemente.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "navega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} por diferentes sites de viagem.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "navegam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} nas redes sociais para se conectar com os amigos.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "navega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} pelo aplicativo a semana toda.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "navegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} por vídeos no YouTube de vez em quando.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "navegam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} pelo blog para aprender novas receitas.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "navega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} na web para fazer compras online.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "navegam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} pelo rio no próximo verão.",
@@ -168,7 +188,8 @@
       "answers": [
         "navegarei",
         "vou navegar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} pelo mar na próxima férias.",
@@ -177,7 +198,8 @@
       "answers": [
         "navegará",
         "vai navegar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} pelo lago amanhã.",
@@ -186,7 +208,8 @@
       "answers": [
         "navegaremos",
         "vamos navegar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} por novos caminhos em breve.",
@@ -195,7 +218,8 @@
       "answers": [
         "navegará",
         "vai navegar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} por águas calmas no mês que vem.",
@@ -204,7 +228,8 @@
       "answers": [
         "navegarão",
         "vão navegar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana e eu {blank} juntos no próximo feriado.",
@@ -213,7 +238,8 @@
       "answers": [
         "navegaremos",
         "vamos navegar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} pela costa este ano.",
@@ -222,7 +248,8 @@
       "answers": [
         "navegarão",
         "vão navegar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} com amigos no próximo mês.",
@@ -231,7 +258,8 @@
       "answers": [
         "navegará",
         "vai navegar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} pelo rio na próxima primavera.",
@@ -240,7 +268,8 @@
       "answers": [
         "navegaremos",
         "vamos navegar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Elas {blank} por novas aventuras em breve.",
@@ -249,7 +278,8 @@
       "answers": [
         "navegarão",
         "vão navegar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

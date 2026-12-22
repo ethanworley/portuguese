@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as opções disponíveis antes de decidir.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o projeto com atenção.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o desempenho da equipe no último mês.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Luis {blank} as vantagens e desvantagens da proposta.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os resultados da pesquisa com cuidado.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} as condições do contrato antes de assinar.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} as possibilidades de viagem.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} a antiga biblioteca da faculdade.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As professoras {blank} os trabalhos dos alunos ontem.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "analisaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a proposta antes da reunião.",
@@ -88,7 +98,8 @@
       "answers": [
         "analisarei",
         "vou analisar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} as estatísticas na próxima semana.",
@@ -97,7 +108,8 @@
       "answers": [
         "analisará",
         "vai analisar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os resultados do experimento amanhã.",
@@ -106,7 +118,8 @@
       "answers": [
         "analisaremos",
         "vamos analisar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} todos os dados antes da apresentação.",
@@ -115,7 +128,8 @@
       "answers": [
         "analisará",
         "vai analisar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as opções disponíveis até sexta-feira.",
@@ -124,7 +138,8 @@
       "answers": [
         "analisarão",
         "vão analisar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} o relatório final na próxima reunião.",
@@ -133,7 +148,8 @@
       "answers": [
         "analisaremos",
         "vamos analisar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} o projeto juntos na semana que vem.",
@@ -142,7 +158,8 @@
       "answers": [
         "analisaremos",
         "vamos analisar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as novas diretrizes na próxima segunda.",
@@ -151,7 +168,8 @@
       "answers": [
         "analisarão",
         "vão analisar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} as informações que você me enviou.",
@@ -160,7 +178,8 @@
       "answers": [
         "analisarei",
         "vou analisar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} os pontos importantes do relatório depois.",
@@ -169,7 +188,8 @@
       "answers": [
         "analisará",
         "vai analisar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} todos os dados antes da reunião.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "analiso"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o relatório com muito cuidado.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "analisa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as informações essenciais para o projeto.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "analisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as alternativas disponíveis.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "analisa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o cenário antes de tomar a decisão.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "analisam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} as propostas recebidas.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "analisa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} as evidências do caso.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "analisamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} o conteúdo da aula.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "analisam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e você {blank} os resultados do experimento.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "analisam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu amigo {blank} os dados estatísticos do estudo.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "analisa"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

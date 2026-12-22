@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "pego"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um livro interessante na biblioteca.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "pega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} carona com nossos amigos frequentemente.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "pegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} sempre as melhores ofertas.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "pegam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} o ônibus das 8 horas todas as manhãs.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "pega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} emprestados os materiais.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "pegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as chaves na mesa da cozinha?",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "pega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} sempre carona na volta da escola.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "pegam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} um café toda manhã antes de trabalhar.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "pega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As meninas {blank} a linha de metrô para chegar ao centro.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "pegam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o livro que você me pediu.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "peguei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o ônibus na hora certa.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} várias informações úteis na reunião.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o melhor assento no cinema.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as malas antes de viajar.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} um copo d’água ao acordar.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} muita chuva durante a viagem.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} excelentes notas no exame.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A equipe {blank} a liderança do campeonato.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} o primeiro lugar na competição.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pegou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o carro na oficina amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "pegarei",
         "vou pegar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as chaves da casa na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "pegará",
         "vai pegar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os livros na biblioteca na [quinta-feira].",
@@ -186,7 +208,8 @@
       "answers": [
         "pegaremos",
         "vamos pegar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os ingredientes para a receita amanhã.",
@@ -195,7 +218,8 @@
       "answers": [
         "pegarão",
         "vão pegar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} o ônibus das 8 horas na segunda-feira.",
@@ -204,7 +228,8 @@
       "answers": [
         "pegará",
         "vai pegar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} muita coisa nova no curso no próximo mês.",
@@ -213,7 +238,8 @@
       "answers": [
         "pegará",
         "vai pegar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} algumas dicas valiosas durante a palestra.",
@@ -222,7 +248,8 @@
       "answers": [
         "pegaremos",
         "vamos pegar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e eu {blank} um atalho para chegar mais rápido.",
@@ -231,7 +258,8 @@
       "answers": [
         "pegaremos",
         "vamos pegar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} um bom emprego depois da faculdade.",
@@ -240,7 +268,8 @@
       "answers": [
         "pegará",
         "vai pegar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} as melhores cadeiras para o show.",
@@ -249,7 +278,8 @@
       "answers": [
         "pegarão",
         "vão pegar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

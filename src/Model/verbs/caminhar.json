@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminhei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com o cachorro antes do jantar.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminhou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} pela praia durante o fim de semana.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} muito rápido na última corrida.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminhou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} até a escola pela manhã.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminhou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e João {blank} juntos no centro da cidade.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} em direção ao campo no sábado.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminharam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e Ana {blank} ao redor do lago.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminharam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} na trilha e viu muitos pássaros.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminhou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} pela cidade e conhecemos novos lugares.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "caminhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} na trilha amanhã de manhã.",
@@ -88,7 +98,8 @@
       "answers": [
         "caminharei",
         "vou caminhar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} pelo parque no próximo domingo.",
@@ -97,7 +108,8 @@
       "answers": [
         "caminhará",
         "vai caminhar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos na corrida da semana que vem.",
@@ -106,7 +118,8 @@
       "answers": [
         "caminharemos",
         "vamos caminhar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} na praia durante as férias.",
@@ -115,7 +128,8 @@
       "answers": [
         "caminhará",
         "vai caminhar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} para a cidade na próxima [quinta-feira].",
@@ -124,7 +138,8 @@
       "answers": [
         "caminharão",
         "vão caminhar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Lúcia e eu {blank} até a escola tomorrow.",
@@ -133,16 +148,18 @@
       "answers": [
         "caminharemos",
         "vamos caminhar"
-      ]
+      ],
+      "person": "nós"
     },
     {
-      "sentence": "Tu {blank} no deserto durante a expedição.",
+      "sentence": "Você {blank} no deserto durante a expedição.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
-        "caminharás",
-        "vais caminhar"
-      ]
+        "caminhará",
+        "vai caminhar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Marcos {blank} no bosque na próxima semana.",
@@ -151,7 +168,8 @@
       "answers": [
         "caminhará",
         "vai caminhar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} para a montanha no próximo feriado.",
@@ -160,7 +178,8 @@
       "answers": [
         "caminharão",
         "vão caminhar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e Ana {blank} pela orla na próxima tarde.",
@@ -169,7 +188,8 @@
       "answers": [
         "caminharemos",
         "vamos caminhar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} todos os dias no parque.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "caminho"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} rapidamente na manhã.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "caminha"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} com seus amigos nos finais de semana.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "caminha"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} pela praia durante as férias.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "caminhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} juntos para a escola.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "caminham"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} na trilha todas as manhãs.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "caminha"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} por horas no centro da cidade.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "caminhamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e sua irmã {blank} na quadra depois da escola.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "caminham"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} na floresta frequentemente.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "caminham"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} para o trabalho juntos.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "caminhamos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

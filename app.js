@@ -1,9 +1,17 @@
 'use strict';
 
 const tenses = ['presente', 'pretérito perfeito', 'futuro'];
+const persons = [
+  { key: 'eu', label: 'eu' },
+  { key: 'ele', label: 'ele/ela/você' },
+  { key: 'nós', label: 'nós' },
+  { key: 'eles', label: 'eles/elas/vocês' },
+];
+const endings = ['ar', 'er', 'ir'];
 const locale = 'pt-BR';
 
 let tenseState = {};
+let personState = {};
 let verbState = {};
 let currentProblem = null;
 let settingsRendered = false;
@@ -38,6 +46,7 @@ function initFromURL() {
   const params = new URLSearchParams(window.location.search);
   const tensesParam = params.get('tenses');
   const verbsParam = params.get('verbs');
+  const personsParam = params.get('persons');
 
   if (tensesParam) {
     const tenseList = tensesParam.split(',').map(t => t.trim().toLowerCase());
@@ -48,6 +57,11 @@ function initFromURL() {
     for (const tense of tenses) {
       tenseState[tense] = true;
     }
+  }
+
+  const personList = personsParam ? personsParam.split(',').map(p => p.trim().toLowerCase()) : null;
+  for (const { key } of persons) {
+    personState[key] = !personList || personList.includes(key);
   }
 
   if (verbsParam) {
@@ -65,11 +79,13 @@ function initFromURL() {
 function getFilteredProblems() {
   const anyVerbSelected = allVerbs.some(v => verbState[v]);
   const anyTenseSelected = tenses.some(t => tenseState[t]);
+  const anyPersonSelected = persons.some(p => personState[p.key]);
 
   return problemData.filter(p => {
     const tenseMatch = !anyTenseSelected || tenseState[p.tense];
+    const personMatch = !anyPersonSelected || personState[p.person];
     const verbMatch = !anyVerbSelected || (verbState[p.verb] ?? true);
-    return tenseMatch && verbMatch;
+    return tenseMatch && personMatch && verbMatch;
   });
 }
 
@@ -123,6 +139,10 @@ function makeVerbTooltipHTML(verb) {
     `<div class="tooltip-box"><strong>${escapeHTML(verb)}:</strong> ${escapeHTML(def.description)}</div>` +
     `</span>`
   );
+}
+
+function verbEnding(verb) {
+  return verb.slice(-2);
 }
 
 function getNewProblem() {
@@ -255,7 +275,19 @@ function renderSettingsMenu() {
   }
   html += '</div>';
 
+  html += '<h4>Filtrar Pessoas:</h4>';
+  html += '<div class="toggle-container">';
+  for (const { key, label } of persons) {
+    html += `<div class="toggle"><label><input type="checkbox" data-person="${escapeHTML(key)}"${personState[key] ? ' checked' : ''}> ${escapeHTML(label)}</label></div>`;
+  }
+  html += '</div>';
+
   html += '<h4>Filtrar Verbos:</h4>';
+  html += '<div class="ending-container">';
+  for (const ending of endings) {
+    html += `<button type="button" class="chip ending-chip" data-ending="${ending}">-${ending}</button>`;
+  }
+  html += '</div>';
   html += '<div class="verb-toolbar">';
   html += '<input type="search" id="verb-search" placeholder="Buscar verbo..." autocomplete="off">';
   html += '<div class="verb-toolbar-actions">';
@@ -281,6 +313,10 @@ function renderSettingsMenu() {
       tenseState[target.dataset.tense] = target.checked;
       updateSettingsLink();
       updateProblemCount();
+    } else if (target.dataset.person) {
+      personState[target.dataset.person] = target.checked;
+      updateSettingsLink();
+      updateProblemCount();
     }
   });
 
@@ -292,34 +328,53 @@ function renderSettingsMenu() {
     chip.setAttribute('aria-pressed', String(selected));
     verbState[verb] = selected;
     updateVerbCount();
+    updateEndingChips();
     updateSettingsLink();
     updateProblemCount();
+  });
+
+  document.querySelector('.ending-container').addEventListener('click', e => {
+    const chip = e.target.closest('.ending-chip');
+    if (!chip) return;
+    const ending = chip.dataset.ending;
+    const groupVerbs = allVerbs.filter(v => verbEnding(v) === ending);
+    const select = !groupVerbs.every(v => verbState[v]);
+    setVerbs(groupVerbs, select);
   });
 
   document.getElementById('copy-link-btn').addEventListener('click', copyLink);
 
-  document.getElementById('select-all-btn').addEventListener('click', () => {
-    for (const verb of allVerbs) verbState[verb] = true;
-    document.querySelectorAll('#verb-chip-container .chip').forEach(chip => chip.setAttribute('aria-pressed', 'true'));
-    updateVerbCount();
-    updateSettingsLink();
-    updateProblemCount();
-  });
-
-  document.getElementById('deselect-all-btn').addEventListener('click', () => {
-    for (const verb of allVerbs) verbState[verb] = false;
-    document.querySelectorAll('#verb-chip-container .chip').forEach(chip => chip.setAttribute('aria-pressed', 'false'));
-    updateVerbCount();
-    updateSettingsLink();
-    updateProblemCount();
-  });
+  document.getElementById('select-all-btn').addEventListener('click', () => setVerbs(allVerbs, true));
+  document.getElementById('deselect-all-btn').addEventListener('click', () => setVerbs(allVerbs, false));
 
   document.getElementById('verb-search').addEventListener('input', e => {
     filterVerbChips(e.target.value);
   });
 
   updateVerbCount();
+  updateEndingChips();
   updateSettingsLink();
+}
+
+function setVerbs(verbs, selected) {
+  const set = new Set(verbs);
+  for (const verb of verbs) verbState[verb] = selected;
+  document.querySelectorAll('#verb-chip-container .chip').forEach(chip => {
+    if (set.has(chip.dataset.verb)) chip.setAttribute('aria-pressed', String(selected));
+  });
+  updateVerbCount();
+  updateEndingChips();
+  updateSettingsLink();
+  updateProblemCount();
+}
+
+function updateEndingChips() {
+  document.querySelectorAll('.ending-chip').forEach(chip => {
+    const groupVerbs = allVerbs.filter(v => verbEnding(v) === chip.dataset.ending);
+    const count = groupVerbs.filter(v => verbState[v]).length;
+    const pressed = count === 0 ? 'false' : count === groupVerbs.length ? 'true' : 'mixed';
+    chip.setAttribute('aria-pressed', pressed);
+  });
 }
 
 function filterVerbChips(query) {
@@ -367,8 +422,12 @@ function createLink() {
     else hasAllTenses = false;
   }
 
+  const personQuery = persons.filter(p => personState[p.key]).map(p => p.key);
+  const hasAllPersons = personQuery.length === persons.length;
+
   const queryItems = [];
   if (!hasAllTenses && tenseQuery.length > 0) queryItems.push(`tenses=${tenseQuery.join(',')}`);
+  if (!hasAllPersons && personQuery.length > 0) queryItems.push(`persons=${personQuery.join(',')}`);
   if (!hasAllVerbs && verbQuery.length > 0) queryItems.push(`verbs=${verbQuery.join(',')}`);
 
   const qs = queryItems.length ? `?${queryItems.join('&')}` : '';

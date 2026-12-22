@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na campanha de doação de sangue.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos na limpeza da praia.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} no abrigo de animais no fim de semana passado.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} para ajudar na escola.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} na organização do evento cultural?",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu irmão {blank} em um projeto comunitário.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} na arrecadação de alimentos.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As meninas {blank} no hospital ontem.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} para ajudar na limpeza do parque?",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "voluntariou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} no evento comunitário na próxima semana.",
@@ -88,7 +98,8 @@
       "answers": [
         "voluntariarei",
         "vou voluntariar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na campanha de reciclagem.",
@@ -97,7 +108,8 @@
       "answers": [
         "voluntariará",
         "vai voluntariar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos na construção da escola.",
@@ -106,7 +118,8 @@
       "answers": [
         "voluntariaremos",
         "vamos voluntariar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} no abrigo de animais no próximo mês.",
@@ -115,7 +128,8 @@
       "answers": [
         "voluntariarão",
         "vão voluntariar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} na organização do evento esportivo.",
@@ -124,7 +138,8 @@
       "answers": [
         "voluntariará",
         "vai voluntariar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} na campanha de doação?",
@@ -133,7 +148,8 @@
       "answers": [
         "voluntariará",
         "vai voluntariar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e Ana {blank} no hospital infantil.",
@@ -142,7 +158,8 @@
       "answers": [
         "voluntariarão",
         "vão voluntariar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} na limpeza da praia neste fim de semana.",
@@ -151,7 +168,8 @@
       "answers": [
         "voluntariaremos",
         "vamos voluntariar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Meu irmão {blank} na arrecadação de alimentos.",
@@ -160,7 +178,8 @@
       "answers": [
         "voluntariará",
         "vai voluntariar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} na campanha ambiental?",
@@ -169,7 +188,8 @@
       "answers": [
         "voluntariarão",
         "vão voluntariar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} no evento comunitário todas as semanas.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "voluntario"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na campanha de doação de sangue.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "voluntaria"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos na limpeza da praia.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "voluntariamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} no abrigo de animais aos sábados.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "voluntariam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} para ajudar na escola local.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "voluntaria"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} na organização do evento cultural?",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "voluntaria"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meu irmão {blank} em um projeto comunitário.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "voluntaria"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} na arrecadação de alimentos.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "voluntariamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As meninas {blank} no hospital toda semana.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "voluntariam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} para ajudar na limpeza do parque?",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "voluntariam"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

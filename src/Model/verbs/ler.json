@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "li"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todos os capítulos antes do exame.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "leu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a mensagem que você enviou ontem.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a revista nova que chegou na biblioteca?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "leu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o relatório antes da apresentação.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "leram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} aquele artigo interessante sobre ciência.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "leu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} as instruções e fez tudo certo.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "leu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} o novo livro do autor famoso?",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "leram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o texto completo antes de comentar.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "li"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as regras do jogo antes de começar.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "leram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o livro que você me recomendou.",
@@ -88,7 +98,8 @@
       "answers": [
         "lerei",
         "vou ler"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as mensagens importantes antes da reunião.",
@@ -97,7 +108,8 @@
       "answers": [
         "lerá",
         "vai ler"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o relatório até amanhã.",
@@ -106,7 +118,8 @@
       "answers": [
         "leremos",
         "vamos ler"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as instruções antes de começarem.",
@@ -115,7 +128,8 @@
       "answers": [
         "lerão",
         "vão ler"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} os capítulos que estavam faltando.",
@@ -124,7 +138,8 @@
       "answers": [
         "lerá",
         "vai ler"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meu amigo e eu {blank} o artigo no fim de semana.",
@@ -133,7 +148,8 @@
       "answers": [
         "leremos",
         "vamos ler"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a obra completa do autor famoso.",
@@ -142,7 +158,8 @@
       "answers": [
         "lerão",
         "vão ler"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} todas as notícias do dia.",
@@ -151,7 +168,8 @@
       "answers": [
         "lerá",
         "vai ler"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} as regras do jogo antes de jogarmos.",
@@ -160,7 +178,8 @@
       "answers": [
         "leremos",
         "vamos ler"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as pesquisas de campo com atenção.",
@@ -169,7 +188,8 @@
       "answers": [
         "lerão",
         "vão ler"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} todos os dias antes do trabalho.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "leio"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o livro que ganhou de presente.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "lê"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as notícias sempre pela manhã.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "lemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os relatórios antes da reunião.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "lê"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a mesma revista todos os meses.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "leem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} as postagens nas redes sociais.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "lê"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} juntos os livros da biblioteca.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "lemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} as instruções cuidadosamente.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "lê"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} revistas de moda regularmente.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "leem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} os artigos mais recentes sobre ciência.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "leem"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

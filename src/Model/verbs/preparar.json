@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "preparei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um ótimo jantar para os amigos.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "preparou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as malas para a viagem de férias.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "preparamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Carlos e Ana {blank} a apresentação para a reunião.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "prepararam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} o relatório final antes do prazo.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "preparou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} várias receitas novas para o almoço.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "preparamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} o discurso para a cerimônia.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "preparou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} tudo muito bem para o evento.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "preparou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} uma surpresa incrível para o professor.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "prepararam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} as informações necessárias para a pesquisa.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "preparamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o relatório para a reunião amanhã.",
@@ -88,7 +98,8 @@
       "answers": [
         "prepararei",
         "vou preparar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} o evento para o próximo mês.",
@@ -97,7 +108,8 @@
       "answers": [
         "prepararão",
         "vão preparar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} o jantar especial para o aniversário.",
@@ -106,7 +118,8 @@
       "answers": [
         "preparará",
         "vai preparar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as apresentações para a conferência.",
@@ -115,7 +128,8 @@
       "answers": [
         "prepararemos",
         "vamos preparar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os materiais antes da aula.",
@@ -124,7 +138,8 @@
       "answers": [
         "prepararão",
         "vão preparar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} a festa surpresa para o amigo.",
@@ -133,7 +148,8 @@
       "answers": [
         "preparará",
         "vai preparar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} a apresentação para o trabalho.",
@@ -142,7 +158,8 @@
       "answers": [
         "preparará",
         "vai preparar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o terreno para o novo projeto.",
@@ -151,7 +168,8 @@
       "answers": [
         "prepararemos",
         "vamos preparar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} o almoço para os convidados.",
@@ -160,7 +178,8 @@
       "answers": [
         "prepararemos",
         "vamos preparar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Elas {blank} os documentos para a reunião de amanhã.",
@@ -169,7 +188,8 @@
       "answers": [
         "prepararão",
         "vão preparar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o jantar para nós esta noite.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "preparo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um relatório para a reunião semanal.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "prepara"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um evento especial para o aniversário dele.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "preparamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a apresentação para o projeto de amanhã.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "preparam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} os alunos para o teste final.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "prepara"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as malas para a viagem.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "preparam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} o café todas as manhãs.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "prepara"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e Carlos {blank} tudo para o casamento.",
@@ -233,15 +260,17 @@
       "tense": "presente",
       "answers": [
         "preparam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a equipe para o torneio.",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
-        "prepararmos"
-      ]
+        "preparamos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A professora {blank} os alunos para a competição.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "prepara"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

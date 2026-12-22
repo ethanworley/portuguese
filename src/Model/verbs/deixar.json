@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as chaves em cima da mesa.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o carro na garagem depois do passeio.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} um recado para mim.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} uma mensagem importante no grupo.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} os livros na biblioteca.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} a luz acesa durante a noite.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os planos para depois.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} a reunião marcada para amanhã.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As garotas {blank} o projeto para o professor.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "deixaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} os problemas para resolver mais tarde.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "deixo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a janela aberta durante a noite.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "deixa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as preocupações de lado e nos divertimos.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "deixamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as opções em aberto para discutir depois.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "deixam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} uma mensagem para você mais tarde.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "deixo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Carlos {blank} a decisão a cargo dos outros.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "deixa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} sempre as melhores dicas de viagem.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "deixam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} claro que tudo vai ficar bem.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "deixa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Marcos e eu {blank} as portas abertas para novas oportunidades.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "deixamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a pergunta sem resposta.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "deixam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} as chaves na mesa amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "deixarei",
         "vou deixar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} seu celular no carro na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "deixará",
         "vai deixar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as luzes acesas ao sair.",
@@ -186,7 +208,8 @@
       "answers": [
         "deixaremos",
         "vamos deixar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a porta aberta ao sair.",
@@ -195,7 +218,8 @@
       "answers": [
         "deixará",
         "vai deixar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a comida pronta para vocês.",
@@ -204,7 +228,8 @@
       "answers": [
         "deixarão",
         "vão deixar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a mensagem para você amanhã.",
@@ -213,7 +238,8 @@
       "answers": [
         "deixará",
         "vai deixar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} o livro na biblioteca na próxima quarta-feira.",
@@ -222,7 +248,8 @@
       "answers": [
         "deixará",
         "vai deixar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} os brinquedos no parque amanhã.",
@@ -231,7 +258,8 @@
       "answers": [
         "deixarão",
         "vão deixar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} o carro na oficina na próxima segunda.",
@@ -240,7 +268,8 @@
       "answers": [
         "deixaremos",
         "vamos deixar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A professora {blank} a tarefa fácil para a próxima aula.",
@@ -249,7 +278,8 @@
       "answers": [
         "deixará",
         "vai deixar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

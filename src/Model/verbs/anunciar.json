@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as mudanças no projeto na semana passada.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a festa surpresa para o João.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as boas notícias para toda a equipe.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os resultados do concurso no mês passado.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} com entusiasmo a sua nova iniciativa.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os vencedores do sorteio no evento.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} a nova parceria para o projeto.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os professores {blank} o novo currículo para os alunos.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} a data do próximo evento cultural.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "anunciou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} as novidades na próxima reunião.",
@@ -88,7 +98,8 @@
       "answers": [
         "anunciará",
         "vai anunciar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o lançamento do novo produto em breve.",
@@ -97,7 +108,8 @@
       "answers": [
         "anunciaremos",
         "vamos anunciar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os resultados da pesquisa na sexta-feira.",
@@ -106,7 +118,8 @@
       "answers": [
         "anunciarão",
         "vão anunciar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a nossa participação no evento amanhã.",
@@ -115,7 +128,8 @@
       "answers": [
         "anunciarei",
         "vou anunciar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ele {blank} as atualizações do projeto no próximo mês.",
@@ -124,7 +138,8 @@
       "answers": [
         "anunciará",
         "vai anunciar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} a nova campanha publicitária em breve.",
@@ -133,7 +148,8 @@
       "answers": [
         "anunciará",
         "vai anunciar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as novas regras na próxima semana.",
@@ -142,7 +158,8 @@
       "answers": [
         "anunciaremos",
         "vamos anunciar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Elas {blank} a data do evento na próxima terça-feira.",
@@ -151,7 +168,8 @@
       "answers": [
         "anunciarão",
         "vão anunciar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} a novidade juntos amanhã.",
@@ -160,7 +178,8 @@
       "answers": [
         "anunciaremos",
         "vamos anunciar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Pedro {blank} os detalhes do projeto na apresentação.",
@@ -169,7 +188,8 @@
       "answers": [
         "anunciará",
         "vai anunciar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} que o projeto foi um sucesso.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "anuncio"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as novidades para os colegas.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "anuncia"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as atualizações de segurança regularmente.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "anunciamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} sempre a verdade!",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "anuncia"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os resultados da pesquisa ontem.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "anunciam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} seu novo filme no próximo mês.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "anuncia"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e Carlos {blank} as novas regras na reunião.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "anunciam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} a nova campanha publicitária juntos.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "anunciamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A professora {blank} os temas da prova amanhã.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "anuncia"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as mudanças no cronograma do projeto.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "anunciam"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

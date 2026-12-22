@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "considerei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todas as opções antes de decidir.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "considerou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a possibilidade de viagem à Europa.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "consideramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as consequências da sua decisão?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "considerou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} a proposta do professor.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "consideraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} mudar de emprego no mês passado.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "considerou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e João {blank} as críticas sobre o projeto.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "consideramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a importância de trabalhar em equipe.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "consideraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} as ideias que você apresentou.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "considerou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as várias opções antes de fazer a escolha final.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "consideramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} todas as opções antes de decidir.",
@@ -88,7 +98,8 @@
       "answers": [
         "considerarei",
         "vou considerar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Nós {blank} diferentes abordagens para o projeto.",
@@ -97,7 +108,8 @@
       "answers": [
         "consideraremos",
         "vamos considerar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a proposta na próxima reunião.",
@@ -106,7 +118,8 @@
       "answers": [
         "considerarão",
         "vão considerar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} os resultados antes de fazer qualquer mudança.",
@@ -115,7 +128,8 @@
       "answers": [
         "considerará",
         "vai considerar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} participar do evento no mês que vem.",
@@ -124,7 +138,8 @@
       "answers": [
         "considerará",
         "vai considerar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as implicações da decisão amanhã.",
@@ -133,7 +148,8 @@
       "answers": [
         "consideraremos",
         "vamos considerar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a possibilidade de viajar nas férias.",
@@ -142,7 +158,8 @@
       "answers": [
         "considerarão",
         "vão considerar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a sua sugestão na próxima semana.",
@@ -151,7 +168,8 @@
       "answers": [
         "considerará",
         "vai considerar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} os prós e contras da mudança.",
@@ -160,7 +178,8 @@
       "answers": [
         "consideraremos",
         "vamos considerar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as consequências da decisão.",
@@ -169,7 +188,8 @@
       "answers": [
         "considerará",
         "vai considerar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} as opções disponíveis antes de decidir.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "considero"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todas as consequências de suas ações.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "considera"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a possibilidade de viajar no próximo mês.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "consideramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} esse projeto muito importante.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "considera"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as opiniões de todos os envolvidos.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "consideram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a ideia de abrir um novo negócio.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "considera"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} mudar de cidade no futuro.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "consideramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as regras do jogo antes de começar.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "consideram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana e Pedro {blank} todas as alternativas disponíveis.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "consideram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} os pros e contras dessa decisão.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "consideramos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

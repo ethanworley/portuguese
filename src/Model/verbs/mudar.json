@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "mudo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a decoração da casa todos os anos.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "muda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o plano original para melhorar o projeto.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "mudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} de opinião sobre o assunto.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "muda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} de estilo musical com frequência.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "mudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} de profissão a cada ano.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "muda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} a rotina para aumentar a produtividade.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "mudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} de cidade a cada dois anos.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "mudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e você {blank} frequentemente de estilo.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "mudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} de carro todos os meses.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "muda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} de cidade no ano passado.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} de ideia sobre o projeto.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} o endereço do evento.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as regras do jogo.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} o plano de viagem.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} o estilo de vida recentemente.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Joana e eu {blank} de escola este ano.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e seus amigos {blank} de ideia rapidamente.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu irmão {blank} muito durante o último mês.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a data do evento sem aviso.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "mudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} para uma nova cidade no próximo mês.",
@@ -168,16 +188,18 @@
       "answers": [
         "mudarei",
         "vou mudar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} de emprego na semana que vem.",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [
-        "mudarão",
-        "vão mudar"
-      ]
+        "mudará",
+        "vai mudar"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} seu nome no documento amanhã.",
@@ -186,7 +208,8 @@
       "answers": [
         "mudará",
         "vai mudar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} nosso endereço no próximo ano.",
@@ -195,7 +218,8 @@
       "answers": [
         "mudaremos",
         "vamos mudar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} de escola no próximo semestre.",
@@ -204,7 +228,8 @@
       "answers": [
         "mudarão",
         "vão mudar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} de opinião na próxima reunião.",
@@ -213,7 +238,8 @@
       "answers": [
         "mudaremos",
         "vamos mudar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana {blank} a decoração da casa em breve.",
@@ -222,7 +248,8 @@
       "answers": [
         "mudará",
         "vai mudar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} de estratégia para o projeto logo.",
@@ -231,7 +258,8 @@
       "answers": [
         "mudarão",
         "vão mudar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} minha rotina de exercícios no mês que vem.",
@@ -240,7 +268,8 @@
       "answers": [
         "mudarei",
         "vou mudar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "João {blank} de carro na próxima viagem.",
@@ -249,7 +278,8 @@
       "answers": [
         "mudará",
         "vai mudar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

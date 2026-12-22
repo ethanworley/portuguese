@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estive"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} em casa quando o telefone tocou.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "esteve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} muito feliz com a surpresa.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "esteve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} no cinema ontem à noite.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estivemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} na festa de aniversário do João.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estiveram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} durante a reunião na sexta-feira.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estivemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A Maria {blank} preocupada com o exame.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "esteve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "O Pedro {blank} muito ocupado na semana passada.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "esteve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} na biblioteca para estudar.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estivemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} brincando no parque.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estiveram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} feliz com a notícia que recebi.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "estou"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} trabalhando no novo projeto hoje.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "está"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} prontos para a apresentação.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "estamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} sempre tão gentil com os outros.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "está"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} no parque agora.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "estão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} ansioso para o resultado do exame.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "está"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} em um momento importante da nossa vida.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "estamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} cientes da nova política da empresa?",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "estão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Mariana e Felipe {blank} na aula de dança.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "estão"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} na mesma equipe para o projeto.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "estamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} muito feliz com a nova promoção.",
@@ -168,7 +188,8 @@
       "answers": [
         "estarei",
         "vou estar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} em casa na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "estará",
         "vai estar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} prontos para a viagem amanhã.",
@@ -186,7 +208,8 @@
       "answers": [
         "estaremos",
         "vamos estar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} no evento às 18 horas.",
@@ -195,7 +218,8 @@
       "answers": [
         "estarão",
         "vão estar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e eu {blank} no futebol no fim de semana.",
@@ -204,7 +228,8 @@
       "answers": [
         "estaremos",
         "vamos estar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} na reunião de negócios na sexta-feira.",
@@ -213,7 +238,8 @@
       "answers": [
         "estará",
         "vai estar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} preocupado com a prova quarta-feira.",
@@ -222,7 +248,8 @@
       "answers": [
         "estará",
         "vai estar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} muito ocupadas com o novo projeto.",
@@ -231,7 +258,8 @@
       "answers": [
         "estarão",
         "vão estar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} na mesma sala para a apresentação.",
@@ -240,7 +268,8 @@
       "answers": [
         "estaremos",
         "vamos estar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Carlos e Ana {blank} animados para o show na próxima semana.",
@@ -249,7 +278,8 @@
       "answers": [
         "estarão",
         "vão estar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "answers": [
         "conhecerei",
         "vou conhecer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} novas culturas durante a viagem.",
@@ -17,7 +18,8 @@
       "answers": [
         "conhecerá",
         "vai conhecer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} o novo professor na próxima semana.",
@@ -26,7 +28,8 @@
       "answers": [
         "conhecerá",
         "vai conhecer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a cidade histórica no próximo mês.",
@@ -35,7 +38,8 @@
       "answers": [
         "conheceremos",
         "vamos conhecer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o evento importante no sábado.",
@@ -44,7 +48,8 @@
       "answers": [
         "conhecerão",
         "vão conhecer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} novas tecnologias na conferência.",
@@ -53,7 +58,8 @@
       "answers": [
         "conhecerão",
         "vão conhecer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana e eu {blank} várias pessoas legais na festa.",
@@ -62,7 +68,8 @@
       "answers": [
         "conheceremos",
         "vamos conhecer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Luiz {blank} o novo jeito de trabalhar amanhã.",
@@ -71,7 +78,8 @@
       "answers": [
         "conhecerá",
         "vai conhecer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Se você for ao parque, {blank} muitas crianças brincando.",
@@ -80,7 +88,8 @@
       "answers": [
         "conhecerá",
         "vai conhecer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "No próximo ano, nós {blank} diversos artistas locais.",
@@ -89,7 +98,8 @@
       "answers": [
         "conheceremos",
         "vamos conhecer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} muitas pessoas interessantes na festa.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "conheço"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os novos colegas de trabalho.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "conhece"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a cidade muito bem.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "conhecemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o restaurante que eu te recomendei?",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "conhece"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as regras do jogo.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "conhecem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} a nova professora da escola.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "conhece"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro e eu {blank} muito sobre a cultura local.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "conhecemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e Ana {blank} aquele artista famoso?",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "conhecem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Os alunos {blank} as matérias do currículo.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "conhecem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e eu {blank} a música que tocou no evento.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "conhecemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} Maria na festa de aniversário.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conheci"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} o novo colega de trabalho ontem.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conheceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} as tradições culturais durante a viagem.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conheceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um restaurante incrível na cidade.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conhecemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a história do lugar durante a visita.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conheceram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} a nova professora na semana passada.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conhecemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} a cidade quando foi a trabalho.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conheceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e Carlos {blank} o famoso artista no evento.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conheceram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} os detalhes do projeto na reunião passada.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conheci"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} o novo filme que estreou no cinema.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conheceram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

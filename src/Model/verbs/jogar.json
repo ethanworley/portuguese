@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "jogo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} basquete com os amigos durante a semana.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "joga"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} vôlei na praia nos fins de semana.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "jogamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} cartas com seus avós toda sexta-feira.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "joga"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} xadrez no intervalo.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "jogam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} handebol no time da escola.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "joga"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós e vocês {blank} jogo de tabuleiro na casa de Ana.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "jogamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Carlos {blank} vídeo game todos os dias.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "joga"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} futebol de mesa na sala.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "jogam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} RPG nas noites de sexta.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "jogam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} muito bem no campeonato no ano passado.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "joguei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com seus amigos na praia no fim de semana.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} uma partida incrível ontem à noite.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} dois jogos seguidos na quinta-feira passada.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} futebol no parque no sábado.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Rafael {blank} muito bem na última competição.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} vôlei na escola na semana passada.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} basquete na quadra municipal.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} um jogo amistoso contra os vizinhos.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} cartas com a família no Natal.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "jogou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um jogo importante no próximo fim de semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "jogaremos",
         "vamos jogar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} futebol com os amigos no sábado.",
@@ -177,7 +198,8 @@
       "answers": [
         "jogará",
         "vai jogar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} vôlei na próxima quinta-feira.",
@@ -186,7 +208,8 @@
       "answers": [
         "jogarei",
         "vou jogar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} basquete na semana que vem.",
@@ -195,7 +218,8 @@
       "answers": [
         "jogarão",
         "vão jogar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} em um campeonato de xadrez no próximo mês.",
@@ -204,7 +228,8 @@
       "answers": [
         "jogará",
         "vai jogar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} no time de handebol no próximo ano.",
@@ -213,7 +238,8 @@
       "answers": [
         "jogaremos",
         "vamos jogar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} jogos eletrônicos no fim de semana.",
@@ -222,7 +248,8 @@
       "answers": [
         "jogarão",
         "vão jogar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} cartas com seus amigos amanhã.",
@@ -231,7 +258,8 @@
       "answers": [
         "jogará",
         "vai jogar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} em um torneio de futebol no próximo mês.",
@@ -240,7 +268,8 @@
       "answers": [
         "jogarão",
         "vão jogar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} vídeo games juntos na próxima sexta-feira.",
@@ -249,7 +278,8 @@
       "answers": [
         "jogaremos",
         "vamos jogar"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

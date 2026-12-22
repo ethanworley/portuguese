@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "termino"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os estudos na escola.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "termina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} aquilo que começamos juntos.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "terminamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} seu trabalho sempre a tempo.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "termina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o projeto com sucesso.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "terminam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Mariana {blank} as compras antes de voltar para casa.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "termina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Carlos e eu {blank} a apresentação no prazo.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "terminamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Juliana {blank} seus treinos todos os dias.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "termina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} as tarefas rapidamente.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "terminam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} seus estudos antes do exame.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "termina"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o projeto a tempo.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as tarefas antes do prazo.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} de assistir ao filme ontem.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} de ler o livro que recomendei?",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a reunião mais cedo.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Maria {blank} o curso no semestre passado.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} a apresentação ontem à noite.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a limpeza da casa antes da festa.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} o trabalho de casa antes da aula.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o planejamento do evento ontem.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "terminamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} meu projeto na próxima semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "terminarei",
         "vou terminar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a lição de casa amanhã.",
@@ -177,7 +198,8 @@
       "answers": [
         "terminará",
         "vai terminar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a reunião até sexta-feira.",
@@ -186,7 +208,8 @@
       "answers": [
         "terminaremos",
         "vamos terminar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a leitura do livro esta semana.",
@@ -195,7 +218,8 @@
       "answers": [
         "terminará",
         "vai terminar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o trabalho em grupo na próxima aula.",
@@ -204,7 +228,8 @@
       "answers": [
         "terminarão",
         "vão terminar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} o curso de francês no mês que vem.",
@@ -213,7 +238,8 @@
       "answers": [
         "terminará",
         "vai terminar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} o exercício antes de sair.",
@@ -222,7 +248,8 @@
       "answers": [
         "terminaremos",
         "vamos terminar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os treinos antes da competição.",
@@ -231,7 +258,8 @@
       "answers": [
         "terminarão",
         "vão terminar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "As crianças {blank} o desenho até a tarde.",
@@ -240,7 +268,8 @@
       "answers": [
         "terminarão",
         "vão terminar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a sua apresentação logo mais.",
@@ -249,7 +278,8 @@
       "answers": [
         "terminará",
         "vai terminar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

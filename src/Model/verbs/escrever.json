@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escrevi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o relatório final para o projeto na semana passada.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escreveu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} uma história incrível na aula de português.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escrevemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} um [e-mail] importante para o cliente ontem.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escreveu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} vários poemas para a competição.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escreveram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} um livro sobre viagens durante as férias.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escreveu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} uma carta para o diretor da escola.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escrevemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e seu irmão {blank} um diário juntos no verão passado.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escreveram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} um artigo para a revista a semana passada.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escreveu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} cartas para os nossos amigos durante a pandemia.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "escrevemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} um artigo interessante para o blog.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "escrevo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} cartas para seus amigos todos os dias.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "escreve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um relatório sobre o projeto.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "escrevemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} críticas construtivas nas reuniões?",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "escreve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} histórias incríveis para as crianças.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "escrevem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} uma carta para sua avó toda semana.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "escreve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} nossos pensamentos em um diário.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "escrevemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e seu irmão {blank} um livro juntos.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "escrevem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} anotações durante as aulas.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "escreve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} ensaios para a apresentação.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "escrevem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um livro novo no próximo mês.",
@@ -168,7 +188,8 @@
       "answers": [
         "escreverei",
         "vou escrever"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um artigo para a revista na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "escreverá",
         "vai escrever"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} uma carta para nossos amigos em breve.",
@@ -186,7 +208,8 @@
       "answers": [
         "escreveremos",
         "vamos escrever"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} um relatório importante na próxima sexta-feira.",
@@ -195,7 +218,8 @@
       "answers": [
         "escreverá",
         "vai escrever"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} suas memórias até o final do ano.",
@@ -204,7 +228,8 @@
       "answers": [
         "escreverão",
         "vão escrever"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O João {blank} um poema para a professora amanhã.",
@@ -213,7 +238,8 @@
       "answers": [
         "escreverá",
         "vai escrever"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um projeto colaborativo no próximo semestre.",
@@ -222,7 +248,8 @@
       "answers": [
         "escreveremos",
         "vamos escrever"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} uma história juntos no próximo ano.",
@@ -231,7 +258,8 @@
       "answers": [
         "escreveremos",
         "vamos escrever"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "O Pedro {blank} um ensaio para a aula de inglês na próxima terça-feira.",
@@ -240,7 +268,8 @@
       "answers": [
         "escreverá",
         "vai escrever"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} várias cartas para os seus avós no próximo mês.",
@@ -249,7 +278,8 @@
       "answers": [
         "escreverão",
         "vão escrever"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

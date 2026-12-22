@@ -8,7 +8,8 @@
       "answers": [
         "verei",
         "vou ver"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o encontro marcado para a próxima semana.",
@@ -17,7 +18,8 @@
       "answers": [
         "verá",
         "vai ver"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a apresentação das novidades no evento.",
@@ -26,7 +28,8 @@
       "answers": [
         "veremos",
         "vamos ver"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a festa que vai acontecer amanhã.",
@@ -35,7 +38,8 @@
       "answers": [
         "verão",
         "vão ver"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} a prova na próxima quarta-feira.",
@@ -44,7 +48,8 @@
       "answers": [
         "verá",
         "vai ver"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} o filme de suspense este final de semana.",
@@ -53,7 +58,8 @@
       "answers": [
         "veremos",
         "vamos ver"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as fotos da viagem em breve.",
@@ -62,7 +68,8 @@
       "answers": [
         "verá",
         "vai ver"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e Carlos {blank} a nova exposição no museu.",
@@ -71,7 +78,8 @@
       "answers": [
         "verão",
         "vão ver"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a série que todo mundo está comentando.",
@@ -80,7 +88,8 @@
       "answers": [
         "veremos",
         "vamos ver"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} as novas opções de menu no restaurante.",
@@ -89,7 +98,8 @@
       "answers": [
         "verão",
         "vão ver"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o filme que você recomendou.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "vejo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a série nova todos os sábados.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "vê"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o jogo na televisão agora.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "vemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a apresentação deles ao vivo?",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "veem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O João {blank} a cidade de Lisboa com frequência.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "vê"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} o sol nascer pela manhã.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "vemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} os pássaros no parque.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "veem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} as mudanças que aconteceram?",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "vê"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} o que acontece ao seu redor.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "vê"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as notícias diariamente.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "vemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o filme que você me recomendou.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a apresentação ontem à noite.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as obras de arte no museu.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} como ele tocava piano.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a situação com atenção.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} seu amigo no parque.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as flores que plantamos.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} o jogo juntos.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} o resultado do exame.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} a palestra interessante.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

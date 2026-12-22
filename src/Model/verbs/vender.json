@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "vendo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito bem em sua loja online.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "vende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os produtos na feira todos os sábados.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "vendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} bastante frutas na loja hoje.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "vendem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} roupas usadas para ajudar os necessitados.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "vendem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} os livros antigos que não precisa mais.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "vende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} os artesanatos que faz à mão.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "vende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} o que não usamos para ganhar espaço.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "vendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} serviços de jardinagem na região.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "vendem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} bolos para festas de aniversário.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "vende"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} meu carro ontem.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vendi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a casa na semana passada.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} muitos livros no final do ano.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o celular que queria.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os amigos de João {blank} os ingressos para o show.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "venderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o vestido que estava namorando.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} nossos produtos na feira.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vendemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e as amigas {blank} suas roupas antigas.",
@@ -143,15 +160,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "venderam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} a pintura do artista famoso.",
       "verb": "vender",
       "tense": "pretérito perfeito",
       "answers": [
-        "venderam"
-      ]
+        "vendemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o carro que estava em promoção.",
@@ -159,16 +178,18 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vendeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} minha casa no próximo mês.",
       "verb": "vender",
       "tense": "futuro",
       "answers": [
-        "venderai",
+        "venderei",
         "vou vender"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os livros na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "venderá",
         "vai vender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o carro depois das férias.",
@@ -186,7 +208,8 @@
       "answers": [
         "venderemos",
         "vamos vender"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os produtos em breve.",
@@ -195,7 +218,8 @@
       "answers": [
         "venderão",
         "vão vender"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} a bicicleta nova na próxima primavera.",
@@ -204,7 +228,8 @@
       "answers": [
         "venderá",
         "vai vender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e João {blank} os nossos serviços na próxima conferência.",
@@ -213,16 +238,18 @@
       "answers": [
         "venderemos",
         "vamos vender"
-      ]
+      ],
+      "person": "nós"
     },
     {
-      "sentence": "Tu {blank} os ingressos para o show amanhã.",
+      "sentence": "Você {blank} os ingressos para o show amanhã.",
       "verb": "vender",
       "tense": "futuro",
       "answers": [
-        "venderás",
-        "vais vender"
-      ]
+        "venderá",
+        "vai vender"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a velha coleção de discos no próximo ano.",
@@ -231,7 +258,8 @@
       "answers": [
         "venderão",
         "vão vender"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} sua participação na empresa em breve.",
@@ -240,7 +268,8 @@
       "answers": [
         "venderá",
         "vai vender"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} as camisetas desenhadas por nós na próxima feira.",
@@ -249,7 +278,8 @@
       "answers": [
         "venderemos",
         "vamos vender"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito nas férias.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos para a prova final.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} para a apresentação ontem.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} a matéria toda para o teste.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} para a aula de literatura.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} muito para o concurso.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a história da arte.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} gramática na última semana.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A professora {blank} novos métodos de ensino.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "estudou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} todos os dias para melhorar minhas notas.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "estudo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na biblioteca toda semana.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "estuda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} para a prova de matemática juntos.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "estudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} sobre história na aula de hoje.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "estuda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as matérias do semestre com atenção.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "estudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} para o exame de admissão ao colégio.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "estuda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} juntos para a avaliação.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "estudamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} todas as lições de casa a tempo?",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "estudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} ciência da computação na faculdade.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "estuda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e os amigos {blank} para o concurso no próximo mês.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "estudam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} para o exame na próxima semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "estudarei",
         "vou estudar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as matérias antes da prova.",
@@ -177,7 +198,8 @@
       "answers": [
         "estudará",
         "vai estudar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} para a apresentação nesta sexta-feira.",
@@ -186,7 +208,8 @@
       "answers": [
         "estudaremos",
         "vamos estudar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} com seu irmão para o projeto amanhã.",
@@ -195,7 +218,8 @@
       "answers": [
         "estudará",
         "vai estudar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} juntos para o concurso no mês que vem.",
@@ -204,7 +228,8 @@
       "answers": [
         "estudarão",
         "vão estudar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos e Ana {blank} para a recuperação na próxima semana.",
@@ -213,7 +238,8 @@
       "answers": [
         "estudarão",
         "vão estudar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a matéria juntos no fim de semana.",
@@ -222,7 +248,8 @@
       "answers": [
         "estudaremos",
         "vamos estudar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} bastante para o vestibular no próximo mês.",
@@ -231,7 +258,8 @@
       "answers": [
         "estudará",
         "vai estudar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} no laboratório na próxima terça-feira.",
@@ -240,7 +268,8 @@
       "answers": [
         "estudarão",
         "vão estudar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} as regras da gramática até lá.",
@@ -249,7 +278,8 @@
       "answers": [
         "estudaremos",
         "vamos estudar"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

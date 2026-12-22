@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "expliquei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a matéria para a prova na semana passada.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as regras do jogo durante a reunião.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} como funciona o novo sistema, não foi?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as dúvidas que surgiram na aula.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A professora {blank} o tema da redação claramente.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} tudo o que precisávamos saber para o evento.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} a situação para a família.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} o motivo da mudança de planos.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} sobre a importância da leitura para os alunos.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explicou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a lição de matemática todos os dias.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "explico"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as regras do jogo com paciência.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "explica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} nossas ideias sobre o projeto.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "explicamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} muito bem o conceito de gravidade.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "explica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as instruções em português.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "explicam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} os objetivos da reunião claramente.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "explica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} as etapas do processo.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "explicamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e sua amiga {blank} o conteúdo da aula para os outros.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "explicam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e eu {blank} sobre a importância da reciclagem.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "explicamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os professores {blank} o tema do projeto aos alunos.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "explicam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} a lição de casa amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "explicaremos",
         "vamos explicar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o conceito na próxima aula.",
@@ -177,7 +198,8 @@
       "answers": [
         "explicará",
         "vai explicar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} as normas do projeto no sábado.",
@@ -186,7 +208,8 @@
       "answers": [
         "explicará",
         "vai explicar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a tarefa para você na próxima sessão.",
@@ -195,7 +218,8 @@
       "answers": [
         "explicarei",
         "vou explicar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os benefícios do programa na reunião.",
@@ -204,7 +228,8 @@
       "answers": [
         "explicarão",
         "vão explicar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} a proposta de forma clara amanhã.",
@@ -213,7 +238,8 @@
       "answers": [
         "explicarão",
         "vão explicar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} a metodologia no próximo encontro.",
@@ -222,7 +248,8 @@
       "answers": [
         "explicaremos",
         "vamos explicar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "O professor {blank} a matéria para os alunos na próxima semana.",
@@ -231,7 +258,8 @@
       "answers": [
         "explicará",
         "vai explicar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} o tema no seminário na quarta-feira.",
@@ -240,7 +268,8 @@
       "answers": [
         "explicará",
         "vai explicar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as regras do jogo antes do início.",
@@ -249,7 +278,8 @@
       "answers": [
         "explicaremos",
         "vamos explicar"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

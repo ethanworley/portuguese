@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "uso"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} óculos para ler melhor.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "usa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o computador para trabalhar.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "usamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as redes sociais para se comunicar.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "usam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} sapatos confortáveis para caminhar.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "usa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} sempre o mesmo perfume.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "usa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a criatividade nas nossas apresentações.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "usamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} um boné para se proteger do sol.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "usa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} estratégias diferentes em seus projetos.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "usam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} sempre as mesmas calças.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "usa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} um vestido novo para a festa.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as ferramentas corretas no trabalho.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o computador para fazer a apresentação.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a câmera para tirar fotos lindas.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} a jaqueta nova no frio.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a nova estratégia de marketing durante o último mês.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os melhores produtos na loja.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} o perfume que ganhou de presente.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} o aplicativo para facilitar a comunicação.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o meu livro favorito na escola.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "usou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a nova camisa para a festa na próxima semana.",
@@ -168,7 +188,8 @@
       "answers": [
         "usarei",
         "vou usar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o computador para trabalhar no projeto amanhã.",
@@ -177,7 +198,8 @@
       "answers": [
         "usará",
         "vai usar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o carro para viajar nas férias.",
@@ -186,7 +208,8 @@
       "answers": [
         "usaremos",
         "vamos usar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o telefone para entrar em contato com o cliente.",
@@ -195,7 +218,8 @@
       "answers": [
         "usarão",
         "vão usar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a sua melhor roupa para a cerimônia.",
@@ -204,7 +228,8 @@
       "answers": [
         "usará",
         "vai usar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} as escalas de trabalho da equipe.",
@@ -213,7 +238,8 @@
       "answers": [
         "usaremos",
         "vamos usar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os recursos do projeto de forma eficiente.",
@@ -222,7 +248,8 @@
       "answers": [
         "usará",
         "vai usar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} as informações da pesquisa em suas apresentações.",
@@ -231,7 +258,8 @@
       "answers": [
         "usarão",
         "vão usar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} as melhores práticas na nossa reunião.",
@@ -240,7 +268,8 @@
       "answers": [
         "usaremos",
         "vamos usar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} a nova tecnologia em seu trabalho.",
@@ -249,7 +278,8 @@
       "answers": [
         "usará",
         "vai usar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

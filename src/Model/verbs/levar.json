@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "levo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} os amigos para a festa hoje à noite.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "leva"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} sempre seus cães para o parque.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "leva"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o carro para o mecânico na segunda-feira.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "levamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os materiais certos para a aula.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "levam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} seu laptop para o trabalho todas as semanas.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "leva"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} frutas frescas do mercado.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "levam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} sempre um livro na bolsa.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "levo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você e eu {blank} o projeto para discussão amanhã.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "levamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Os alunos {blank} suas mochilas para a escola.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "levam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} os livros para a biblioteca.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as crianças para o parque ontem.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} meu jantar para o trabalho.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a bolsa para a escola na semana passada.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o carro para o mecânico.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} seu cachorro ao veterinário ontem.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} muitos presentes para a festa.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a matéria para a prova.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O professor {blank} os alunos para a excursão.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} frutas frescas para o piquenique.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "levou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} os livros para a biblioteca amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "levarei",
         "vou levar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} seu irmão para o show na próxima semana.",
@@ -177,16 +198,18 @@
       "answers": [
         "levará",
         "vai levar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} as crianças ao parque no sábado.",
       "verb": "levar",
       "tense": "futuro",
       "answers": [
-        "levam",
+        "levarão",
         "vão levar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} um fotógrafo para o nosso casamento.",
@@ -195,7 +218,8 @@
       "answers": [
         "levaremos",
         "vamos levar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} nossos amigos para a festa.",
@@ -204,7 +228,8 @@
       "answers": [
         "levaremos",
         "vamos levar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} o cachorro ao veterinário na próxima consulta.",
@@ -213,7 +238,8 @@
       "answers": [
         "levará",
         "vai levar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Carlos {blank} os documentos para a reunião amanhã.",
@@ -222,7 +248,8 @@
       "answers": [
         "levará",
         "vai levar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} suas obras de arte para a exposição.",
@@ -231,7 +258,8 @@
       "answers": [
         "levarão",
         "vão levar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Seu pai {blank} você ao médico logo mais.",
@@ -240,7 +268,8 @@
       "answers": [
         "levará",
         "vai levar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um presente para a festa de aniversário.",
@@ -249,7 +278,8 @@
       "answers": [
         "levaremos",
         "vamos levar"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

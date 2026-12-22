@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "bebi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um suco natural na festa.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "bebeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} cerveja na reunião de amigos.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "bebemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} muito refrigerante na festa de aniversário.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "bebeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Lucas {blank} vinho tinto em seu jantar.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "bebeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} água de coco na praia.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "beberam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} café quente pela manhã.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "bebemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} um chá relaxante à noite.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "bebeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} seus líquidos diários recomendados.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "beberam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} uma limonada muito refrescante.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "bebeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} um copo de água antes da reunião.",
@@ -88,16 +98,18 @@
       "answers": [
         "beberei",
         "vou beber"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um refrigerante no aniversário.",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
-        "bebeu",
-        "vaó beber"
-      ]
+        "beberá",
+        "vai beber"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um brinde especial na festa.",
@@ -106,7 +118,8 @@
       "answers": [
         "beberemos",
         "vamos beber"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} suco natural amanhã.",
@@ -115,7 +128,8 @@
       "answers": [
         "beberão",
         "vão beber"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} vinho na comemoração.",
@@ -124,7 +138,8 @@
       "answers": [
         "beberá",
         "vai beber"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} mais água durante o treino.",
@@ -133,16 +148,18 @@
       "answers": [
         "beberei",
         "vou beber"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Maria {blank} um café quentinho à tarde.",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
-        "bebeu",
+        "beberá",
         "vai beber"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} chá gelado no verão.",
@@ -151,16 +168,18 @@
       "answers": [
         "beberá",
         "vai beber"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} cerveja na próxima festa.",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
-        "bebere-mos",
+        "beberemos",
         "vamos beber"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} um coquetel diferente este fim de semana.",
@@ -169,7 +188,8 @@
       "answers": [
         "beberão",
         "vão beber"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} água todos os dias.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "bebo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} suco de laranja no café da manhã.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "bebe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} vinho tinto durante o jantar.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "bebemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} cerveja nas festas.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "bebem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} água mineral no trabalho.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "bebe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} chá todos os dias.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "bebe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} refrigerante juntos.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "bebemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} sempre café pela manhã.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "bebem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e Ana {blank} água de coco na praia.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "bebemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} leite com chocolate antes de dormir.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "bebe"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

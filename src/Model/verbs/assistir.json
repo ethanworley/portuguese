@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assisti"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} uma série incrível no fim de semana.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} à peça de teatro na sexta-feira passada.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} ao documentário que passou na TV?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Meus amigos {blank} a final do campeonato juntos.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} ao jogo do seu time favorito.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} às aulas online durante a pandemia.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} o curso de culinária no mês passado.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} ao filme de animação ontem.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} a série nova e adorou.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "assistiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ao filme no próximo sábado.",
@@ -88,7 +98,8 @@
       "answers": [
         "assistiremos",
         "vamos assistir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} à apresentação na próxima [quinta-feira].",
@@ -97,7 +108,8 @@
       "answers": [
         "assistirá",
         "vai assistir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} ao concerto no próximo mês.",
@@ -106,7 +118,8 @@
       "answers": [
         "assistirão",
         "vão assistir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} aquele filme na próxima semana.",
@@ -115,7 +128,8 @@
       "answers": [
         "assistirei",
         "vou assistir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Maria {blank} à aula de dança na sexta-feira.",
@@ -124,7 +138,8 @@
       "answers": [
         "assistirá",
         "vai assistir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} juntos ao programa na terça-feira.",
@@ -133,7 +148,8 @@
       "answers": [
         "assistiremos",
         "vamos assistir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} à partida de futebol no próximo domingo.",
@@ -142,7 +158,8 @@
       "answers": [
         "assistirá",
         "vai assistir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e Pedro {blank} ao show na próxima semana.",
@@ -151,7 +168,8 @@
       "answers": [
         "assistirão",
         "vão assistir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Vocês {blank} à conferência no próximo mês.",
@@ -160,7 +178,8 @@
       "answers": [
         "assistirão",
         "vão assistir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e minha irmã {blank} a nova série na plataforma de streaming.",
@@ -169,7 +188,8 @@
       "answers": [
         "assistiremos",
         "vamos assistir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} todos os episódios da série nova.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "assisto"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a aula de matemática todas as segundas.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "assiste"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o filme no cinema hoje à noite.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "assistimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} ao meu podcast frequentemente.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "assiste"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os jogos do campeonato todos os sábados.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "assistem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos e eu {blank} à conferência online neste mês.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "assistimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria e você {blank} ao espetáculo de dança amanhã.",
@@ -225,15 +251,17 @@
       "tense": "presente",
       "answers": [
         "assistem"
-      ]
+      ],
+      "person": "eles"
     },
     {
-      "sentence": "Tu {blank} as notícias pela manhã todos os dias.",
+      "sentence": "Você {blank} às notícias pela manhã todos os dias.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
-        "assistís"
-      ]
+        "assiste"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "A gente {blank} ao documentário sobre natureza hoje.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "assiste"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Seu pai {blank} os jogos de futebol todos os domingos.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "assiste"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abriram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a porta para o entregador ontem.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abri"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} o presente que ganhou?",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abriu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} uma nova conta bancária semana passada.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abrimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} a janela para deixar o ar entrar.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abriu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} seus livros na página 10.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abriram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um novo negócio no ano passado.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abri"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} a caixa juntos?",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abriram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} o [e-mail] assim que chegou.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abriu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as portas da empresa em 2010.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "abrimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a janela todas as manhãs.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "abro"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a loja às 9 horas?",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "abre"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} o envelope com cuidado.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "abre"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} nossos livros para estudar.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "abrimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as inscrições hoje?",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "abrem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Pedro {blank} os portões da escola cedo.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "abrem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} um negócio juntos.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "abrimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} os presentes com alegria.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "abrem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O banco {blank} às 10 horas da manhã.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "abre"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} minha mente para novas ideias.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "abro"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} a loja cedo amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "abrirei",
         "vou abrir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} o presente no seu aniversário?",
@@ -177,7 +198,8 @@
       "answers": [
         "abrirá",
         "vai abrir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} um novo negócio no próximo mês.",
@@ -186,7 +208,8 @@
       "answers": [
         "abrirá",
         "vai abrir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} nosso próprio restaurante em breve.",
@@ -195,7 +218,8 @@
       "answers": [
         "abriremos",
         "vamos abrir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as inscrições na semana que vem.",
@@ -204,7 +228,8 @@
       "answers": [
         "abrirão",
         "vão abrir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} um novo shopping na cidade.",
@@ -213,7 +238,8 @@
       "answers": [
         "abrirão",
         "vão abrir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e João {blank} uma conta conjunta no banco.",
@@ -222,7 +248,8 @@
       "answers": [
         "abrirão",
         "vão abrir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} minha mente para novas experiências.",
@@ -231,7 +258,8 @@
       "answers": [
         "abrirei",
         "vou abrir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "O diretor {blank} a reunião com um discurso.",
@@ -240,7 +268,8 @@
       "answers": [
         "abrirá",
         "vai abrir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As lojas {blank} mais tarde durante o feriado.",
@@ -249,7 +278,8 @@
       "answers": [
         "abrirão",
         "vão abrir"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

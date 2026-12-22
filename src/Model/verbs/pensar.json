@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "penso"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} que devemos sair mais cedo.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "pensa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} nas opções disponíveis.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "pensamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} que o projeto é importante?",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "pensa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} em como melhorar a equipe.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "pensam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} na melhor solução para o problema.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "pensa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} que precisamos de mais tempo.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "pensamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana {blank} em voltar a estudar.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "pensa"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} em fazer uma viagem juntos.",
@@ -71,15 +79,17 @@
       "tense": "presente",
       "answers": [
         "pensam"
-      ]
+      ],
+      "person": "eles"
     },
     {
-      "sentence": "Tu {blank} que é uma boa ideia?",
+      "sentence": "Você {blank} que é uma boa ideia?",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
-        "pensar"
-      ]
+        "pensa"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} que era uma boa ideia.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito antes de tomar a decisão.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} na estratégia correta para o projeto.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} sobre o que falou ontem.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} nas consequências de suas ações.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} em viajar nas férias.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} sobre a festa de aniversário.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e Ana {blank} que era uma boa escolha.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O professor {blank} em como motivar os alunos.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós todos {blank} na possibilidade de um acampamento.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "pensamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} em como vamos organizar o projeto.",
@@ -168,7 +188,8 @@
       "answers": [
         "pensarei",
         "vou pensar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} nas soluções para os problemas.",
@@ -177,7 +198,8 @@
       "answers": [
         "pensará",
         "vai pensar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} juntos sobre a viagem nas próximas semanas.",
@@ -186,7 +208,8 @@
       "answers": [
         "pensarão",
         "vão pensar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana e eu {blank} na estratégia para o próximo ano.",
@@ -195,7 +218,8 @@
       "answers": [
         "pensaremos",
         "vamos pensar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} em como pode melhorar seu desempenho.",
@@ -204,7 +228,8 @@
       "answers": [
         "pensará",
         "vai pensar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} em novas ideias para a apresentação.",
@@ -213,7 +238,8 @@
       "answers": [
         "pensaremos",
         "vamos pensar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} em um bom plano para o evento.",
@@ -222,7 +248,8 @@
       "answers": [
         "pensaremos",
         "vamos pensar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} na importância da colaboração.",
@@ -231,7 +258,8 @@
       "answers": [
         "pensarão",
         "vão pensar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} em um jeito de economizar mais.",
@@ -240,7 +268,8 @@
       "answers": [
         "pensará",
         "vai pensar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} em como vão se preparar para o exame.",
@@ -249,7 +278,8 @@
       "answers": [
         "pensarão",
         "vão pensar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

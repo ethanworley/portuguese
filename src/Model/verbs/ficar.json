@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "fico"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} ansiosa para a festa.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "fica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} na casa dos meus pais este fim de semana.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "ficamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} sempre ocupado com o trabalho.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "fica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} juntos há um bom tempo.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "ficam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} com dúvida sobre a prova.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "fica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} no mesmo grupo de trabalho.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "ficamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana e você {blank} bem informados sobre o projeto.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "ficam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meus amigos {blank} animados para a viagem.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "ficam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} com a gente no próximo encontro?",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "fica"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} em casa durante o final de semana passado.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fiquei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} aborrecida com a situação.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} satisfeitos com os resultados do trabalho.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} contente ao receber os amigos.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} em dúvida sobre a decisão.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} juntos durante a festa.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} admirados com a apresentação.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} felizes com a notícia.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} muito emocionada com o resultado.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} muito empolgadas com o brinquedo novo.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ficaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} no hotel para a próxima conferência.",
@@ -168,7 +188,8 @@
       "answers": [
         "ficarei",
         "vou ficar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} em casa durante as férias.",
@@ -177,7 +198,8 @@
       "answers": [
         "ficará",
         "vai ficar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} felizes com a nova situação.",
@@ -186,7 +208,8 @@
       "answers": [
         "ficaremos",
         "vamos ficar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} ansiosos para o evento.",
@@ -195,7 +218,8 @@
       "answers": [
         "ficarão",
         "vão ficar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} no trabalho até mais tarde.",
@@ -204,7 +228,8 @@
       "answers": [
         "ficará",
         "vai ficar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "A Maria e o João {blank} juntos no próximo semestre.",
@@ -213,7 +238,8 @@
       "answers": [
         "ficarão",
         "vão ficar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e a Ana {blank} muito ocupados no futuro.",
@@ -222,7 +248,8 @@
       "answers": [
         "ficaremos",
         "vamos ficar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} em contato após a apresentação.",
@@ -231,7 +258,8 @@
       "answers": [
         "ficarão",
         "vão ficar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} surpresos com a notícia.",
@@ -240,7 +268,8 @@
       "answers": [
         "ficaremos",
         "vamos ficar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ele {blank} com muitas perguntas após a reunião.",
@@ -249,7 +278,8 @@
       "answers": [
         "ficará",
         "vai ficar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

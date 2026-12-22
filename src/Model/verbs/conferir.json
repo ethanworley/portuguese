@@ -6,8 +6,9 @@
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
-        "confirmei"
-      ]
+        "conferi"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todas as contas do mês passado.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os detalhes do projeto juntos.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o seu [e-mail] antes de enviar.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} as respostas antes da prova.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} as informações com os responsáveis.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ele {blank} o horário do voo antes de viajar.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} os documentos no prazo estipulado.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} a lista de convidados para o evento.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A equipe {blank} todos os requisitos do projeto.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conferiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a apresentação na próxima reunião.",
@@ -88,7 +98,8 @@
       "answers": [
         "conferirei",
         "vou conferir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} os detalhes antes do evento.",
@@ -97,7 +108,8 @@
       "answers": [
         "conferirá",
         "vai conferir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} todas as informações necessárias.",
@@ -106,7 +118,8 @@
       "answers": [
         "conferirá",
         "vai conferir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o relatório final antes da entrega.",
@@ -115,7 +128,8 @@
       "answers": [
         "conferiremos",
         "vamos conferir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a lista de convidados amanhã.",
@@ -124,7 +138,8 @@
       "answers": [
         "conferirão",
         "vão conferir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} as datas antes de fechar o contrato.",
@@ -133,7 +148,8 @@
       "answers": [
         "conferirão",
         "vão conferir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} os resultados do exame [quinta-feira].",
@@ -142,7 +158,8 @@
       "answers": [
         "conferirá",
         "vai conferir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e Ana {blank} as grades das aulas no próximo mês.",
@@ -151,7 +168,8 @@
       "answers": [
         "conferirão",
         "vão conferir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedrinho {blank} tudo que for importante na reunião.",
@@ -160,7 +178,8 @@
       "answers": [
         "conferirá",
         "vai conferir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} os valores do orçamento amanhã.",
@@ -169,7 +188,8 @@
       "answers": [
         "conferiremos",
         "vamos conferir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} sempre os meus [e-mails] antes de enviá-los.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "confiro"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} as informações importantes no relatório.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "confere"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} os resultados do exame cuidadosamente.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "confere"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as contas uma vez por mês.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "conferimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a lista de convidados para a festa.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "conferem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} a agenda dos compromissos diários.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "confere"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} os horários do transporte público.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "conferimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana {blank} os ingredientes da receita antes de começar a cozinhar.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "confere"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} o relatório antes da apresentação.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "conferem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} as provas de segurança constantemente.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "conferem"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

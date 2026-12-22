@@ -8,7 +8,8 @@
       "answers": [
         "lançarei",
         "vou lançar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a coleção de verão no mês que vem.",
@@ -17,7 +18,8 @@
       "answers": [
         "lançará",
         "vai lançar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ele {blank} a campanha publicitária em março.",
@@ -26,7 +28,8 @@
       "answers": [
         "lançará",
         "vai lançar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o site reformulado em breve.",
@@ -35,7 +38,8 @@
       "answers": [
         "lançaremos",
         "vamos lançar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a nova linha de roupas na próxima estação.",
@@ -44,7 +48,8 @@
       "answers": [
         "lançarão",
         "vão lançar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} o seu primeiro livro ainda este ano.",
@@ -53,7 +58,8 @@
       "answers": [
         "lançará",
         "vai lançar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} um projeto interessante no próximo semestre.",
@@ -62,7 +68,8 @@
       "answers": [
         "lançarão",
         "vão lançar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A empresa {blank} uma nova plataforma digital em julho.",
@@ -71,7 +78,8 @@
       "answers": [
         "lançará",
         "vai lançar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} uma ideia inovadora no nosso trabalho.",
@@ -80,7 +88,8 @@
       "answers": [
         "lançaremos",
         "vamos lançar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} uma série de produtos ecológicos no próximo ano.",
@@ -89,7 +98,8 @@
       "answers": [
         "lançarão",
         "vão lançar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um novo projeto este mês.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "lanço"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um produto inovador agora.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "lança"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} uma campanha publicitária hoje.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "lançamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os detalhes da apresentação nesta semana.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "lança"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} uma nova coleção de roupas no verão.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "lança"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} um aplicativo de sucesso atualmente.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "lançam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} a iniciativa juntos.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "lançamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e sua equipe {blank} um serviço diferenciado na próxima reunião.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "lançam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Minha amiga {blank} um curso online agora.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "lança"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} novidades empolgantes para os clientes.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "lançamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Nós {blank} um novo produto na última reunião.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} a campanha de marketing ontem.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} a atualização do software antes do prazo.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o livro novo na feira.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lancei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} o filme no final do mês passado.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a sua nova coleção de arte na última semana.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} a nova versão do aplicativo recentemente.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} nosso projeto juntos no semestre passado.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu e você {blank} a nova ideia na reunião anterior.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Elas {blank} a nova linha de roupas no desfile.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lançaram"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

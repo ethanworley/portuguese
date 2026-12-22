@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explorei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as opções de viagem disponíveis.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explorou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a cultura local quando viajamos.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "exploramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as belezas naturais da região no verão passado.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "exploraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} várias trilhas na montanha.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explorou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} o museu durante sua visita à cidade.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explorou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} diferentes áreas da cidade.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "exploramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o mercado local no fim de semana.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "exploraram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A equipe {blank} as opções de investimento antes de decidir.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explorou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Simon {blank} os novos restauantes da cidade na última visita.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "explorou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} novos destinos todo mês.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "exploro"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} várias opções de viagem.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "explora"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o centro da cidade frequentemente.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "exploramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a cultura local durante o feriado.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "exploram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} novas trilhas na montanha.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "explora"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} as belezas da natureza todos os dias.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "explora"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} diferentes métodos de aprendizado.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "exploramos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} o parque durante a tarde.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "exploram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} as opções de emprego na cidade.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "explora"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} as novas tecnologias na escola.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "exploram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} a nova área do parque no próximo mês.",
@@ -168,7 +188,8 @@
       "answers": [
         "exploraremos",
         "vamos explorar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} as montanhas na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "explorarei",
         "vou explorar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a cidade antiga depois das férias.",
@@ -186,7 +208,8 @@
       "answers": [
         "explorará",
         "vai explorar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} o museu novo no próximo domingo.",
@@ -195,7 +218,8 @@
       "answers": [
         "explorará",
         "vai explorar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a floresta na próxima primavera.",
@@ -204,7 +228,8 @@
       "answers": [
         "explorarão",
         "vão explorar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} novos lugares na viagem de férias.",
@@ -213,7 +238,8 @@
       "answers": [
         "exploraremos",
         "vamos explorar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} as tradições da região no verão.",
@@ -222,7 +248,8 @@
       "answers": [
         "explorará",
         "vai explorar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} as opções de turismo na próxima reunião.",
@@ -231,7 +258,8 @@
       "answers": [
         "explorarão",
         "vão explorar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} novos restaurantes na cidade.",
@@ -240,7 +268,8 @@
       "answers": [
         "exploraremos",
         "vamos explorar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Elas {blank} as belezas naturais do país nas férias.",
@@ -249,7 +278,8 @@
       "answers": [
         "explorarão",
         "vão explorar"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

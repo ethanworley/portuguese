@@ -8,7 +8,8 @@
       "answers": [
         "falarei",
         "vou falar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com o gerente no próximo encontro.",
@@ -17,7 +18,8 @@
       "answers": [
         "falará",
         "vai falar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} sobre os planos para o feriado na sexta-feira.",
@@ -26,7 +28,8 @@
       "answers": [
         "falaremos",
         "vamos falar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a verdade para ele na próxima oportunidade.",
@@ -35,7 +38,8 @@
       "answers": [
         "falará",
         "vai falar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} com os clientes na próxima reunião.",
@@ -44,7 +48,8 @@
       "answers": [
         "falarão",
         "vão falar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} sobre suas ideias na conferência no próximo mês.",
@@ -53,7 +58,8 @@
       "answers": [
         "falará",
         "vai falar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} sobre a viagem no próximo encontro.",
@@ -62,7 +68,8 @@
       "answers": [
         "falaremos",
         "vamos falar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} com o time sobre as novas metas.",
@@ -71,7 +78,8 @@
       "answers": [
         "falarão",
         "vão falar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e você {blank} sobre o evento amanhã.",
@@ -80,7 +88,8 @@
       "answers": [
         "falarão",
         "vão falar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} com meus amigos sobre a festa no próximo sábado.",
@@ -89,7 +98,8 @@
       "answers": [
         "falarei",
         "vou falar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} com você sobre o projeto ontem.",
@@ -97,7 +107,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} com o professor sobre a prova na semana passada.",
@@ -105,7 +116,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} sobre as férias durante o jantar anteontem.",
@@ -113,7 +125,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} com seu amigo sobre a viagem recentemente.",
@@ -121,7 +134,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Lucas {blank} com a gerente sobre a apresentação na sexta-feira passada.",
@@ -129,7 +143,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} sobre seus planos para o futuro antes do almoço.",
@@ -137,7 +152,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} sobre a situação atual no encontro.",
@@ -145,7 +161,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} com a equipe sobre as novas diretrizes na segunda-feira.",
@@ -153,7 +170,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} sobre seus brinquedos novos no playground.",
@@ -161,7 +179,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} para mim sobre a sua experiência na conferência.",
@@ -169,7 +188,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "falou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} com meus amigos todos os dias.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "falo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} muito bem em público.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "fala"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} sobre o projeto na reunião.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "fala"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} frequentemente sobre nossas ideias.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "falamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} três idiomas diferentes.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "fala"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} a verdade sempre.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "falam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Elas {blank} com entusiasmo na apresentação.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "falam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu pai {blank} muito sobre suas experiências.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "fala"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} sobre os planos de viagem.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "falamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e seu irmão {blank} sobre o futuro.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "falam"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

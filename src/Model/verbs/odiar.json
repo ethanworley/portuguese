@@ -6,24 +6,27 @@
       "verb": "odiar",
       "tense": "presente",
       "answers": [
-        "odio"
-      ]
+        "odeio"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} esperar por muito tempo.",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
-        "odia"
-      ]
+        "odeia"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} que as pessoas não respeitem as regras.",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
-        "odia"
-      ]
+        "odeia"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} festas barulhentas.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "odiamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} acordar cedo.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "odeiam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} discutir sobre política.",
@@ -47,15 +52,17 @@
       "tense": "presente",
       "answers": [
         "odiamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A Maria {blank} fazer exercícios de matemática.",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
-        "odia"
-      ]
+        "odeia"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os meninos {blank} ir ao cinema.",
@@ -63,23 +70,26 @@
       "tense": "presente",
       "answers": [
         "odeiam"
-      ]
+      ],
+      "person": "eles"
     },
     {
-      "sentence": "Tu {blank} fazer trabalho em grupo.",
+      "sentence": "Você {blank} fazer trabalho em grupo.",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
-        "odias"
-      ]
+        "odeia"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "O João {blank} o trânsito caótico da cidade.",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
-        "odia"
-      ]
+        "odeia"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o filme que você recomendou.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a comida da festa.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o clima daquela cidade.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a nova música que lançaram.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} a apresentação do projeto.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} a ideia de mudar de trabalho.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} aquele livro que você nos deu.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e eu {blank} a série que assistimos.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a forma como ele falou com você.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Francisco {blank} a maneira como as coisas foram organizadas.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "odiou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o calor do verão.",
@@ -168,7 +188,8 @@
       "answers": [
         "odiarei",
         "vou odiar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} esperar por muito tempo.",
@@ -177,7 +198,8 @@
       "answers": [
         "odiará",
         "vai odiar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} pessoas que não ajudam.",
@@ -186,7 +208,8 @@
       "answers": [
         "odiaremos",
         "vamos odiar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} ter que acordar cedo.",
@@ -195,7 +218,8 @@
       "answers": [
         "odiará",
         "vai odiar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a chuva no inverno.",
@@ -204,7 +228,8 @@
       "answers": [
         "odiarão",
         "vão odiar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} quando não há luz.",
@@ -213,7 +238,8 @@
       "answers": [
         "odiará",
         "vai odiar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} mesmo assim.",
@@ -222,7 +248,8 @@
       "answers": [
         "odiaremos",
         "vamos odiar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a pressão do trabalho.",
@@ -231,7 +258,8 @@
       "answers": [
         "odiarão",
         "vão odiar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e você {blank} as longas filas.",
@@ -240,7 +268,8 @@
       "answers": [
         "odiarão",
         "vão odiar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} as reuniões sem propósito.",
@@ -249,7 +278,8 @@
       "answers": [
         "odiaremos",
         "vamos odiar"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

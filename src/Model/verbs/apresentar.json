@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} os resultados da pesquisa ontem.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você {blank} o seu trabalho na reunião anterior.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a proposta ao cliente na sexta-feira.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} as soluções na conferência recente.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} o novo produto na feira.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a ideia no encontro de ontem.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a estratégia na última reunião.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} a proposta de parceria na terça-feira.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o relatório no seminário no mês passado.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "apresentei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} o projeto na semana que vem.",
@@ -88,7 +98,8 @@
       "answers": [
         "apresentarei",
         "vou apresentar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os resultados da pesquisa amanhã.",
@@ -97,7 +108,8 @@
       "answers": [
         "apresentará",
         "vai apresentar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a nova campanha no próximo mês.",
@@ -106,7 +118,8 @@
       "answers": [
         "apresentaremos",
         "vamos apresentar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os alunos ao professor na próxima reunião.",
@@ -115,7 +128,8 @@
       "answers": [
         "apresentará",
         "vai apresentar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o espetáculo nas férias.",
@@ -124,7 +138,8 @@
       "answers": [
         "apresentarão",
         "vão apresentar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} o seu trabalho na conferência.",
@@ -133,7 +148,8 @@
       "answers": [
         "apresentará",
         "vai apresentar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} as novidades no evento na semana que vem.",
@@ -142,7 +158,8 @@
       "answers": [
         "apresentarão",
         "vão apresentar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} a proposta para o cliente.",
@@ -151,7 +168,8 @@
       "answers": [
         "apresentaremos",
         "vamos apresentar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A equipe {blank} os resultados do projeto na sexta-feira.",
@@ -160,7 +178,8 @@
       "answers": [
         "apresentará",
         "vai apresentar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} as novas ideias para a empresa.",
@@ -169,7 +188,8 @@
       "answers": [
         "apresentaremos",
         "vamos apresentar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o projeto para a equipe.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "apresento"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} suas ideias na reunião.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "apresenta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o trabalho durante a conferência.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "apresentamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} soluções inovadoras para o problema.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "apresenta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o relatório na próxima semana.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "apresentam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} suas pesquisas na aula.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "apresenta"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} novidades sobre o projeto.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "apresentamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} um novo produto em breve.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "apresentamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} suas apresentações no festival.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "apresentam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Todos nós {blank} sugestões para o evento.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "apresentamos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

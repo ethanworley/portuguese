@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fiz"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um bolo de chocolate para o aniversário.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fez"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a tarefa juntos no sábado.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fizemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a mudança de planos de última hora.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fez"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} uma apresentação excelente na reunião.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fizeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} um excelente trabalho no projeto.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fez"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro e eu {blank} a reserva do hotel para as férias.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fizemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a inscrição para o curso ontem.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fizeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} um plano de ação para o projeto.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fizemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana {blank} uma viagem incrível no último mês.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "fez"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o trabalho de casa todos os dias.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "faço"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} um excelente ponto sobre o projeto.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "faz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} as compras no supermercado.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "faz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o planejamento para as férias.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "fazemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} exercícios todos os dias.",
@@ -119,15 +133,17 @@
       "tense": "presente",
       "answers": [
         "fazem"
-      ]
+      ],
+      "person": "eles"
     },
     {
-      "sentence": "Tu {blank} muito bem na apresentação.",
+      "sentence": "Você {blank} um ótimo trabalho nas apresentações.",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
-        "fazes"
-      ]
+        "faz"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "O Paulo {blank} um ótimo trabalho na reunião.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "faz"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As garotas {blank} as atividades da escola juntas.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "fazem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} as malas antes da viagem.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "fazemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} um bom time.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "fazemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o relatório até amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "farei",
         "vou fazer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} uma apresentação incrível na próxima semana.",
@@ -177,7 +198,8 @@
       "answers": [
         "fará",
         "vai fazer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um passeio no parque no domingo.",
@@ -186,7 +208,8 @@
       "answers": [
         "faremos",
         "vamos fazer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a tarefa de casa mais tarde.",
@@ -195,7 +218,8 @@
       "answers": [
         "fará",
         "vai fazer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o que for necessário para ajudar.",
@@ -204,7 +228,8 @@
       "answers": [
         "farão",
         "vão fazer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} os planos para a festa no próximo mês.",
@@ -213,7 +238,8 @@
       "answers": [
         "fará",
         "vai fazer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} uma nova receita de bolo.",
@@ -222,7 +248,8 @@
       "answers": [
         "faremos",
         "vamos fazer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a reunião na próxima sexta-feira.",
@@ -231,7 +258,8 @@
       "answers": [
         "farão",
         "vão fazer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A professora {blank} uma revisão para o exame.",
@@ -240,7 +268,8 @@
       "answers": [
         "fará",
         "vai fazer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} uma parceria para o projeto.",
@@ -249,7 +278,8 @@
       "answers": [
         "faremos",
         "vamos fazer"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

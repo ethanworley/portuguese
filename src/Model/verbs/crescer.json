@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "cresço"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} bastante em suas habilidades de desenho.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "cresce"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos em conhecimento todos os dias.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "crescemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} muito em seu trabalho este ano.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "cresce"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} como pessoas a cada projeto que fazem.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "crescem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Maria {blank} em responsabilidade na equipe.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "cresce"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} mais próximos ao longo do tempo.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "crescemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "As crianças {blank} rápido em altura durante o verão.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "crescem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} em experiência ao longo dos anos.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "crescemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela sempre {blank} ao aprender coisas novas.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "cresce"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} muito desde o último verão.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cresci"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} bastante durante o período escolar.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cresceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos no último ano.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "crescemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} muito como profissional nos últimos meses.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cresceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} felizes após a promoção.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cresceram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} em conhecimento ao longo do curso.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cresceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Carlos e eu {blank} muito em nossa amizade.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "crescemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e João {blank} muito nesse projeto.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cresceram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "As crianças {blank} muito nos últimos meses.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cresceram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} entre os melhores alunos da classe.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "cresceu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} muito nesta nova escola.",
@@ -168,7 +188,8 @@
       "answers": [
         "crescerei",
         "vou crescer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} bastante na carreira nos próximos anos.",
@@ -177,7 +198,8 @@
       "answers": [
         "crescerá",
         "vai crescer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos como equipe para melhorar os resultados.",
@@ -186,7 +208,8 @@
       "answers": [
         "cresceremos",
         "vamos crescer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} muito em responsabilidade a partir do próximo mês.",
@@ -195,7 +218,8 @@
       "answers": [
         "crescerão",
         "vão crescer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} em sabedoria e experiência ao longo do tempo.",
@@ -204,7 +228,8 @@
       "answers": [
         "crescerá",
         "vai crescer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} forte juntos para superar desafios.",
@@ -213,7 +238,8 @@
       "answers": [
         "cresceremos",
         "vamos crescer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Elas {blank} em número e influência no mercado.",
@@ -222,7 +248,8 @@
       "answers": [
         "crescerão",
         "vão crescer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu filho {blank} bastante nos próximos meses.",
@@ -231,7 +258,8 @@
       "answers": [
         "crescerá",
         "vai crescer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos diante das dificuldades.",
@@ -240,7 +268,8 @@
       "answers": [
         "cresceremos",
         "vamos crescer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} em conhecimento após a nova experiência.",
@@ -249,7 +278,8 @@
       "answers": [
         "crescerão",
         "vão crescer"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

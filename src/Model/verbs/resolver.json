@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolvi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a situação diplomática ontem.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolveu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as pendências na semana passada.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolvemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} todos os desafios do projeto.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolveram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} a questão da manutenção do carro.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolveu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e Maria {blank} o impasse na negociação.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolvemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A equipe {blank} os conflitos internos de forma eficiente.",
@@ -55,15 +61,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolveu"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Tu {blank} o problema de matemática rapidamente.",
+      "sentence": "Você {blank} o problema de matemática rapidamente.",
       "verb": "resolver",
       "tense": "pretérito perfeito",
       "answers": [
-        "resolveste"
-      ]
+        "resolveu"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a situação antes da reunião.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolveram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana e eu {blank} o desafio e conseguimos levar a cabo.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "resolvemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} o problema até amanhã.",
@@ -88,7 +98,8 @@
       "answers": [
         "resolverei",
         "vou resolver"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} a situação antes do prazo.",
@@ -97,7 +108,8 @@
       "answers": [
         "resolverá",
         "vai resolver"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} todos os desafios com calma.",
@@ -106,7 +118,8 @@
       "answers": [
         "resolverá",
         "vai resolver"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as questões pendentes nesta reunião.",
@@ -115,7 +128,8 @@
       "answers": [
         "resolveremos",
         "vamos resolver"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a disputa no próximo mês.",
@@ -124,7 +138,8 @@
       "answers": [
         "resolverão",
         "vão resolver"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} o que for preciso para ajudar.",
@@ -133,7 +148,8 @@
       "answers": [
         "resolveremos",
         "vamos resolver"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} as pendências logo mais.",
@@ -142,7 +158,8 @@
       "answers": [
         "resolverá",
         "vai resolver"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro e Ana {blank} as dúvidas amanhã.",
@@ -151,7 +168,8 @@
       "answers": [
         "resolverão",
         "vão resolver"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A equipe {blank} as questões mais urgentes até o final do dia.",
@@ -160,7 +178,8 @@
       "answers": [
         "resolverá",
         "vai resolver"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} esse problema em breve.",
@@ -169,7 +188,8 @@
       "answers": [
         "resolverão",
         "vão resolver"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} os problemas de matemática para a prova.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "resolvo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} todas as questões durante a aula.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "resolve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} os desafios da empresa com eficiência.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "resolve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as pendências antes do deadline.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "resolvemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os conflitos de maneira rápida.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "resolvem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} o problema de engenharia sozinho.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "resolve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} as questões do projeto juntas.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "resolvemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a situação complicada de forma legal.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "resolvem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} as dificuldades com paciência.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "resolve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e você {blank} os problemas na reunião.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "resolvem"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

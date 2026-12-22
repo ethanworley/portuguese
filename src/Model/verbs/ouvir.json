@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "ouço"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} o que eu estou dizendo?",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "ouve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} um podcast todas as manhãs.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "ouve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as notícias na rádio.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "ouvimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a música nova da banda.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "ouvem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} muito bem a explicação do professor.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "ouve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} o que está acontecendo?",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "ouvem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} as instruções cuidadosamente.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "ouve"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o som do mar na praia.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "ouvimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} a conversa entre os colegas.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "ouvem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} as músicas novas do artista.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouvi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a conversa entre os amigos.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouviu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o anúncio na rádio ontem.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouvimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a notícia sobre a festa?",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouviu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os conselhos do professor.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouviram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} o que a sua mãe disse.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouviu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e Maria {blank} a apresentação.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouviram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} a frase corretamente.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouvimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ana {blank} a música que você recomendou.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouviu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o barulho na sala ao lado.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "ouvimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a música nova que você recomendou.",
@@ -168,7 +188,8 @@
       "answers": [
         "ouvirei",
         "vou ouvir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} atentamente as instruções do professor.",
@@ -177,7 +198,8 @@
       "answers": [
         "ouvirá",
         "vai ouvir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as novidades no encontro de amanhã.",
@@ -186,7 +208,8 @@
       "answers": [
         "ouviremos",
         "vamos ouvir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} um ótimo podcast na próxima semana.",
@@ -195,7 +218,8 @@
       "answers": [
         "ouvirá",
         "vai ouvir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o novo álbum da banda que amam.",
@@ -204,7 +228,8 @@
       "answers": [
         "ouvirão",
         "vão ouvir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} as notícias que todos comentam.",
@@ -213,7 +238,8 @@
       "answers": [
         "ouvirá",
         "vai ouvir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} a conferência online na sexta-feira.",
@@ -222,7 +248,8 @@
       "answers": [
         "ouviremos",
         "vamos ouvir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o que eu disse na última reunião?",
@@ -231,7 +258,8 @@
       "answers": [
         "ouvirão",
         "vão ouvir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} as explicações do professor com atenção.",
@@ -240,7 +268,8 @@
       "answers": [
         "ouvirei",
         "vou ouvir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as melodias antes do show.",
@@ -249,7 +278,8 @@
       "answers": [
         "ouvirá",
         "vai ouvir"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

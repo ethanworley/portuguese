@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluí"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todas as tarefas da lista.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a reunião antes do almoço.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a apresentação com sucesso.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Carlos e Ana {blank} a compra do apartamento.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluíram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a leitura do livro que você indicou.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluí"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} o curso na semana passada.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluíram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} a reforma da casa.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "O time {blank} o campeonato com vitória.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} a apresentação antes do prazo.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "concluiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o projeto até o fim da semana.",
@@ -88,7 +98,8 @@
       "answers": [
         "concluirei",
         "vou concluir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os estudos no próximo mês.",
@@ -97,7 +108,8 @@
       "answers": [
         "concluirá",
         "vai concluir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a apresentação na próxima sexta-feira.",
@@ -106,7 +118,8 @@
       "answers": [
         "concluiremos",
         "vamos concluir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as correções até amanhã.",
@@ -115,7 +128,8 @@
       "answers": [
         "concluirão",
         "vão concluir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a leitura do livro esta semana.",
@@ -124,7 +138,8 @@
       "answers": [
         "concluirá",
         "vai concluir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e João {blank} o curso no final do semestre.",
@@ -133,7 +148,8 @@
       "answers": [
         "concluirão",
         "vão concluir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a tarefa juntos na próxima aula.",
@@ -142,7 +158,8 @@
       "answers": [
         "concluiremos",
         "vamos concluir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} a análise dos dados em breve.",
@@ -151,7 +168,8 @@
       "answers": [
         "concluirá",
         "vai concluir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} a viagem de estudos até o final do ano.",
@@ -160,7 +178,8 @@
       "answers": [
         "concluirão",
         "vão concluir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} sua formação universitária em dezembro.",
@@ -169,7 +188,8 @@
       "answers": [
         "concluirá",
         "vai concluir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} meu trabalho antes do prazo.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "concluo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} suas tarefas diárias com eficiência.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "conclui"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} o projeto de arte para a escola.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "conclui"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a reunião a tempo.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "concluímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os estudos para o exame final.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "concluem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o relatório com dedicação.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "conclui"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} o trabalho juntos.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "concluímos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} suas obrigações diárias sem falta.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "conclui"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} as próximas etapas do projeto.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "concluem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} as metas do mês.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "concluímos"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

@@ -6,8 +6,9 @@
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
-        "saiba"
-      ]
+        "soube"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a resposta correta na prova.",
@@ -15,15 +16,17 @@
       "tense": "pretérito perfeito",
       "answers": [
         "soube"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} da festa surpresa no sábado.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
-        "soube"
-      ]
+        "soubemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} da nova regra do jogo?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "soube"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} que precisava estudar mais.",
@@ -39,31 +43,35 @@
       "tense": "pretérito perfeito",
       "answers": [
         "soube"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} como resolver o problema.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
-        "soubem"
-      ]
+        "souberam"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} que a reunião foi cancelada.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
-        "soubermos"
-      ]
+        "soubemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} do novo projeto ontem.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
-        "soube"
-      ]
+        "soubemos"
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Mariana {blank} que tinha que trazer o relatório.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "soube"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} quais eram as opções disponíveis.",
@@ -79,16 +88,18 @@
       "tense": "pretérito perfeito",
       "answers": [
         "souberam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a resposta para a prova amanhã.",
       "verb": "saber",
       "tense": "futuro",
       "answers": [
-        "saberai",
+        "saberei",
         "vou saber"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a verdade sobre o projeto na próxima reunião.",
@@ -97,7 +108,8 @@
       "answers": [
         "saberá",
         "vai saber"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} se precisamos comprar mais materiais na próxima semana.",
@@ -106,7 +118,8 @@
       "answers": [
         "saberemos",
         "vamos saber"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} os resultados das provas no próximo mês.",
@@ -115,7 +128,8 @@
       "answers": [
         "saberão",
         "vão saber"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Pedro {blank} como jogar o jogo novo na próxima sexta-feira.",
@@ -124,7 +138,8 @@
       "answers": [
         "saberá",
         "vai saber"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e Maria {blank} se o evento foi cancelado até amanhã.",
@@ -133,7 +148,8 @@
       "answers": [
         "saberemos",
         "vamos saber"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as novidades sobre a empresa na próxima visita.",
@@ -142,7 +158,8 @@
       "answers": [
         "saberá",
         "vai saber"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} o que aconteceu na festa no final de semana.",
@@ -151,7 +168,8 @@
       "answers": [
         "saberão",
         "vão saber"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} a resposta correta no teste na próxima semana.",
@@ -160,7 +178,8 @@
       "answers": [
         "saberemos",
         "vamos saber"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Carlos {blank} as regras do jogo até sábado.",
@@ -169,7 +188,8 @@
       "answers": [
         "saberá",
         "vai saber"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a resposta correta para a pergunta.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "sei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} onde fica a biblioteca.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "sabe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} que o evento foi cancelado.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "sabemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a data da festa de aniversário.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "sabe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} como chegar ao restaurante.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "sabem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} que o filme começa às oito.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "sabe"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} que precisamos estudar.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "sabemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Carlos {blank} todas as respostas do teste.",
@@ -233,15 +260,17 @@
       "tense": "presente",
       "answers": [
         "sabe"
-      ]
+      ],
+      "person": "ele"
     },
     {
-      "sentence": "Tu {blank} como jogar futebol.",
+      "sentence": "Você {blank} como jogar futebol.",
       "verb": "saber",
       "tense": "presente",
       "answers": [
-        "sabes"
-      ]
+        "sabe"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Joana e Luiza {blank} que vão viajar amanhã.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "sabem"
-      ]
+      ],
+      "person": "eles"
     }
   ]
 }

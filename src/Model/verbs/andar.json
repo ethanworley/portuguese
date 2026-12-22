@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "ando"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} pela cidade com seus amigos.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "anda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos para o trabalho.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "andamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} muito bem na trilha.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "anda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} na escola após as aulas.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "andam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} com seus filhos no parque.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "anda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Carlos e eu {blank} todos os sábados na praia.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "andamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e Maria {blank} pelo centro da cidade.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "andam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} de bicicleta para a escola.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "anda"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} para o restaurante frequentemente.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "andamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} na praia durante as férias.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} pelo parque com seu cachorro.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} por toda a cidade no sábado.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} muito no último encontro.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} até a escola ontem.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} com os amigos no parque.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} na feira no domingo passado.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} pela montanha antes da tempestade.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} juntos para ver o pôr do sol.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} pela casa procurando suas chaves.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "andou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} pelo parque amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "andarei",
         "vou andar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} na praia no próximo fim de semana.",
@@ -177,16 +198,18 @@
       "answers": [
         "andará",
         "vai andar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} por Lisboa durante as férias.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
-        "andearemos",
+        "andaremos",
         "vamos andar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} na festa amanhã à noite.",
@@ -195,7 +218,8 @@
       "answers": [
         "andará",
         "vai andar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} até o centro no domingo.",
@@ -204,7 +228,8 @@
       "answers": [
         "andarão",
         "vão andar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} pela cidade no próximo mês.",
@@ -213,7 +238,8 @@
       "answers": [
         "andaremos",
         "vamos andar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} no parque mais tarde.",
@@ -222,7 +248,8 @@
       "answers": [
         "andaremos",
         "vamos andar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} a pé para a escola amanhã.",
@@ -231,7 +258,8 @@
       "answers": [
         "andará",
         "vai andar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As crianças {blank} no passeio de sábado.",
@@ -240,7 +268,8 @@
       "answers": [
         "andarão",
         "vão andar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} com seus amigos no parque na próxima semana.",
@@ -249,7 +278,8 @@
       "answers": [
         "andará",
         "vai andar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entreguei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} os presentes para a festa.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as chaves do carro na semana passada.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a carta que eu te pedi?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os professores {blank} as tarefas corrigidas aos alunos.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} os documentos antes do prazo.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e João {blank} os resultados da pesquisa juntos.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} os formulários preenchidos para a reunião.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} as provas na escola.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} o pacote na portaria.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "entregou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} os relatórios todos os dias.",
@@ -87,7 +97,8 @@
       "tense": "presente",
       "answers": [
         "entrego"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as tarefas antes do prazo.",
@@ -95,7 +106,8 @@
       "tense": "presente",
       "answers": [
         "entrega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os presentes na festa de aniversário.",
@@ -103,7 +115,8 @@
       "tense": "presente",
       "answers": [
         "entregamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} sempre seus projetos a tempo.",
@@ -111,7 +124,8 @@
       "tense": "presente",
       "answers": [
         "entrega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os livros na biblioteca.",
@@ -119,7 +133,8 @@
       "tense": "presente",
       "answers": [
         "entregam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} as chaves para o escritório todas as manhãs.",
@@ -127,7 +142,8 @@
       "tense": "presente",
       "answers": [
         "entrega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Lucas {blank} os resultados assim que os recebe.",
@@ -135,7 +151,8 @@
       "tense": "presente",
       "answers": [
         "entrega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Você e eu {blank} as receitas para o jantar.",
@@ -143,7 +160,8 @@
       "tense": "presente",
       "answers": [
         "entregamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} sua apresentação na reunião semanal.",
@@ -151,7 +169,8 @@
       "tense": "presente",
       "answers": [
         "entrega"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} as respostas do exame amanhã.",
@@ -159,7 +178,8 @@
       "tense": "presente",
       "answers": [
         "entregam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} os relatórios amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "entregarei",
         "vou entregar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ana {blank} os presentes no aniversário.",
@@ -177,7 +198,8 @@
       "answers": [
         "entregará",
         "vai entregar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as propostas na próxima reunião.",
@@ -186,7 +208,8 @@
       "answers": [
         "entregaremos",
         "vamos entregar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o feedback sobre o projeto.",
@@ -195,7 +218,8 @@
       "answers": [
         "entregarão",
         "vão entregar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} a documentação até sexta-feira.",
@@ -204,7 +228,8 @@
       "answers": [
         "entregará",
         "vai entregar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} as chaves do carro para você.",
@@ -213,7 +238,8 @@
       "answers": [
         "entregaremos",
         "vamos entregar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} os arquivos antes do prazo.",
@@ -222,7 +248,8 @@
       "answers": [
         "entregará",
         "vai entregar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os resultados aos professores amanhã.",
@@ -231,7 +258,8 @@
       "answers": [
         "entregarão",
         "vão entregar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} o equipamento na próxima semana.",
@@ -240,7 +268,8 @@
       "answers": [
         "entregaremos",
         "vamos entregar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "João {blank} a cópia final do relatório hoje.",
@@ -249,7 +278,8 @@
       "answers": [
         "entregará",
         "vai entregar"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

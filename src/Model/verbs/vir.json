@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "vem"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} para o trabalho de bicicleta.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "venho"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ele {blank} à escola todos os dias.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "vem"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} nos visitar [hoje à noite].",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "vem"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} ao parque aos fins de semana.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "vimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} de longe para ver o show.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "vêm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "As crianças {blank} correndo quando ouvem o sino.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "vêm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} juntos para a festa?",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "vimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "O trem {blank} às 8 horas.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "vem"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} para o almoço?",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "vêm"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} ao mercado ontem à tarde.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vim"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} me ajudar na mudança?",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "veio"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} juntos para a conferência semana passada.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} de carro para o casamento.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vieram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ana {blank} visitar seus avós no domingo.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "veio"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e Maria {blank} cedo para a aula ontem.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vieram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} ao parque aproveitar o dia ensolarado.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "viemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} correndo quando ouviram a notícia.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vieram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o mais rápido que pude.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vim"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Vocês {blank} participar do evento na sexta-feira?",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "vieram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} visitar meus pais no próximo mês.",
@@ -168,7 +188,8 @@
       "answers": [
         "virei",
         "vou vir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} para a festa amanhã.",
@@ -177,7 +198,8 @@
       "answers": [
         "virá",
         "vai vir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} para o evento especial.",
@@ -186,7 +208,8 @@
       "answers": [
         "viremos",
         "vamos vir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} conhecer a nova casa.",
@@ -195,7 +218,8 @@
       "answers": [
         "virão",
         "vão vir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João e Maria {blank} ao cinema conosco.",
@@ -204,7 +228,8 @@
       "answers": [
         "virão",
         "vão vir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} para a reunião na sexta-feira?",
@@ -213,7 +238,8 @@
       "answers": [
         "virá",
         "vai vir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana {blank} buscar o documento mais tarde.",
@@ -222,7 +248,8 @@
       "answers": [
         "virá",
         "vai vir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} ao casamento?",
@@ -231,7 +258,8 @@
       "answers": [
         "virão",
         "vão vir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu amigo Pedro {blank} me visitar em breve.",
@@ -240,7 +268,8 @@
       "answers": [
         "virá",
         "vai vir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} aqui amanhã às 9h.",
@@ -249,7 +278,8 @@
       "answers": [
         "viremos",
         "vamos vir"
-      ]
+      ],
+      "person": "nós"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "answers": [
         "conseguirei",
         "vou conseguir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} um novo emprego logo mais.",
@@ -17,7 +18,8 @@
       "answers": [
         "conseguirá",
         "vai conseguir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} terminar o projeto até sexta-feira.",
@@ -26,7 +28,8 @@
       "answers": [
         "conseguiremos",
         "vamos conseguir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} resolver esse problema rapidamente.",
@@ -35,7 +38,8 @@
       "answers": [
         "conseguirá",
         "vai conseguir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} encontrar uma solução para a disputa.",
@@ -44,7 +48,8 @@
       "answers": [
         "conseguirão",
         "vão conseguir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} realizar a tarefa antes do prazo.",
@@ -53,7 +58,8 @@
       "answers": [
         "conseguirá",
         "vai conseguir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} alcançar nossos objetivos no próximo ano.",
@@ -62,7 +68,8 @@
       "answers": [
         "conseguiremos",
         "vamos conseguir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} superar essa dificuldade juntos.",
@@ -71,7 +78,8 @@
       "answers": [
         "conseguirão",
         "vão conseguir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "A Maria {blank} atingir suas metas este ano.",
@@ -80,7 +88,8 @@
       "answers": [
         "conseguirá",
         "vai conseguir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e você {blank} tirar boas notas no exame.",
@@ -89,7 +98,8 @@
       "answers": [
         "conseguiremos",
         "vamos conseguir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} sempre concluir meus projetos a tempo.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "consigo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} obter ajuda dos professores.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "consegue"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} resolver a situação juntos.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "conseguimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} alcançar seus objetivos este ano.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "conseguem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Carlos {blank} superar todos os desafios.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "consegue"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e eu {blank} concluir o trabalho com sucesso.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "conseguimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} praticar o idioma todos os dias.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "consegue"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} manter o foco nos estudos.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "conseguem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Juliana {blank} fazer todos os exercícios de casa.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "consegue"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} participar da conferência anual.",
@@ -169,7 +188,8 @@
       "tense": "presente",
       "answers": [
         "conseguimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} resolver o problema rapidamente.",
@@ -177,7 +197,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "consegui"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} terminar o relatório antes do prazo.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} chegar a tempo ao evento.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} encontrar o caminho certo para o restaurante.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} comprar os ingressos para o show.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Elas {blank} organizar todo o material para a apresentação.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} aprender os novos conceitos rapidamente.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} convencer os diretores a investir no projeto.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela e eu {blank} compartilhar ideias durante a reunião.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "O time {blank} vencer o campeonato este ano.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "conseguiu"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

@@ -7,7 +7,8 @@
       "tense": "presente",
       "answers": [
         "como"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} um lanche saudável agora.",
@@ -15,7 +16,8 @@
       "tense": "presente",
       "answers": [
         "come"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} frutas todos os sábados.",
@@ -23,7 +25,8 @@
       "tense": "presente",
       "answers": [
         "come"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} no restaurante toda sexta-feira.",
@@ -31,7 +34,8 @@
       "tense": "presente",
       "answers": [
         "comemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} pizza nas festas de aniversário.",
@@ -39,7 +43,8 @@
       "tense": "presente",
       "answers": [
         "comem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} juntos no bar.",
@@ -47,7 +52,8 @@
       "tense": "presente",
       "answers": [
         "comemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} um pudim delicioso.",
@@ -55,7 +61,8 @@
       "tense": "presente",
       "answers": [
         "come"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Pedro {blank} bastante em cada refeição.",
@@ -63,7 +70,8 @@
       "tense": "presente",
       "answers": [
         "come"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} bolo de chocolate frequentemente.",
@@ -71,7 +79,8 @@
       "tense": "presente",
       "answers": [
         "comem"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} muito bem para a saúde.",
@@ -79,7 +88,8 @@
       "tense": "presente",
       "answers": [
         "come"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} uma pizza deliciosa ontem à noite.",
@@ -87,7 +97,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} muito bem na festa na semana passada.",
@@ -95,7 +106,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um bolo incrível no aniversário de Maria.",
@@ -103,7 +115,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} frutas frescas durante as férias.",
@@ -111,7 +124,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} sushi na nova restaurante no sábado.",
@@ -119,7 +133,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} um lanche rápido antes da reunião.",
@@ -127,7 +142,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comeu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as massas que você fez na festa.",
@@ -135,7 +151,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comemos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e Ana {blank} um sorvete no parque.",
@@ -143,7 +160,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eles {blank} no restaurante italiano da esquina.",
@@ -151,7 +169,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comeram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} um bom livro enquanto esperava pelo jantar.",
@@ -159,7 +178,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "comi"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} uma salada para o jantar amanhã.",
@@ -168,7 +188,8 @@
       "answers": [
         "comerei",
         "vou comer"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} pizza no sábado à noite.",
@@ -177,7 +198,8 @@
       "answers": [
         "comerá",
         "vai comer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} sobremesa depois do almoço.",
@@ -186,7 +208,8 @@
       "answers": [
         "comerá",
         "vai comer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} sushi no próximo fim de semana.",
@@ -195,7 +218,8 @@
       "answers": [
         "comeremos",
         "vamos comer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eles {blank} um bom jantar na sexta-feira.",
@@ -204,7 +228,8 @@
       "answers": [
         "comerão",
         "vão comer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você e eu {blank} na mesma mesa no restaurante.",
@@ -213,7 +238,8 @@
       "answers": [
         "comeremos",
         "vamos comer"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "O João {blank} uma feijoada no próximo domingo.",
@@ -222,7 +248,8 @@
       "answers": [
         "comerá",
         "vai comer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As meninas {blank} um lanche após a aula.",
@@ -231,7 +258,8 @@
       "answers": [
         "comerão",
         "vão comer"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Meu pai {blank} um doce que ele adora.",
@@ -240,7 +268,8 @@
       "answers": [
         "comerá",
         "vai comer"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "A equipe {blank} todos os pratos do buffet.",
@@ -249,7 +278,8 @@
       "answers": [
         "comerá",
         "vai comer"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "answers": [
         "remarcarei",
         "vou remarcar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} o compromisso para outra data.",
@@ -17,7 +18,8 @@
       "answers": [
         "remarcará",
         "vai remarcar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a consulta para a próxima semana.",
@@ -26,7 +28,8 @@
       "answers": [
         "remarcaremos",
         "vamos remarcar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o encontro para o dia seguinte.",
@@ -35,7 +38,8 @@
       "answers": [
         "remarcará",
         "vai remarcar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a viagem para o próximo mês.",
@@ -44,7 +48,8 @@
       "answers": [
         "remarcarão",
         "vão remarcar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a festa para o sábado.",
@@ -53,7 +58,8 @@
       "answers": [
         "remarcará",
         "vai remarcar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria e eu {blank} o almoço para domingo.",
@@ -62,7 +68,8 @@
       "answers": [
         "remarcaremos",
         "vamos remarcar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a apresentação para a outra semana.",
@@ -71,7 +78,8 @@
       "answers": [
         "remarcarão",
         "vão remarcar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu e você {blank} a aula para amanhã.",
@@ -80,7 +88,8 @@
       "answers": [
         "remarcaremos",
         "vamos remarcar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e as amigas {blank} o passeio para depois.",
@@ -89,7 +98,8 @@
       "answers": [
         "remarcarão",
         "vão remarcar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a nossa reunião para amanhã.",
@@ -97,7 +107,8 @@
       "tense": "presente",
       "answers": [
         "remarco"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Você {blank} o encontro com o cliente na próxima semana.",
@@ -105,7 +116,8 @@
       "tense": "presente",
       "answers": [
         "remarca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ela {blank} os voos para Paris frequentemente.",
@@ -113,7 +125,8 @@
       "tense": "presente",
       "answers": [
         "remarca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a conferência todos os anos.",
@@ -121,7 +134,8 @@
       "tense": "presente",
       "answers": [
         "remarcamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} as atividades do projeto regularmente.",
@@ -129,7 +143,8 @@
       "tense": "presente",
       "answers": [
         "remarcam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ele {blank} os jogos de futebol no calendário.",
@@ -137,7 +152,8 @@
       "tense": "presente",
       "answers": [
         "remarca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Maria {blank} o compromisso dela sempre.",
@@ -145,7 +161,8 @@
       "tense": "presente",
       "answers": [
         "remarca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João e eu {blank} nossas reuniões semanalmente.",
@@ -153,7 +170,8 @@
       "tense": "presente",
       "answers": [
         "remarcamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a visita ao museu para o próximo mês.",
@@ -161,7 +179,8 @@
       "tense": "presente",
       "answers": [
         "remarcam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Laura {blank} os prazos para os projetos atuais.",
@@ -169,15 +188,17 @@
       "tense": "presente",
       "answers": [
         "remarca"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} a minha consulta médica ontem.",
       "verb": "remarcar",
       "tense": "pretérito perfeito",
       "answers": [
-        " remarquei"
-      ]
+        "remarquei"
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a reunião para outra data.",
@@ -185,7 +206,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o jantar para sábado.",
@@ -193,7 +215,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a viagem para a próxima semana.",
@@ -201,7 +224,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a festa de aniversário.",
@@ -209,7 +233,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} o compromisso com o advogado.",
@@ -217,7 +242,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} a consulta com o dentista.",
@@ -225,7 +251,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} o treino para outro horário.",
@@ -233,7 +260,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} o atendimento para amanhã.",
@@ -241,7 +269,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Ela {blank} a aula de yoga para mais tarde.",
@@ -249,7 +278,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "remarcou"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

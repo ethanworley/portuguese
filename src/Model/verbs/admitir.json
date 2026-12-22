@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admiti"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} que estava errada sobre a situação.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} que deveríamos ter agido diferente.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} a verdade para mim no último encontro.",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} suas falhas durante a entrevista.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} ter cometido um erro no relatório.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} sua participação no projeto.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Vocês {blank} as dificuldades enfrentadas.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitiram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Nós {blank} que precisávamos de ajuda para o trabalho.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "A professora {blank} que os alunos estavam certos.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "admitiu"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu {blank} o novo funcionário na próxima semana.",
@@ -88,7 +98,8 @@
       "answers": [
         "admitirei",
         "vou admitir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} todos os candidatos amanhã.",
@@ -97,7 +108,8 @@
       "answers": [
         "admitirá",
         "vai admitir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} vários estagiários no verão.",
@@ -106,7 +118,8 @@
       "answers": [
         "admitiremos",
         "vamos admitir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} novas ideias para o projeto em breve.",
@@ -115,7 +128,8 @@
       "answers": [
         "admitirão",
         "vão admitir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} a proposta na próxima reunião.",
@@ -124,7 +138,8 @@
       "answers": [
         "admitirei",
         "vou admitir"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eles {blank} os erros cometidos na apresentação.",
@@ -133,16 +148,18 @@
       "answers": [
         "admitirão",
         "vão admitir"
-      ]
+      ],
+      "person": "eles"
     },
     {
-      "sentence": "Tu {blank} os desafios do novo projeto amanhã.",
+      "sentence": "Você {blank} os desafios do novo projeto amanhã.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
-        "admitirás",
-        "vais admitir"
-      ]
+        "admitirá",
+        "vai admitir"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Ana e Carla {blank} a necessidade de mudanças na equipe.",
@@ -151,7 +168,8 @@
       "answers": [
         "admitirão",
         "vão admitir"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Você {blank} a verdade sobre o ocorrido na próxima semana.",
@@ -160,7 +178,8 @@
       "answers": [
         "admitirá",
         "vai admitir"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} um novo presidente para a comissão no próximo mês.",
@@ -169,7 +188,8 @@
       "answers": [
         "admitiremos",
         "vamos admitir"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Eu {blank} a verdade sobre o que aconteceu.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "admito"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} que errou na tarefa.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "admite"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} que precisamos de ajuda.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "admitimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} as falhas do projeto.",
@@ -201,23 +224,26 @@
       "tense": "presente",
       "answers": [
         "admite"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} que trabalharam duro para o sucesso.",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
-        "admitam"
-      ]
+        "admitem"
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} a responsabilidade pelo erro.",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
-        "admita"
-      ]
+        "admite"
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} que o plano não está funcionando.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "admitimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} que temos que melhorar.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "admitimos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Maria {blank} que ficou nervosa durante a apresentação.",
@@ -241,15 +269,17 @@
       "tense": "presente",
       "answers": [
         "admite"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Os alunos {blank} a importância da disciplina.",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
-        "admitam"
-      ]
+        "admitem"
+      ],
+      "person": "eles"
     }
   ]
 }

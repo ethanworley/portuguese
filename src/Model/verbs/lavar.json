@@ -7,7 +7,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavei"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} a roupa para a festa.",
@@ -15,7 +16,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} os pratos após o jantar.",
@@ -23,7 +25,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o carro do seu irmão?",
@@ -31,7 +34,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "João {blank} as mãos antes de comer.",
@@ -39,7 +43,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} a casa no final de semana.",
@@ -47,7 +52,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria e eu {blank} a lençol da cama.",
@@ -55,7 +61,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} os tênis depois da corrida.",
@@ -63,7 +70,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela {blank} a cortina que estava suja.",
@@ -71,7 +79,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavou"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} os utensílios na pia.",
@@ -79,7 +88,8 @@
       "tense": "pretérito perfeito",
       "answers": [
         "lavaram"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o carro no sábado.",
@@ -88,7 +98,8 @@
       "answers": [
         "lavarei",
         "vou lavar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as roupas antes da viagem.",
@@ -97,7 +108,8 @@
       "answers": [
         "lavará",
         "vai lavar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} a varanda no próximo mês.",
@@ -106,7 +118,8 @@
       "answers": [
         "lavaremos",
         "vamos lavar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Vocês {blank} a mesa para o jantar amanhã.",
@@ -115,7 +128,8 @@
       "answers": [
         "lavarão",
         "vão lavar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Os meninos {blank} o cachorro no domingo.",
@@ -124,7 +138,8 @@
       "answers": [
         "lavarão",
         "vão lavar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Maria {blank} a louça depois do almoço.",
@@ -133,7 +148,8 @@
       "answers": [
         "lavará",
         "vai lavar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eu e Pedro {blank} os vidros das janelas neste fim de semana.",
@@ -142,7 +158,8 @@
       "answers": [
         "lavaremos",
         "vamos lavar"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o tapete da sala na terça-feira.",
@@ -151,7 +168,8 @@
       "answers": [
         "lavará",
         "vai lavar"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "As meninas {blank} as mãos antes do lanche.",
@@ -160,7 +178,8 @@
       "answers": [
         "lavarão",
         "vão lavar"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "Eu {blank} o banheiro amanhã à tarde.",
@@ -169,7 +188,8 @@
       "answers": [
         "lavarei",
         "vou lavar"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Eu {blank} o carro todos os sábados.",
@@ -177,7 +197,8 @@
       "tense": "presente",
       "answers": [
         "lavo"
-      ]
+      ],
+      "person": "eu"
     },
     {
       "sentence": "Ela {blank} as mãos antes de cozinhar.",
@@ -185,7 +206,8 @@
       "tense": "presente",
       "answers": [
         "lava"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as roupas que usamos no final de semana.",
@@ -193,7 +215,8 @@
       "tense": "presente",
       "answers": [
         "lavamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você {blank} o chão da cozinha toda semana.",
@@ -201,7 +224,8 @@
       "tense": "presente",
       "answers": [
         "lava"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Eles {blank} o gato quando ele volta da rua.",
@@ -209,7 +233,8 @@
       "tense": "presente",
       "answers": [
         "lavam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "João {blank} o carro frequentemente.",
@@ -217,7 +242,8 @@
       "tense": "presente",
       "answers": [
         "lava"
-      ]
+      ],
+      "person": "ele"
     },
     {
       "sentence": "Nós {blank} as frutas antes de comer.",
@@ -225,7 +251,8 @@
       "tense": "presente",
       "answers": [
         "lavamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Você e eu {blank} a louça juntos.",
@@ -233,7 +260,8 @@
       "tense": "presente",
       "answers": [
         "lavamos"
-      ]
+      ],
+      "person": "nós"
     },
     {
       "sentence": "Ela e a Maria {blank} os bonecos do filho.",
@@ -241,7 +269,8 @@
       "tense": "presente",
       "answers": [
         "lavam"
-      ]
+      ],
+      "person": "eles"
     },
     {
       "sentence": "O professor {blank} o quadro depois da aula.",
@@ -249,7 +278,8 @@
       "tense": "presente",
       "answers": [
         "lava"
-      ]
+      ],
+      "person": "ele"
     }
   ]
 }

@@ -256,6 +256,17 @@ footer {
   background-color: #246e26;
 }
 
+.ending-container {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.ending-chip[aria-pressed='mixed'] {
+  background-color: #2e813155;
+  border-color: #2e8131;
+}
+
 .chip-hidden {
   display: none;
 }
