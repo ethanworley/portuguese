@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} [museus|museu] de [arte moderna].",
+      "sentence": "Luana e Rafael {blank} [museus|museu] de [arte moderna].",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a [exposição] amanhã.",
+      "sentence": "Eu e a Patrícia {blank} a [exposição] amanhã.",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} o [museu] de ciências.",
+      "sentence": "Eles {blank} o [museu] de ciências.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O [médico] {blank} os pacientes pela [manhã].",
+      "sentence": "O doutor André {blank} os pacientes pela [manhã].",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma [plantação] de café em Minas.",
+      "sentence": "Gustavo e eu {blank} uma [plantação] de café em Minas.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Meus [pais] {blank} a [escola] antes de me matricular.",
+      "sentence": "Júlia e Rodrigo {blank} a [escola] antes de matricular o filho.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [avós] {blank} o [bebê] no domingo.",
+      "sentence": "Elas {blank} o [bebê] no domingo.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O [diretor] {blank} a [fábrica] na terça-feira.",
+      "sentence": "O Ricardo {blank} a [fábrica] na terça-feira.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} a [biblioteca] nacional na [excursão].",
+      "sentence": "Daniel e Beatriz {blank} a [biblioteca] nacional na [excursão].",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} você no [hotel] depois da [conferência].",
+      "sentence": "Fernanda e eu {blank} você no [hotel] depois da [conferência].",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [

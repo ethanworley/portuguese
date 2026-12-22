@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a frequência de [treinos|treino] na [academia].",
+      "sentence": "Camila {blank} a frequência de [treinos|treino] na [academia].",
       "verb": "diminuir",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} nossos [custos|custo] mensais juntos.",
+      "sentence": "Rodrigo e eu {blank} nossos [custos|custo] mensais juntos.",
       "verb": "diminuir",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} a quantidade de horas que passa no [celular].",
+      "sentence": "Francisco {blank} a quantidade de horas que passa no [celular].",
       "verb": "diminuir",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e suas amigas {blank} o uso de [maquiagem].",
+      "sentence": "Joana e as amigas {blank} o uso de [maquiagem].",
       "verb": "diminuir",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} as despesas do [mês] passado.",
+      "sentence": "A Fernanda {blank} as despesas do [mês] passado.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "eles"
     },
     {
-      "sentence": "As [fábricas|fábrica] {blank} a produção no último [mês].",
+      "sentence": "Mateus e Patrícia {blank} a produção da [fábrica] no último mês.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} o [aluguel] mudando para um apartamento menor.",
+      "sentence": "Eu e a Camila {blank} o [aluguel] mudando para um apartamento menor.",
       "verb": "diminuir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a velocidade da [apresentação] do projeto.",
+      "sentence": "Daniel e eu {blank} a velocidade da [apresentação] do projeto.",
       "verb": "diminuir",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana {blank} o tempo que passa jogando [videogame].",
+      "sentence": "Juliana {blank} o tempo que passa jogando [videogame].",
       "verb": "diminuir",
       "tense": "futuro",
       "answers": [

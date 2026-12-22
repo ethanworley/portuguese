@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e João {blank} no mesmo [bairro].",
+      "sentence": "Juliana e Bruno {blank} no mesmo [bairro].",
       "verb": "morar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você e eu {blank} em [apartamentos|apartamento] [diferentes|diferente] na [faculdade].",
+      "sentence": "Gustavo e eu {blank} em [apartamentos|apartamento] [diferentes|diferente] na [faculdade].",
       "verb": "morar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} em Londres durante o [intercâmbio].",
+      "sentence": "A Camila {blank} em Londres durante o [intercâmbio].",
       "verb": "morar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e Carlos {blank} juntos no próximo [ano].",
+      "sentence": "Larissa e Carlos {blank} juntos no próximo [ano].",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} em uma [cidade] [diferente] em breve.",
+      "sentence": "Eu e a Amanda {blank} em uma [cidade] [diferente] em breve.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
@@ -180,7 +180,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} com seus [pais] no próximo mês.",
+      "sentence": "Rodrigo {blank} com seus [pais] no próximo mês.",
       "verb": "morar",
       "tense": "futuro",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} com a [avó].",
+      "sentence": "Eduardo {blank} com a [avó].",
       "verb": "morar",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} na mesma [rua].",
+      "sentence": "Gabriela e eu {blank} na mesma [rua].",
       "verb": "morar",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e você {blank} em casas [diferentes|diferente].",
+      "sentence": "Letícia e você {blank} em casas [diferentes|diferente].",
       "verb": "morar",
       "tense": "presente",
       "answers": [

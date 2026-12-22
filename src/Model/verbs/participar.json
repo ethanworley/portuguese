@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} da [reunião] [online] semanalmente.",
+      "sentence": "Henrique {blank} da [reunião] [online] semanalmente.",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} do [projeto] de [voluntariado].",
+      "sentence": "Lúcia e eu {blank} do [projeto] de [voluntariado].",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Muitos [artistas|artista] {blank} do [festival] todo ano.",
+      "sentence": "Paulo e Carolina {blank} do [festival] todo ano.",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Maria e eu {blank} do projeto de [grupo].",
+      "sentence": "Laura e eu {blank} do projeto de [grupo].",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} do [passeio] escolar na última semana.",
+      "sentence": "Miguel e Rafaela {blank} do [passeio] escolar na última semana.",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} da reunião com os [pais].",
+      "sentence": "Rafael {blank} da reunião com os [pais].",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} da seletiva de [futebol] na próxima terça.",
+      "sentence": "O Francisco {blank} da seletiva de [futebol] na próxima terça.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} da feira de ciências este ano.",
+      "sentence": "Lucas e Vitória {blank} da feira de ciências na [escola] este ano.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} do workshop sobre [tecnologia] amanhã.",
+      "sentence": "Luana e eu {blank} do workshop sobre [tecnologia] amanhã.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [

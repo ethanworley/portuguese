@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e você {blank} a [receita] sem erro.",
+      "sentence": "Ela e a Bruna {blank} a [receita] sem erro.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -200,7 +200,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} a decoração para a [festa].",
+      "sentence": "Carla e a irmã {blank} a decoração para a [festa].",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} os desenhos antes do [jantar].",
+      "sentence": "Gabriel e Sofia {blank} os desenhos antes do [jantar].",
       "verb": "completar",
       "tense": "presente",
       "answers": [

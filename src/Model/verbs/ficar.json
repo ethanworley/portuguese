@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} com dúvida sobre a [prova].",
+      "sentence": "Júlia {blank} com dúvida sobre a [prova].",
       "verb": "ficar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} no mesmo [grupo] de trabalho.",
+      "sentence": "Eduardo e eu {blank} no mesmo [grupo] de trabalho.",
       "verb": "ficar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João {blank} em dúvida sobre a [decisão].",
+      "sentence": "Marcos {blank} em dúvida sobre a [decisão].",
       "verb": "ficar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} [felizes|feliz] com a [notícia].",
+      "sentence": "Felipe e eu {blank} [felizes|feliz] com a [notícia].",
       "verb": "ficar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} muito [emocionada|emocionado] com o [resultado].",
+      "sentence": "Bruna {blank} muito [emocionada|emocionado] com o [resultado].",
       "verb": "ficar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As [crianças|criança] {blank} muito empolgadas com o brinquedo novo.",
+      "sentence": "Lucas e Laura {blank} muito empolgados com o [videogame] novo.",
       "verb": "ficar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "A Maria e o João {blank} juntos no próximo [semestre].",
+      "sentence": "A Carolina e o Miguel {blank} juntos no próximo [semestre].",
       "verb": "ficar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} com muitas [perguntas|pergunta] após a reunião.",
+      "sentence": "O André {blank} com muitas [perguntas|pergunta] após a reunião.",
       "verb": "ficar",
       "tense": "futuro",
       "answers": [

@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} um bom [motivo] para [celebrar].",
+      "sentence": "Clara e eu {blank} um bom [motivo] para [celebrar].",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} um [projeto] [interessante] para apresentar.",
+      "sentence": "A Gabriela {blank} um [projeto] [interessante] para apresentar.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro e Maria {blank} um novo [cachorro] em breve.",
+      "sentence": "Pedro e Joana {blank} um novo [cachorro] em breve.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} uma coleção impressionante de [livros|livro].",
+      "sentence": "Vinícius {blank} uma coleção impressionante de [livros|livro].",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e José {blank} um sonho de viajar pelo [mundo].",
+      "sentence": "Lúcia e José {blank} um sonho de viajar pelo [mundo].",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -203,7 +203,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} um grande [desafio] pela frente.",
+      "sentence": "Eu e o Mateus {blank} um grande [desafio] pela frente.",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} uma [ideia] brilhante para o projeto.",
+      "sentence": "Luiz {blank} uma [ideia] brilhante para o projeto.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma [conversa] interessante sobre arte.",
+      "sentence": "Laura e eu {blank} uma [conversa] interessante sobre arte.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} [aula] até as seis ontem.",
+      "sentence": "Carla e Vinícius {blank} [aula] até as seis ontem.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [

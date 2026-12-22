@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} das novidades do próximo [mês].",
+      "sentence": "Luana e eu {blank} das novidades do próximo [mês].",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} da coleção de [livros|livro] dela.",
+      "sentence": "A Letícia {blank} da coleção de [livros|livro] da avó.",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Luís {blank} do [passeio] que planejamos.",
+      "sentence": "Carla e Luiz {blank} do [passeio] que planejamos.",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} de [cozinhar] juntas.",
+      "sentence": "Lúcia e eu {blank} de [cozinhar] juntas.",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -221,7 +221,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Meus [avós] {blank} de [jardinagem].",
+      "sentence": "Francisco e Lúcia {blank} de [jardinagem].",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} da [música] que tocou.",
+      "sentence": "Daniel e eu {blank} da [música] que tocou.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A Ana {blank} da nova coleção de [roupas|roupa].",
+      "sentence": "A Rafaela {blank} da nova coleção de [roupas|roupa].",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "ele"
     },
     {
-      "sentence": "O João {blank} do [livro] que leu na semana passada.",
+      "sentence": "O Francisco {blank} do [livro] que leu na semana passada.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [convidados|convidado] {blank} da [feijoada].",
+      "sentence": "Bruno e Fernanda {blank} da [feijoada].",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [

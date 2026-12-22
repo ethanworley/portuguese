@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} [resolver] o [problema] até o final do dia.",
+      "sentence": "Felipe {blank} [resolver] o [problema] até o final do dia.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} visitar a [exposição] na próxima semana.",
+      "sentence": "Sofia e eu {blank} visitar a [exposição] na próxima semana.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} [ajudar] na organização do evento.",
+      "sentence": "Rafaela {blank} [ajudar] na organização do evento.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [clientes|cliente] {blank} pagar em dez [parcelas|parcela].",
+      "sentence": "Diego e Amanda {blank} pagar em dez [parcelas|parcela].",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -158,7 +158,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Pedro e Maria {blank} assistir ao [filme] juntos.",
+      "sentence": "Pedro e Beatriz {blank} assistir ao [filme] juntos.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} ir à [praia] no sábado.",
+      "sentence": "Eu e a Larissa {blank} ir à [praia] no sábado.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} encontrar o caminho [certo].",
+      "sentence": "Camila {blank} encontrar o caminho [certo].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} comprar ingressos para o [show].",
+      "sentence": "Francisco {blank} comprar ingressos para o [show].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} assistir ao [filme] juntos.",
+      "sentence": "Eduardo e eu {blank} assistir ao [filme] juntos.",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As meninas {blank} completar a [tarefa] antes do [prazo].",
+      "sentence": "Isabela e Joana {blank} completar a [tarefa] antes do [prazo].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [

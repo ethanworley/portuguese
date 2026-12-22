@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e João {blank} em [harmonia].",
+      "sentence": "Sofia e Marcos {blank} em [harmonia].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} muitas [aventuras|aventura] juntos.",
+      "sentence": "Letícia e eu {blank} muitas [aventuras|aventura] juntos.",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} em outro [país] agora.",
+      "sentence": "O Gustavo {blank} em outro [país] agora.",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} a mesma [situação] durante a festa.",
+      "sentence": "Rafaela e eu {blank} a mesma [situação] durante a festa.",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} suas [férias] mais legais este ano.",
+      "sentence": "Beatriz {blank} suas [férias] mais legais este ano.",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Meus [avós] {blank} juntos por sessenta anos.",
+      "sentence": "Lúcia e Francisco {blank} juntos por sessenta [anos|ano].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} uma nova [aventura] em breve.",
+      "sentence": "Miguel {blank} uma nova [aventura] em breve.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma [experiência] cultural única.",
+      "sentence": "Camila e eu {blank} uma [experiência] cultural única.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} um [ano] incrível juntos.",
+      "sentence": "Juliana e André {blank} um [ano] incrível juntos.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [

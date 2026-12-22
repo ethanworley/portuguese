@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} pela [natureza] durante a [excursão].",
+      "sentence": "Henrique e Vitória {blank} pela [natureza] durante a [excursão].",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} na quadra depois da [escola].",
+      "sentence": "Mariana e a irmã {blank} na quadra depois da [escola].",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [

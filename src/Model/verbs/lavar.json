@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} as [mãos|mão] antes de comer.",
+      "sentence": "Eduardo {blank} as [mãos|mão] antes de comer.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} o [lençol] da cama.",
+      "sentence": "Gabriela e eu {blank} o [lençol] da cama.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} as [paredes|parede] da escola.",
+      "sentence": "Rafael e Joana {blank} as [paredes|parede] da escola.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -150,7 +150,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Os meninos {blank} o [cachorro] no domingo.",
+      "sentence": "Miguel e André {blank} o [cachorro] no domingo.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a louça depois do [almoço].",
+      "sentence": "Letícia {blank} a louça depois do [almoço].",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o [carro] [frequentemente].",
+      "sentence": "Marcos {blank} o [carro] [frequentemente].",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} a [louça] juntos.",
+      "sentence": "Aline e eu {blank} a [louça] juntos.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e a Maria {blank} os brinquedos das [crianças|criança].",
+      "sentence": "Ela e a Júlia {blank} os brinquedos das [crianças|criança].",
       "verb": "lavar",
       "tense": "presente",
       "answers": [

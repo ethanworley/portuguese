@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} juntos na [reunião] de [sexta-feira].",
+      "sentence": "Fernanda e eu {blank} juntos na [reunião] de [sexta-feira].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A Maria {blank} preocupada com o [exame].",
+      "sentence": "A Juliana {blank} preocupada com o [exame].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} brincando no [parque].",
+      "sentence": "Pedro e Clara {blank} brincando no [parque].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} ansioso para o resultado do [exame].",
+      "sentence": "André {blank} ansioso para o resultado do [exame].",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} na mesma [equipe] para o projeto.",
+      "sentence": "Eu e o Rafael {blank} na mesma [equipe] para o projeto.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} no [futebol] no fim de semana.",
+      "sentence": "Júlia e eu {blank} no [futebol] no fim de semana.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} preocupado com a [prova] na quarta-feira.",
+      "sentence": "José {blank} preocupado com a [prova] na quarta-feira.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [

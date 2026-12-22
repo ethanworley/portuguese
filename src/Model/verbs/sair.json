@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e João {blank} para a [praia] na semana passada.",
+      "sentence": "Rafaela e José {blank} para a [praia] na semana passada.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ele {blank} da [reunião] quando a [discussão] começou.",
+      "sentence": "O Rafael {blank} da [reunião] quando a [discussão] começou.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Nós {blank} de [férias] em janeiro.",
+      "sentence": "Joana e eu {blank} de [férias] em janeiro.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} com a [família] na próxima sexta.",
+      "sentence": "Bruno {blank} com a [família] na próxima sexta.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} da [reunião] caso não seja [interessante].",
+      "sentence": "Eu e o Felipe {blank} da [reunião] caso não seja [interessante].",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -180,7 +180,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} para o [cinema] depois do [jantar].",
+      "sentence": "Mateus e Larissa {blank} para o [cinema] depois do [jantar].",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} com a [família] no [feriado].",
+      "sentence": "Rodrigo {blank} com a [família] no [feriado].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} para passear no [parque].",
+      "sentence": "Beatriz e eu {blank} para passear no [parque].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e Miguel {blank} da [reunião] mais [cedo].",
+      "sentence": "Camila e Miguel {blank} da [reunião] mais [cedo].",
       "verb": "sair",
       "tense": "presente",
       "answers": [

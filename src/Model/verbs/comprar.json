@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} um [presente] para a mãe de vocês.",
+      "sentence": "Fernanda e a irmã {blank} um [presente] para a mãe delas.",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [clientes|cliente] {blank} mais na época do Natal.",
+      "sentence": "Aline e Rodrigo {blank} os [presentes|presente] na época do Natal.",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} um [carro] novo juntos.",
+      "sentence": "Diego e eu {blank} um [carro] novo juntos.",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} materiais escolares no início do ano.",
+      "sentence": "Lucas e Larissa {blank} o [material] escolar no início do ano.",
       "verb": "comprar",
       "tense": "presente",
       "answers": [

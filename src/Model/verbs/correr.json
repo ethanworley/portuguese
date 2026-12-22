@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} durante todo o [treino].",
+      "sentence": "Lúcia e eu {blank} durante todo o [treino].",
       "verb": "correr",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [cachorros|cachorro] {blank} atrás da bola no [quintal].",
+      "sentence": "Juliana e Pedro {blank} atrás do ônibus na [chuva].",
       "verb": "correr",
       "tense": "pretérito perfeito",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} muito longe no [domingo].",
+      "sentence": "Ricardo e eu {blank} muito longe no [domingo].",
       "verb": "correr",
       "tense": "futuro",
       "answers": [
@@ -180,7 +180,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria e o João {blank} na [competição] no mês que vem.",
+      "sentence": "A Lúcia e o João {blank} na [competição] no mês que vem.",
       "verb": "correr",
       "tense": "futuro",
       "answers": [

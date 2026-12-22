@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} pelo [mundo].",
+      "sentence": "Bruna e Tiago {blank} pelo [mundo].",
       "verb": "viajar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} juntos nas [férias].",
+      "sentence": "Eu e a Bruna {blank} juntos nas [férias].",
       "verb": "viajar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu [chefe] {blank} para uma [conferência] em Lisboa.",
+      "sentence": "O Gustavo {blank} para uma [conferência] em Lisboa.",
       "verb": "viajar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} para [São Paulo] para a [competição].",
+      "sentence": "Pedro e Gabriela {blank} para [São Paulo] para a [competição].",
       "verb": "viajar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} sem [planejamento] e foi ótimo.",
+      "sentence": "Mariana e eu {blank} sem [planejamento] e foi ótimo.",
       "verb": "viajar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [convidados|convidado] {blank} de longe para o [casamento].",
+      "sentence": "Eles {blank} de longe para o [casamento].",
       "verb": "viajar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Meus [amigos|amigo] {blank} de [carro] pelo litoral.",
+      "sentence": "Isabela e Marcos {blank} de [carro] pelo litoral.",
       "verb": "viajar",
       "tense": "futuro",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O [time] {blank} para o [torneio] na sexta.",
+      "sentence": "O Francisco {blank} para o [torneio] na sexta.",
       "verb": "viajar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} assim que as [crianças|criança] entrarem de férias.",
+      "sentence": "Letícia e eu {blank} assim que as [crianças|criança] entrarem de férias.",
       "verb": "viajar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [diretores|diretor] {blank} para a [reunião] com os investidores.",
+      "sentence": "Eles {blank} para a [reunião] com os investidores.",
       "verb": "viajar",
       "tense": "futuro",
       "answers": [

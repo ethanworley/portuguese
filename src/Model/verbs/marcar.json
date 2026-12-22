@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma data para o [evento].",
+      "sentence": "Camila e eu {blank} uma data para o [evento].",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os alunos {blank} a [resposta] certa na [prova].",
+      "sentence": "Lucas e Sofia {blank} a [resposta] certa na [prova].",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} suas [provas|prova] na agenda.",
+      "sentence": "José {blank} suas [provas|prova] na agenda.",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Marco {blank} a [visita] ao [museu] no sábado.",
+      "sentence": "Marcos {blank} a [visita] ao [museu] no sábado.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e eu {blank} um [compromisso] para discutir o projeto.",
+      "sentence": "Beatriz e eu {blank} um [compromisso] para discutir o projeto.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e suas amigas {blank} um [show] incrível para o próximo mês.",
+      "sentence": "Laura e as amigas {blank} um [show] incrível para o próximo mês.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} um horário com o [professor] amanhã.",
+      "sentence": "O Rodrigo {blank} um horário com o [professor] amanhã.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} um [jantar] [especial] para os amigos.",
+      "sentence": "Fernanda e eu {blank} um [jantar] [especial] para os amigos.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -328,7 +328,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [professores|professor] {blank} a [prova] para o fim do mês.",
+      "sentence": "Isabela e Mateus {blank} a [prova] para o fim do mês.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [

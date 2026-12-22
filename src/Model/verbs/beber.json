@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} [limonada] no [piquenique].",
+      "sentence": "Beatriz e eu {blank} [limonada] no [piquenique].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -180,7 +180,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} chá gelado no [verão].",
+      "sentence": "Sofia e Eduardo {blank} chá gelado no [verão].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -190,7 +190,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} cerveja na próxima [festa].",
+      "sentence": "Eu e o Leonardo {blank} cerveja na próxima [festa].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} sempre [café] pela [manhã].",
+      "sentence": "Vinícius e Carolina {blank} sempre [café] pela [manhã].",
       "verb": "beber",
       "tense": "presente",
       "answers": [

@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o [convite] para a festa.",
+      "sentence": "Patrícia {blank} o [convite] para a festa.",
       "verb": "enviar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e Lia {blank} o projeto antes do [prazo] final.",
+      "sentence": "Rafael e Letícia {blank} o projeto antes do [prazo] final.",
       "verb": "enviar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} as fotos da viagem para a [família].",
+      "sentence": "André e eu {blank} as fotos da viagem para a [família].",
       "verb": "enviar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} as [informações|informação] corretas ao [cliente].",
+      "sentence": "Joana e eu {blank} as [informações|informação] corretas ao [cliente].",
       "verb": "enviar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} as fotos do [evento] para os amigos.",
+      "sentence": "Francisco {blank} as fotos do [evento] para os amigos.",
       "verb": "enviar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} um [e-mail] para a [equipe] semanalmente.",
+      "sentence": "Luana {blank} um [e-mail] para a [equipe] semanalmente.",
       "verb": "enviar",
       "tense": "presente",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [bancos|banco] {blank} o extrato pelo [aplicativo].",
+      "sentence": "Carla e Vinícius {blank} fotos do bebê pelo [aplicativo].",
       "verb": "enviar",
       "tense": "presente",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} as fotos do [evento] amanhã.",
+      "sentence": "Clara e eu {blank} as fotos do [evento] amanhã.",
       "verb": "enviar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} a [proposta] para a reunião na sexta-feira.",
+      "sentence": "André {blank} a [proposta] para a reunião na sexta-feira.",
       "verb": "enviar",
       "tense": "futuro",
       "answers": [

@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} as [instruções|instrução] cuidadosamente.",
+      "sentence": "Isabela {blank} as [instruções|instrução] cuidadosamente.",
       "verb": "ouvir",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o som do mar na [praia].",
+      "sentence": "Henrique e eu {blank} o som do mar na [praia].",
       "verb": "ouvir",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a [conversa] entre os [colegas|colega].",
+      "sentence": "Tiago e Aline {blank} a [conversa] entre os [colegas|colega].",
       "verb": "ouvir",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e Maria {blank} a [apresentação].",
+      "sentence": "Tiago e Luana {blank} a [apresentação].",
       "verb": "ouvir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a [frase] corretamente.",
+      "sentence": "Eduardo e eu {blank} a [frase] corretamente.",
       "verb": "ouvir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} a [música] que você recomendou.",
+      "sentence": "Carla {blank} a [música] que você recomendou.",
       "verb": "ouvir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} as [notícias|notícia] que todos comentam.",
+      "sentence": "Ricardo {blank} as [notícias|notícia] que todos comentam.",
       "verb": "ouvir",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} a [conferência] online na sexta-feira.",
+      "sentence": "Joana e eu {blank} a [conferência] online na sexta-feira.",
       "verb": "ouvir",
       "tense": "futuro",
       "answers": [
@@ -328,7 +328,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [juízes|juiz] {blank} os dois lados antes da [decisão].",
+      "sentence": "Daniel e Letícia {blank} os dois lados antes da [decisão].",
       "verb": "ouvir",
       "tense": "futuro",
       "answers": [

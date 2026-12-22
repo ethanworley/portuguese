@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} nos visitar [hoje à noite].",
+      "sentence": "Carolina {blank} nos visitar [hoje à noite].",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "As [crianças|criança] {blank} correndo quando ouvem o [sino].",
+      "sentence": "Miguel e Laura {blank} correndo quando ouvem o [sino].",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} juntos para a [festa]?",
+      "sentence": "Felipe e eu {blank} juntos para a [festa].",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} visitar seus [avós] no domingo.",
+      "sentence": "Patrícia {blank} visitar seus [avós] no domingo.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e Maria {blank} cedo para a [aula] ontem.",
+      "sentence": "Ricardo e Aline {blank} cedo para a [aula] ontem.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} ao [parque] aproveitar o dia ensolarado.",
+      "sentence": "Clara e eu {blank} ao [parque] aproveitar o dia ensolarado.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -238,7 +238,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} para o evento [especial].",
+      "sentence": "Eu e o Bruno {blank} para o evento [especial].",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João e Maria {blank} ao [cinema] conosco.",
+      "sentence": "Henrique e Vitória {blank} ao [cinema] conosco.",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} buscar o [documento] mais tarde.",
+      "sentence": "Isabela {blank} buscar o [documento] mais tarde.",
       "verb": "vir",
       "tense": "futuro",
       "answers": [

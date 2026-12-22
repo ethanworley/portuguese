@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} o [filme] de suspense este final de semana.",
+      "sentence": "Joana e eu {blank} o [filme] de suspense este final de semana.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e Carlos {blank} a nova [exposição] no [museu].",
+      "sentence": "Lúcia e Carlos {blank} a nova [exposição] no [museu].",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -158,7 +158,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O João {blank} os [amigos|amigo] com frequência.",
+      "sentence": "O Daniel {blank} os [amigos|amigo] com frequência.",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} o sol nascer pela [manhã].",
+      "sentence": "Eu e a Rafaela {blank} o sol nascer pela [manhã].",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} os pássaros no [parque].",
+      "sentence": "Luana e Miguel {blank} os pássaros no [parque].",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o que acontece [ao seu redor|ao redor].",
+      "sentence": "Laura {blank} o que acontece [ao seu redor|ao redor].",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} seu amigo no [parque].",
+      "sentence": "Tiago {blank} seu amigo no [parque].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} o [jogo] juntos.",
+      "sentence": "Tiago e eu {blank} o [jogo] juntos.",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} o resultado do [exame].",
+      "sentence": "Sofia {blank} o resultado do [exame].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} a palestra interessante.",
+      "sentence": "Diego e Fernanda {blank} a [palestra] interessante.",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [

@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} a [prática] de [esportes|esporte] juntos.",
+      "sentence": "Rodrigo e eu {blank} a [prática] de [esportes|esporte] juntos.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [pedreiros|pedreiro] {blank} a [reforma] da cozinha ontem.",
+      "sentence": "Paulo e Ricardo {blank} a [reforma] da cozinha ontem.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -150,7 +150,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu amigo {blank} um [curso] de inglês em breve.",
+      "sentence": "O Bruno {blank} um [curso] de inglês em breve.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} a nova dieta na próxima [semana].",
+      "sentence": "Eu e a Bruna {blank} a nova dieta na próxima [semana].",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} a trabalhar no projeto na próxima aula.",
+      "sentence": "Letícia e Daniel {blank} a trabalhar no [projeto] na próxima aula.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} as [férias] na próxima sexta-feira.",
+      "sentence": "Aline e eu {blank} as [férias] na próxima sexta-feira.",
       "verb": "começar",
       "tense": "presente",
       "answers": [

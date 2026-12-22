@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} um excelente [trabalho] no projeto.",
+      "sentence": "Larissa {blank} um excelente [trabalho] no projeto.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} um [mural] na parede da escola.",
+      "sentence": "Henrique e Aline {blank} um [mural] na parede da escola.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As garotas {blank} as atividades da [escola] juntas.",
+      "sentence": "Joana e Clara {blank} as atividades da [escola] juntas.",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} um bom [time].",
+      "sentence": "Vinícius e eu {blank} um bom [time].",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os [planos|plano] para a festa no próximo mês.",
+      "sentence": "Bruno {blank} os [planos|plano] para a festa no próximo mês.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma nova [receita] de bolo.",
+      "sentence": "Gabriela e eu {blank} uma nova [receita] de bolo.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -328,7 +328,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [pedreiros|pedreiro] {blank} a [reforma] do banheiro em março.",
+      "sentence": "Paulo e Marcos {blank} a [reforma] do banheiro em março.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [

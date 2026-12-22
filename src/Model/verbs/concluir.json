@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a reforma da [casa].",
+      "sentence": "Eduardo e eu {blank} a reforma da [casa].",
       "verb": "concluir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a [tarefa] juntos na próxima aula.",
+      "sentence": "Eu e a Vitória {blank} a [tarefa] juntos na próxima aula.",
       "verb": "concluir",
       "tense": "futuro",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} o [trabalho] juntos.",
+      "sentence": "Patrícia e eu {blank} o [trabalho] juntos.",
       "verb": "concluir",
       "tense": "presente",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [médicos|médico] {blank} que o paciente está bem.",
+      "sentence": "Mateus e Isabela {blank} que o [plano] precisa de mudanças.",
       "verb": "concluir",
       "tense": "presente",
       "answers": [

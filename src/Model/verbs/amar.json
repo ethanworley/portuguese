@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} [música] clássica e toca piano.",
+      "sentence": "Beatriz {blank} [música] clássica e toca piano.",
       "verb": "amar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o que fazemos e nos dedicamos todos os [dias|dia].",
+      "sentence": "Camila e eu {blank} o que fazemos e nos dedicamos todos os [dias|dia].",
       "verb": "amar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João e Ana {blank} praticar [esportes|esporte] juntos.",
+      "sentence": "Gustavo e Camila {blank} praticar [esportes|esporte] juntos.",
       "verb": "amar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} muito a [música] brasileira.",
+      "sentence": "Paulo {blank} muito a [música] brasileira.",
       "verb": "amar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} a [viagem] para a Bahia.",
+      "sentence": "Daniel e eu {blank} a [viagem] para a Bahia.",
       "verb": "amar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e Maria {blank} as [roupas|roupa] novas que compraram.",
+      "sentence": "Ela e Fernanda {blank} as [roupas|roupa] novas que compraram.",
       "verb": "amar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} nossa [amizade] para sempre.",
+      "sentence": "Eu e o André {blank} nossa [amizade] para sempre.",
       "verb": "amar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} os animais do [abrigo] no próximo [verão].",
+      "sentence": "Juliana {blank} os animais do [abrigo] no próximo [verão].",
       "verb": "amar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o novo [restaurante] do bairro.",
+      "sentence": "Mariana e Felipe {blank} o novo [restaurante] do bairro.",
       "verb": "amar",
       "tense": "futuro",
       "answers": [

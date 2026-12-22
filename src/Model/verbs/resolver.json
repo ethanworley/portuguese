@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e Maria {blank} o [impasse] na [negociação].",
+      "sentence": "Eu e Letícia {blank} o [impasse] na [negociação].",
       "verb": "resolver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} o [desafio] juntas.",
+      "sentence": "Júlia e eu {blank} o [desafio] juntas.",
       "verb": "resolver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [pedreiros|pedreiro] {blank} o vazamento no [telhado].",
+      "sentence": "Mateus e Paulo {blank} o vazamento no [telhado].",
       "verb": "resolver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} o que for preciso para [ajudar].",
+      "sentence": "Carolina e eu {blank} o que for preciso para [ajudar].",
       "verb": "resolver",
       "tense": "futuro",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} as [pendências|pendência] logo mais.",
+      "sentence": "Amanda {blank} as [pendências|pendência] logo mais.",
       "verb": "resolver",
       "tense": "futuro",
       "answers": [
@@ -180,7 +180,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro e Ana {blank} as dúvidas [amanhã].",
+      "sentence": "Pedro e Bruna {blank} as dúvidas [amanhã].",
       "verb": "resolver",
       "tense": "futuro",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} as [questões|questão] do [projeto] juntas.",
+      "sentence": "Carolina e eu {blank} as [questões|questão] do [projeto] juntas.",
       "verb": "resolver",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e você {blank} os [problemas|problema] na reunião.",
+      "sentence": "Patrícia e você {blank} os [problemas|problema] na reunião.",
       "verb": "resolver",
       "tense": "presente",
       "answers": [

@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João {blank} que precisava [estudar] mais.",
+      "sentence": "Leonardo {blank} que precisava [estudar] mais.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} do novo projeto [ontem].",
+      "sentence": "Aline e eu {blank} do novo projeto [ontem].",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [pais] {blank} do [acidente] só no dia seguinte.",
+      "sentence": "Gabriel e Rafaela {blank} do [acidente] só no dia seguinte.",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e Maria {blank} se o [evento] foi cancelado até amanhã.",
+      "sentence": "Eu e Laura {blank} se o [evento] foi cancelado até amanhã.",
       "verb": "saber",
       "tense": "futuro",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} as notas do [semestre] na sexta.",
+      "sentence": "Lucas e Mariana {blank} as notas do [semestre] na sexta.",
       "verb": "saber",
       "tense": "futuro",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} que o [filme] começa às oito.",
+      "sentence": "Sofia {blank} que o [filme] começa às oito.",
       "verb": "saber",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} que precisamos [estudar].",
+      "sentence": "Eduardo e eu {blank} que precisamos [estudar].",
       "verb": "saber",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Joana e Luiza {blank} que vão viajar [amanhã].",
+      "sentence": "Joana e Laura {blank} que vão viajar [amanhã].",
       "verb": "saber",
       "tense": "presente",
       "answers": [

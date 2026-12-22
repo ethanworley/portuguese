@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} [ideias|ideia] novas para o projeto.",
+      "sentence": "Eu e o Diego {blank} [ideias|ideia] novas para o projeto.",
       "verb": "trazer",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João e Maria {blank} [música] para animar a festa.",
+      "sentence": "Gabriel e Júlia {blank} [música] para animar a festa.",
       "verb": "trazer",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [convidados|convidado] {blank} [presentes|presente] demais para o [aniversário].",
+      "sentence": "Eles {blank} [presentes|presente] demais para o [aniversário].",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "O [entregador] {blank} a pizza fria.",
+      "sentence": "O Lucas {blank} a pizza fria do [restaurante].",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma [planta] para o [escritório] novo.",
+      "sentence": "Aline e eu {blank} uma [planta] para o [escritório] novo.",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Meus [pais] {blank} [frutas|fruta] do sítio.",
+      "sentence": "Camila e Tiago {blank} [frutas|fruta] do sítio.",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} [material] reciclado para a aula de arte.",
+      "sentence": "Eles {blank} [material] reciclado para a aula de arte.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "O novo [diretor] {blank} muitas [mudanças|mudança] para a [empresa].",
+      "sentence": "A Juliana {blank} muitas [mudanças|mudança] para a [empresa].",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} [lanches|lanche] para a [trilha].",
+      "sentence": "Eu e o Paulo {blank} [lanches|lanche] para a [trilha].",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Meus [avós] {blank} [doces|doce] caseiros para o Natal.",
+      "sentence": "Gustavo e Clara {blank} [doces|doce] caseiros para o Natal.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [

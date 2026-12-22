@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Meus [amigos|amigo] {blank} a final do campeonato juntos.",
+      "sentence": "Felipe e Rafael {blank} à final do campeonato juntos no [bar].",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} o [curso] de culinária no mês passado.",
+      "sentence": "Larissa e eu {blank} o [curso] de culinária no mês passado.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [convidados|convidado] {blank} à [cerimônia] em silêncio.",
+      "sentence": "Eles {blank} à [cerimônia] em silêncio.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} juntos ao [programa] na terça-feira.",
+      "sentence": "Gabriel e eu {blank} juntos ao [programa] na terça-feira.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Seu pai {blank} os [jogos|jogo] de [futebol] todos os domingos.",
+      "sentence": "O Tiago {blank} os [jogos|jogo] de [futebol] todos os domingos.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [

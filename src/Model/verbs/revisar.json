@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o material para a [prova].",
+      "sentence": "Carla {blank} o material para a [prova].",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} os [planos|plano] para o evento.",
+      "sentence": "Felipe e eu {blank} os [planos|plano] para o evento.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o [projeto] antes de [entregá-lo|entregar].",
+      "sentence": "Felipe e Luana {blank} o [projeto] antes de [entregá-lo|entregar].",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} o texto que escreveu para o [concurso].",
+      "sentence": "A Joana {blank} o texto que escreveu para o [concurso].",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -190,7 +190,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O João {blank} as regras do [jogo] antes de jogar.",
+      "sentence": "O Francisco {blank} as regras do [jogo] antes de jogar.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [autores|autor] {blank} o [livro] antes do [lançamento].",
+      "sentence": "Henrique e Carla {blank} o [livro] antes do [lançamento].",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} as [propostas|proposta] antes de [decidir].",
+      "sentence": "Camila e eu {blank} as [propostas|proposta] antes de [decidir].",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} os [documentos|documento] antes da apresentação.",
+      "sentence": "Lúcia {blank} os [documentos|documento] antes da apresentação.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} as [instruções|instrução] detalhadamente.",
+      "sentence": "André {blank} as [instruções|instrução] detalhadamente.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [professores|professor] {blank} as [avaliações|avaliação] regularmente.",
+      "sentence": "Amanda e Vinícius {blank} as [avaliações|avaliação] regularmente.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [

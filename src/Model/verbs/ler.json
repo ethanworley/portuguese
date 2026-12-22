@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} aquele [artigo] interessante sobre ciência.",
+      "sentence": "Amanda {blank} aquele [artigo] interessante sobre ciência.",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} as [instruções|instrução] e fez tudo [certo].",
+      "sentence": "Miguel {blank} as [instruções|instrução] e fez tudo [certo].",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} as regras do [jogo] antes de começar.",
+      "sentence": "Felipe e Camila {blank} as regras do [jogo] antes de começar.",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} as [críticas|crítica] do filme antes de ir ao cinema.",
+      "sentence": "Sofia e eu {blank} as [críticas|crítica] do filme antes de ir ao cinema.",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -150,7 +150,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os [capítulos|capítulo] que estavam faltando.",
+      "sentence": "Daniel {blank} os [capítulos|capítulo] que estavam faltando.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Meu amigo e eu {blank} o [artigo] no fim de semana.",
+      "sentence": "Rafaela e eu {blank} o [artigo] no fim de semana.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a [obra] completa do [autor] famoso.",
+      "sentence": "Beatriz e Paulo {blank} a [obra] completa do [autor] famoso.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -180,7 +180,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} todas as [notícias|notícia] do dia.",
+      "sentence": "Bruna {blank} todas as [notícias|notícia] do dia.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} as [postagens|postagem] nas [redes sociais|rede social].",
+      "sentence": "Carolina {blank} as [postagens|postagem] nas [redes sociais|rede social].",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} juntos os [livros|livro] da [biblioteca].",
+      "sentence": "Eu e o Lucas {blank} juntos os [livros|livro] da [biblioteca].",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} as [instruções|instrução] cuidadosamente.",
+      "sentence": "Tiago {blank} as [instruções|instrução] cuidadosamente.",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} os [artigos|artigo] mais recentes sobre ciência.",
+      "sentence": "Gabriela e Henrique {blank} os [artigos|artigo] mais recentes sobre ciência.",
       "verb": "ler",
       "tense": "presente",
       "answers": [

@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} conselhos valiosos para sua [equipe].",
+      "sentence": "Luiz {blank} conselhos valiosos para sua [equipe].",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Os [clientes|cliente] {blank} muitos elogios ao seu [trabalho].",
+      "sentence": "Vinícius e Laura {blank} muitos elogios ao seu [trabalho].",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e seu irmão {blank} [apoio] às suas amigas durante a [competição].",
+      "sentence": "Miguel e o irmão {blank} [apoio] às amigas durante a [competição].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} o nosso melhor durante a [apresentação].",
+      "sentence": "Eu e a Joana {blank} o nosso melhor durante a [apresentação].",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} uma [explicação] clara sobre o [assunto] na próxima [reunião].",
+      "sentence": "A Lúcia {blank} uma [explicação] clara sobre o [assunto] na próxima [reunião].",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -328,7 +328,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Meus [pais] {blank} um [jantar] para comemorar o [casamento] deles.",
+      "sentence": "Rafaela e André {blank} um [jantar] para comemorar o [casamento] deles.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [

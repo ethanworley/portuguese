@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} as compras antes do fim de [semana].",
+      "sentence": "Carolina e eu {blank} as compras antes do fim de [semana].",
       "verb": "finalizar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Ana {blank} o [relatório] juntas.",
+      "sentence": "Patrícia e Ana {blank} o [relatório] juntas.",
       "verb": "finalizar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a [prova] antes de ir embora.",
+      "sentence": "Vitória {blank} a [prova] antes de ir embora.",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} as compras antes do [jantar].",
+      "sentence": "Vinícius {blank} as compras antes do [jantar].",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} um ótimo [trabalho] juntos.",
+      "sentence": "Rodrigo e eu {blank} um ótimo [trabalho] juntos.",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} as atividades a tempo.",
+      "sentence": "Gustavo e Beatriz {blank} as [atividades|atividade] a tempo.",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} a [tarefa] juntos.",
+      "sentence": "Eu e a Larissa {blank} a [tarefa] juntos.",
       "verb": "finalizar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "O João {blank} a documentação necessária [amanhã].",
+      "sentence": "O Luiz {blank} a documentação necessária [amanhã].",
       "verb": "finalizar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As meninas {blank} o [evento] com sucesso.",
+      "sentence": "Isabela e Juliana {blank} o [evento] com sucesso.",
       "verb": "finalizar",
       "tense": "futuro",
       "answers": [

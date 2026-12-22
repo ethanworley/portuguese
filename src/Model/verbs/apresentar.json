@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a [estratégia] na última [reunião].",
+      "sentence": "Carla e Felipe {blank} a [estratégia] na última [reunião].",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} o [desenho] para a [turma] ontem.",
+      "sentence": "Bruno e eu {blank} o [desenho] para a [turma] ontem.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -150,7 +150,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} o espetáculo nas [férias].",
+      "sentence": "Diego e Aline {blank} o espetáculo nas [férias].",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} um novo [produto] em breve.",
+      "sentence": "Joana e eu {blank} um novo [produto] em breve.",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} seus trabalhos no festival.",
+      "sentence": "Lucas e Júlia {blank} seus trabalhos no [festival].",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [

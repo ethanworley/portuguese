@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} a nova [parceria] para o [projeto].",
+      "sentence": "Tiago e eu {blank} a nova [parceria] para o [projeto].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "As [lojas|loja] {blank} grandes descontos para o [feriado].",
+      "sentence": "Rafaela e Paulo {blank} o noivado no [feriado].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -190,7 +190,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a novidade juntos [amanhã].",
+      "sentence": "Luana e eu {blank} a novidade juntos [amanhã].",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [diretores|diretor] {blank} o novo [horário] de trabalho amanhã.",
+      "sentence": "Vitória e Lucas {blank} o novo [horário] de trabalho amanhã.",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a nova [campanha] publicitária juntos.",
+      "sentence": "Camila e eu {blank} a nova [campanha] publicitária juntos.",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [

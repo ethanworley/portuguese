@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os alunos {blank} a [proposta] do [professor].",
+      "sentence": "Rafael e Clara {blank} a [proposta] do [professor].",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [clientes|cliente] {blank} o [custo] antes de qualquer coisa.",
+      "sentence": "Bruna e Tiago {blank} o [custo] antes de qualquer coisa.",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} mudar de [cidade] no futuro.",
+      "sentence": "Lúcia e eu {blank} mudar de [cidade] no futuro.",
       "verb": "considerar",
       "tense": "presente",
       "answers": [

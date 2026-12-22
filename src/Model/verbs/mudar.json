@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} de profissão a cada [ano].",
+      "sentence": "Lúcia {blank} de profissão a cada [ano].",
       "verb": "mudar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} a [rotina] para aumentar a [produtividade].",
+      "sentence": "Rafael e eu {blank} a [rotina] para aumentar a [produtividade].",
       "verb": "mudar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e você {blank} [frequentemente] de estilo.",
+      "sentence": "Rafaela e Gabriela {blank} [frequentemente] de estilo.",
       "verb": "mudar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e seus amigos {blank} de [ideia] rapidamente.",
+      "sentence": "Ricardo e os amigos {blank} de [ideia] rapidamente.",
       "verb": "mudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} de escola no próximo [semestre].",
+      "sentence": "Vinícius e Clara {blank} de escola no próximo [semestre].",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} de [opinião] na próxima [reunião].",
+      "sentence": "Eu e a Sofia {blank} de [opinião] na próxima [reunião].",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} a decoração da [casa] em breve.",
+      "sentence": "Laura {blank} a decoração da [casa] em breve.",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João {blank} de [carro] antes da próxima viagem.",
+      "sentence": "Mateus {blank} de [carro] antes da próxima viagem.",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [

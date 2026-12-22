@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} muitas coisas novas na [conferência].",
+      "sentence": "Juliana e eu {blank} muitas coisas novas na [conferência].",
       "verb": "aprender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As [crianças|criança] {blank} a respeitar os mais velhos.",
+      "sentence": "Miguel e Sofia {blank} a respeitar os mais velhos na [escola].",
       "verb": "aprender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -200,7 +200,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você e eu {blank} a dançar juntos na próxima [festa].",
+      "sentence": "Francisco e eu {blank} a dançar juntos na próxima [festa].",
       "verb": "aprender",
       "tense": "futuro",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} [gramática] no segundo [semestre].",
+      "sentence": "Gustavo e Mariana {blank} [gramática] no segundo [semestre].",
       "verb": "aprender",
       "tense": "futuro",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} como cozinhar [pratos|prato] novos.",
+      "sentence": "Clara e Laura {blank} como cozinhar [pratos|prato] novos.",
       "verb": "aprender",
       "tense": "presente",
       "answers": [

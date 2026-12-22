@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} ao [palco] para se apresentar.",
+      "sentence": "Daniel {blank} ao [palco] para se apresentar.",
       "verb": "subir",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} sempre juntos nas [trilhas|trilha].",
+      "sentence": "Leonardo e eu {blank} sempre juntos nas [trilhas|trilha].",
       "verb": "subir",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} ao [escritório] bem cedo.",
+      "sentence": "Bruna {blank} ao [escritório] bem cedo.",
       "verb": "subir",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As [crianças|criança] {blank} nas árvores no [parque].",
+      "sentence": "Miguel e Bruna {blank} nas árvores no [parque].",
       "verb": "subir",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a ladeira para jogar [futebol].",
+      "sentence": "Tiago {blank} a ladeira para jogar [futebol].",
       "verb": "subir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} de [elevador] em vez de usar a escada.",
+      "sentence": "Carolina e eu {blank} de [elevador] em vez de usar a escada.",
       "verb": "subir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e seu irmão {blank} na trilha do [parque].",
+      "sentence": "Felipe e o irmão {blank} na trilha do [parque].",
       "verb": "subir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} as escadas do prédio [amanhã].",
+      "sentence": "Patrícia e eu {blank} as escadas do prédio [amanhã].",
       "verb": "subir",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} as escadas até o [escritório] amanhã de [manhã].",
+      "sentence": "Aline {blank} as escadas até o [escritório] amanhã de [manhã].",
       "verb": "subir",
       "tense": "futuro",
       "answers": [
@@ -328,7 +328,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [artistas|artista] {blank} ao [palco] às nove.",
+      "sentence": "Beatriz e Tiago {blank} ao [palco] às nove.",
       "verb": "subir",
       "tense": "futuro",
       "answers": [

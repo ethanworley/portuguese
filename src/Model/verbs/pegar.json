@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o [ônibus] das 8 horas todas as [manhãs|manhã].",
+      "sentence": "Luiz {blank} o [ônibus] das 8 horas todas as [manhãs|manhã].",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} [emprestados|emprestado] os [materiais|material].",
+      "sentence": "Juliana e eu {blank} [emprestados|emprestado] os [materiais|material].",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As meninas {blank} a linha de [metrô] para chegar ao centro.",
+      "sentence": "Sofia e Beatriz {blank} a linha de [metrô] para chegar ao centro.",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} um [copo] d’água ao acordar.",
+      "sentence": "Larissa {blank} um [copo] d’água ao acordar.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} muita [chuva] durante a viagem.",
+      "sentence": "Felipe e eu {blank} muita [chuva] durante a viagem.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} [emprestados|emprestado] vários livros.",
+      "sentence": "Mateus e Camila {blank} [emprestados|emprestado] vários livros.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e eu {blank} um atalho para chegar mais [rápido].",
+      "sentence": "Clara e eu {blank} um atalho para chegar mais [rápido].",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} um bom [emprego] depois da [faculdade].",
+      "sentence": "Francisco {blank} um bom [emprego] depois da [faculdade].",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -328,7 +328,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [convidados|convidado] {blank} um [táxi] depois da festa.",
+      "sentence": "Pedro e Isabela {blank} um [táxi] depois da festa.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [

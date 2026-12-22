@@ -92,6 +92,39 @@ def keys_in(sentence):
     return [(m.group(2) or m.group(1)).lower() for m in MARKUP.finditer(sentence)]
 
 
+# Common Brazilian first names allowed as sentence subjects (see DESIGN.md, Subjects)
+NAMES = {
+    'Ana', 'Maria', 'Beatriz', 'Camila', 'Fernanda', 'Juliana', 'Larissa', 'Mariana', 'Gabriela', 'Letícia',
+    'Júlia', 'Amanda', 'Bruna', 'Carolina', 'Patrícia', 'Aline', 'Vitória', 'Isabela', 'Luana', 'Carla',
+    'Clara', 'Joana', 'Lúcia', 'Laura', 'Sofia', 'Rafaela',
+    'João', 'Pedro', 'Lucas', 'Gabriel', 'Rafael', 'Bruno', 'Felipe', 'Gustavo', 'Tiago', 'Mateus',
+    'Carlos', 'Paulo', 'José', 'Marcos', 'Ricardo', 'Rodrigo', 'Diego', 'Eduardo', 'André', 'Leonardo',
+    'Daniel', 'Vinícius', 'Henrique', 'Miguel', 'Luiz', 'Francisco',
+}
+SUBJECT_PRONOUNS = {'ele': {'ele', 'ela', 'você', 'a gente'}, 'eles': {'eles', 'elas', 'vocês'}, 'nós': {'nós'}}
+SUBJECT_WORDS = {'O', 'A', 'Os', 'As', 'Meu', 'Minha', 'Meus', 'Minhas', 'Seu', 'Sua', 'Seus', 'Suas', 'Nosso',
+                 'Nossa', 'Um', 'Uma', 'Muitos', 'Muitas', 'Todos', 'Todas', 'Eu', 'Ele', 'Ela', 'Você', 'Nós',
+                 'Eles', 'Elas', 'Vocês'}
+MAX_NAME_SHARE = 0.10
+
+
+def subject_of(sentence):
+    """The words before the blank, after any leading clause ("Se vocês quiserem, {blank}")."""
+    text = MARKUP.sub(lambda m: m.group(1), sentence.split('{blank}')[0])
+    return text.split(',')[-1].split()
+
+
+def subject_kind(words, person):
+    names = [w for w in words if w in NAMES]
+    if names and (person != 'nós' or 'eu' in (w.lower() for w in words)):
+        return 'named'
+    core = ' '.join(w for w in words if not w.islower() or w in ('a', 'gente', 'eu', 'ele', 'ela', 'você', 'nós',
+                                                             'eles', 'elas', 'vocês')).lower()
+    if core in SUBJECT_PRONOUNS.get(person, ()):
+        return 'pronoun'
+    return 'other'
+
+
 def main():
     errors = []
 
@@ -116,6 +149,7 @@ def main():
         fail(f'{extra}.json', 'verb file not listed in index.json')
 
     used_keywords = set()
+    name_counts = {}
     for verb in verbs:
         if verb not in verbs_dictionary:
             fail(verb, 'missing from verbsDictionary')
@@ -140,6 +174,21 @@ def main():
                     n = counts.get((tense, person), 0)
                     if n != PER_PERSON_PER_TENSE:
                         fail(verb, f'{n} {person} sentences in {tense} (need {PER_PERSON_PER_TENSE})')
+                    if person in SUBJECT_PRONOUNS:
+                        kinds = {subject_kind(subject_of(p['sentence']), person)
+                                 for p in data['problems'] if p['tense'] == tense and p.get('person') == person}
+                        for kind in ('named', 'pronoun'):
+                            if kind not in kinds:
+                                fail(verb, f'no {kind} {person} subject in {tense}')
+
+        for i, problem in enumerate(data['problems']):
+            if verb == 'haver':
+                break
+            for word in subject_of(problem['sentence']):
+                if word[0].isupper() and word not in NAMES and word not in SUBJECT_WORDS:
+                    fail(f'{verb}#{i}', f'subject name {word!r} is not in NAMES')
+                elif word in NAMES:
+                    name_counts[word] = name_counts.get(word, 0) + 1
 
         for i, problem in enumerate(data['problems']):
             where = f'{verb}#{i}'
@@ -177,6 +226,11 @@ def main():
     for key, entry in keywords.items():
         if not (entry.get('description') and entry.get('en', {}).get('translation') and entry['en'].get('description')):
             fail(f'keyword {key!r}', 'needs description, en.translation and en.description')
+
+    total_names = sum(name_counts.values())
+    for name, n in sorted(name_counts.items()):
+        if n > MAX_NAME_SHARE * total_names:
+            print(f'warning: {name} is {n} of {total_names} named subjects; spread names more evenly')
 
     if errors:
         print('\n'.join(errors))

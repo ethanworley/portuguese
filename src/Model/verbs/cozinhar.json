@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Marta {blank} um prato típico para a [festa].",
+      "sentence": "Mariana {blank} um prato típico para a [festa].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} [pudim] para a [sobremesa].",
+      "sentence": "Luana e eu {blank} [pudim] para a [sobremesa].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} uma deliciosa lasanha para o [jantar].",
+      "sentence": "Paulo e Beatriz {blank} uma deliciosa lasanha para o [jantar].",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -190,7 +190,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} um [prato] [vegetariano] para a [reunião].",
+      "sentence": "A Letícia {blank} um [prato] [vegetariano] para a [reunião].",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} no [acampamento] durante a viagem.",
+      "sentence": "Marcos e eu {blank} no [acampamento] durante a viagem.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} uma [sopa] deliciosa para o [inverno].",
+      "sentence": "Lúcia e eu {blank} uma [sopa] deliciosa para o [inverno].",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [

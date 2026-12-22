@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as [plantas|planta] que estavam secas.",
+      "sentence": "Vitória e Miguel {blank} as [plantas|planta] que estavam secas.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os [bonsais|bonsai] com muito cuidado.",
+      "sentence": "Gabriel {blank} os [bonsais|bonsai] com muito cuidado.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} os cactos [ontem] à tarde.",
+      "sentence": "Beatriz e eu {blank} os cactos [ontem] à tarde.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} as suculentas na [semana] passada.",
+      "sentence": "Camila {blank} as suculentas na [semana] passada.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -160,7 +160,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e a Maria {blank} o [jardim] juntas na próxima [quarta].",
+      "sentence": "Ela e a Fernanda {blank} o [jardim] juntas na próxima [quarta].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -180,7 +180,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu e o João {blank} as [ervas|erva] da horta amanhã à [noite].",
+      "sentence": "Eu e o Daniel {blank} as [ervas|erva] da horta amanhã à [noite].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} as [plantas|planta] da sala diariamente.",
+      "sentence": "Tiago {blank} as [plantas|planta] da sala diariamente.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} os vasos depois do [almoço].",
+      "sentence": "Juliana e eu {blank} os vasos depois do [almoço].",
       "verb": "regar",
       "tense": "presente",
       "answers": [

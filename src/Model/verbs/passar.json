@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} um tempo com os [amigos|amigo] na próxima sexta.",
+      "sentence": "Rafaela {blank} um tempo com os [amigos|amigo] na próxima sexta.",
       "verb": "passar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os [dias|dia] juntos na próxima viagem.",
+      "sentence": "Eu e o André {blank} os [dias|dia] juntos na próxima viagem.",
       "verb": "passar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} uma boa impressão na [apresentação] do mês que vem.",
+      "sentence": "Mateus {blank} uma boa impressão na [apresentação] do mês que vem.",
       "verb": "passar",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e Pedro {blank} o dia no [parque] no próximo domingo.",
+      "sentence": "Beatriz e Pedro {blank} o dia no [parque] no próximo domingo.",
       "verb": "passar",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} por [momentos|momento] difíceis, mas superou.",
+      "sentence": "Camila {blank} por [momentos|momento] difíceis, mas superou.",
       "verb": "passar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} as férias viajando pelo [Brasil].",
+      "sentence": "Vinícius {blank} as férias viajando pelo [Brasil].",
       "verb": "passar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} horas no [telefone] ontem.",
+      "sentence": "Gabriela e eu {blank} horas no [telefone] ontem.",
       "verb": "passar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -203,7 +203,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As meninas {blank} a tarde na [piscina].",
+      "sentence": "Júlia e Laura {blank} a tarde na [piscina].",
       "verb": "passar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} muito tempo juntos no [colégio].",
+      "sentence": "Ricardo e eu {blank} muito tempo juntos no [colégio].",
       "verb": "passar",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} tempo demais no [telefone].",
+      "sentence": "Fernanda {blank} tempo demais no [telefone].",
       "verb": "passar",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} muito tempo planejando a [festa].",
+      "sentence": "Bruno e Mariana {blank} muito tempo planejando a [festa].",
       "verb": "passar",
       "tense": "presente",
       "answers": [

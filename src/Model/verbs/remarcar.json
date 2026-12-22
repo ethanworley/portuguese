@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a festa para o [sábado].",
+      "sentence": "Ricardo {blank} a festa para o [sábado].",
       "verb": "remarcar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} o [almoço] para domingo.",
+      "sentence": "Larissa e eu {blank} o [almoço] para domingo.",
       "verb": "remarcar",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e as amigas {blank} o [passeio] para depois.",
+      "sentence": "Isabela e as amigas {blank} o [passeio] para depois.",
       "verb": "remarcar",
       "tense": "futuro",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} o [compromisso] dela sempre.",
+      "sentence": "Mariana {blank} o [compromisso] dela sempre.",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} nossas [reuniões|reunião] [semanalmente].",
+      "sentence": "Henrique e eu {blank} nossas [reuniões|reunião] [semanalmente].",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
@@ -203,7 +203,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Os [diretores|diretor] {blank} os [prazos|prazo] para os projetos atuais.",
+      "sentence": "Gabriela e André {blank} os [prazos|prazo] para os projetos atuais.",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o [compromisso] com o advogado.",
+      "sentence": "Gabriela {blank} o [compromisso] com o advogado.",
       "verb": "remarcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} a [consulta] com o [dentista].",
+      "sentence": "Rafael {blank} a [consulta] com o [dentista].",
       "verb": "remarcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Elas {blank} a [aula] de yoga para mais tarde.",
+      "sentence": "Laura e Beatriz {blank} a [aula] de yoga para mais tarde.",
       "verb": "remarcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} o [casamento] para a [primavera].",
+      "sentence": "Diego e eu {blank} o [casamento] para a [primavera].",
       "verb": "remarcar",
       "tense": "pretérito perfeito",
       "answers": [

@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} um projeto interessante no próximo [semestre].",
+      "sentence": "Diego e Luana {blank} um projeto interessante no próximo [semestre].",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A [empresa] {blank} uma nova plataforma digital em julho.",
+      "sentence": "A Patrícia {blank} uma nova [plataforma] digital em julho.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} uma [ideia] inovadora no nosso trabalho.",
+      "sentence": "Eu e o Leonardo {blank} uma [ideia] inovadora no nosso trabalho.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -158,7 +158,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João {blank} uma nova coleção de [roupas|roupa] no [verão].",
+      "sentence": "José {blank} uma nova coleção de [roupas|roupa] no [verão].",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} a [iniciativa] juntos.",
+      "sentence": "Juliana e eu {blank} a [iniciativa] juntos.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua [equipe] {blank} um serviço diferenciado na próxima reunião.",
+      "sentence": "Ricardo e a [equipe] {blank} um serviço diferenciado na próxima reunião.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -221,7 +221,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [autores|autor] {blank} seus livros na [feira] de setembro.",
+      "sentence": "Larissa e Tiago {blank} seus livros na [feira] de setembro.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a sua nova coleção de arte na última [semana].",
+      "sentence": "Bruno {blank} a sua nova coleção de arte na última [semana].",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} nosso projeto juntos no [semestre] passado.",
+      "sentence": "Larissa e eu {blank} nosso projeto juntos no [semestre] passado.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Elas {blank} a nova linha de [roupas|roupa] no desfile.",
+      "sentence": "Amanda e Carolina {blank} a nova linha de [roupas|roupa] no desfile.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [

@@ -42,7 +42,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o que pensam sobre a nova [proposta].",
+      "sentence": "Paulo e Letícia {blank} o que pensam sobre a nova [proposta].",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} as [novidades|novidade] para os [colegas|colega] ainda hoje.",
+      "sentence": "Amanda {blank} as [novidades|novidade] para os [colegas|colega] ainda hoje.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} a [mensagem] assim que puder.",
+      "sentence": "Bruno {blank} a [mensagem] assim que puder.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} aos [convidados|convidado] onde estacionar.",
+      "sentence": "Rodrigo e eu {blank} aos [convidados|convidado] onde estacionar.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} sempre a [verdade].",
+      "sentence": "Bruna {blank} sempre a [verdade].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} que estamos [prontos|pronto].",
+      "sentence": "Rodrigo e eu {blank} que estamos [prontos|pronto].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Ana {blank} suas [opiniões|opinião] sobre o [assunto].",
+      "sentence": "Você e Carolina {blank} suas [opiniões|opinião] sobre o [assunto].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} que [viria|vir] mais tarde.",
+      "sentence": "Gustavo {blank} que [viria|vir] mais tarde.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} que a [festa] foi incrível.",
+      "sentence": "Patrícia e eu {blank} que a [festa] foi incrível.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} a [verdade] uma para a outra.",
+      "sentence": "Laura e a irmã {blank} a [verdade] uma para a outra.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [

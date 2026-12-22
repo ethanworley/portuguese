@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} bem com o [estresse] da [rotina].",
+      "sentence": "Vinícius {blank} bem com o [estresse] da [rotina].",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} juntos com os [conflitos|conflito].",
+      "sentence": "Vitória e eu {blank} juntos com os [conflitos|conflito].",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e você {blank} com todos os [desafios|desafio] que surgem.",
+      "sentence": "Clara e Gustavo {blank} com todos os [desafios|desafio] que surgem.",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} com a pressão das [provas|prova].",
+      "sentence": "Laura e Diego {blank} com a pressão das [provas|prova].",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} muito bem com os [desafios|desafio] do projeto.",
+      "sentence": "Luana {blank} muito bem com os [desafios|desafio] do projeto.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} com a [tempestade] da melhor forma possível.",
+      "sentence": "Mariana e eu {blank} com a [tempestade] da melhor forma possível.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} com os [desafios|desafio] da vida adulta.",
+      "sentence": "Pedro e eu {blank} com os [desafios|desafio] da vida adulta.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} com as [críticas|crítica] de maneira profissional.",
+      "sentence": "Luiz {blank} com as [críticas|crítica] de maneira profissional.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Pedro {blank} com a pressão do trabalho em [equipe].",
+      "sentence": "Carla e Pedro {blank} com a pressão do trabalho em [equipe].",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [

@@ -112,7 +112,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [pedreiros|pedreiro] {blank} o [telhado] na segunda-feira.",
+      "sentence": "Rodrigo e Paulo {blank} o [telhado] na segunda-feira.",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -203,7 +203,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} a [área de lazer] para os [convidados|convidado].",
+      "sentence": "Patrícia e Marcos {blank} a [área de lazer] para os [convidados|convidado].",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Elas {blank} o armário no fim de [semana].",
+      "sentence": "Gabriela e Letícia {blank} o armário no fim de [semana].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [

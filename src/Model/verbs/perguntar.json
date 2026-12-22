@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} ao líder do [grupo] sobre a [mudança] de planos.",
+      "sentence": "Leonardo e eu {blank} ao líder do [grupo] sobre a [mudança] de planos.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} à diretora sobre as novas regras na próxima [semana].",
+      "sentence": "Marcos {blank} à diretora sobre as novas regras na próxima [semana].",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Ana {blank} ao [professor] sobre o trabalho de casa.",
+      "sentence": "Isabela e Luana {blank} ao [professor] sobre o trabalho de casa.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o que [aconteceu] na escola.",
+      "sentence": "Miguel {blank} o que [aconteceu] na escola.",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} se podemos [viajar] juntos.",
+      "sentence": "Daniel e eu {blank} se podemos [viajar] juntos.",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} sobre a viagem ao [Brasil].",
+      "sentence": "Carla {blank} sobre a viagem ao [Brasil].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} sobre os [deveres|dever] de casa.",
+      "sentence": "Gabriel e Júlia {blank} sobre os [deveres|dever] de casa.",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -266,7 +266,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} sobre as [novidades|novidade] do [projeto].",
+      "sentence": "Clara {blank} sobre as [novidades|novidade] do [projeto].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João {blank} à professora sobre a [prova].",
+      "sentence": "Gabriel {blank} à professora sobre a [prova].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} sobre os [objetivos|objetivo] do projeto.",
+      "sentence": "Bruna e eu {blank} sobre os [objetivos|objetivo] do projeto.",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [clientes|cliente] {blank} se havia opção [vegetariana|vegetariano].",
+      "sentence": "Carla e Eduardo {blank} se havia opção [vegetariana|vegetariano].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [

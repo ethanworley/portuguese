@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} felicidade ao encontrar o [presente].",
+      "sentence": "Ricardo {blank} felicidade ao encontrar o [presente].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} falta dos [amigos|amigo] quando se mudar.",
+      "sentence": "Rafaela {blank} falta dos [amigos|amigo] quando se mudar.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Nós {blank} um pouco de frustração com a [situação].",
+      "sentence": "Eu e o Francisco {blank} um pouco de frustração com a [situação].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [pais] {blank} muito [orgulho] na [cerimônia].",
+      "sentence": "Juliana e Paulo {blank} muito [orgulho] na [cerimônia].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma grande [conexão].",
+      "sentence": "Beatriz e eu {blank} uma grande [conexão].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} [raiva] quando o [trânsito] está ruim.",
+      "sentence": "Patrícia e Mateus {blank} [raiva] quando o [trânsito] está ruim.",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} uma [dor] forte depois da [corrida].",
+      "sentence": "Camila {blank} uma [dor] forte depois da [corrida].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} um [orgulho] imenso ao ver sua filha [formada|formado].",
+      "sentence": "Henrique {blank} um [orgulho] imenso ao ver sua filha [formada|formado].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} uma conexão [especial] durante a conversa.",
+      "sentence": "Isabela e eu {blank} uma conexão [especial] durante a conversa.",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} a pressão antes do [exame].",
+      "sentence": "Amanda e Lucas {blank} a pressão antes do [exame].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [

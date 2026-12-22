@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os [livros|livro] antigos que não precisa mais.",
+      "sentence": "Paulo {blank} os [livros|livro] antigos que não precisa mais.",
       "verb": "vender",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} os [artesanatos|artesanato] que faz à mão.",
+      "sentence": "Clara {blank} os [artesanatos|artesanato] que faz à mão.",
       "verb": "vender",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} o que não usamos para ganhar [espaço].",
+      "sentence": "Eu e a Fernanda {blank} o que não usamos para ganhar [espaço].",
       "verb": "vender",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} serviços de [jardinagem] na região.",
+      "sentence": "Carolina e Mateus {blank} serviços de [jardinagem] na região.",
       "verb": "vender",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} bolos para festas de [aniversário].",
+      "sentence": "Ela {blank} bolos para festas de [aniversário].",
       "verb": "vender",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os amigos de João {blank} os ingressos para o [show].",
+      "sentence": "Os amigos de Eduardo {blank} os ingressos para o [show].",
       "verb": "vender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o [vestido] que não usava mais.",
+      "sentence": "Joana {blank} o [vestido] que não usava mais.",
       "verb": "vender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} nossos [produtos|produto] na [feira].",
+      "sentence": "Eu e o Vinícius {blank} nossos [produtos|produto] na [feira].",
       "verb": "vender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} [doces|doce] para pagar a [excursão].",
+      "sentence": "Eles {blank} [doces|doce] para pagar a [excursão].",
       "verb": "vender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a bicicleta nova na próxima [primavera].",
+      "sentence": "Lúcia {blank} a bicicleta nova na próxima [primavera].",
       "verb": "vender",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e João {blank} os nossos serviços na próxima [conferência].",
+      "sentence": "Eu e Diego {blank} os nossos serviços na próxima [conferência].",
       "verb": "vender",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} as [camisetas|camiseta] desenhadas por nós na próxima [feira].",
+      "sentence": "Laura e eu {blank} as [camisetas|camiseta] desenhadas por nós na próxima [feira].",
       "verb": "vender",
       "tense": "futuro",
       "answers": [
@@ -328,7 +328,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [artistas|artista] {blank} suas [obras|obra] na [exposição].",
+      "sentence": "Laura e Ricardo {blank} suas [obras|obra] na [exposição].",
       "verb": "vender",
       "tense": "futuro",
       "answers": [

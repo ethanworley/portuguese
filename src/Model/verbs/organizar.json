@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O João {blank} um workshop para a [equipe].",
+      "sentence": "O Miguel {blank} um workshop para a [equipe].",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e eu {blank} um [jantar] para os amigos.",
+      "sentence": "Juliana e eu {blank} um [jantar] para os amigos.",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [colegas|colega] {blank} uma [despedida] para o [chefe].",
+      "sentence": "Rafael e Bruna {blank} uma [despedida] para o [chefe].",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} um [almoço] [especial] para o nosso pai.",
+      "sentence": "Leonardo e eu {blank} um [almoço] [especial] para o nosso pai.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} a festa [surpresa] para o Pedro no ano passado.",
+      "sentence": "Patrícia {blank} a festa [surpresa] para o Pedro no ano passado.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -203,7 +203,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João e Ana {blank} um [jantar] beneficente ontem à [noite].",
+      "sentence": "Daniel e Aline {blank} um [jantar] beneficente ontem à [noite].",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Ana {blank} as [tarefas|tarefa] diárias no trabalho.",
+      "sentence": "A Vitória {blank} as [tarefas|tarefa] diárias no trabalho.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} um [plano] de ação conjunto.",
+      "sentence": "Patrícia e eu {blank} um [plano] de ação conjunto.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os meninos {blank} tudo para a [viagem].",
+      "sentence": "Diego e Vinícius {blank} tudo para a [viagem].",
       "verb": "organizar",
       "tense": "presente",
       "answers": [

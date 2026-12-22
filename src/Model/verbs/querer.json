@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} comprar um [carro] novo em breve.",
+      "sentence": "O Pedro {blank} comprar um [carro] novo em breve.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e José {blank} se encontrar para [estudar] amanhã.",
+      "sentence": "Fernanda e José {blank} se encontrar para [estudar] amanhã.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} aquela [sobremesa] deliciosa no [jantar].",
+      "sentence": "Eu e o Gabriel {blank} aquela [sobremesa] deliciosa no [jantar].",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} uma [casa] maior.",
+      "sentence": "Juliana e André {blank} uma [casa] maior.",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} fazer uma [viagem] juntos.",
+      "sentence": "Rafaela e eu {blank} fazer uma [viagem] juntos.",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} fazer uma [surpresa] para o João.",
+      "sentence": "Eu e a Camila {blank} fazer uma [surpresa] para o João.",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} participar da [competição].",
+      "sentence": "Lucas e Beatriz {blank} participar da [competição].",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [

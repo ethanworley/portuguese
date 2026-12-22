@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} para o [escritório] após a reunião.",
+      "sentence": "Carla e Mateus {blank} para o [escritório] após a reunião.",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} para a [academia] depois do trabalho.",
+      "sentence": "Eu e a Juliana {blank} para a [academia] depois do trabalho.",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu [irmão] {blank} a morar com nossos [pais].",
+      "sentence": "O Tiago {blank} a morar com os [pais].",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ao [restaurante] onde nos conhecemos.",
+      "sentence": "Amanda e eu {blank} ao [restaurante] onde nos conhecemos.",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [pássaros|pássaro] {blank} na [primavera].",
+      "sentence": "Eles {blank} na [primavera].",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Meus [pais] {blank} da [praia] muito descansados.",
+      "sentence": "Rafael e Sofia {blank} da [praia] muito descansados.",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eu"
     },
     {
-      "sentence": "O [chefe] {blank} das [férias] na quinta.",
+      "sentence": "O Leonardo {blank} das [férias] na quinta.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [convidados|convidado] {blank} para o [hotel] de táxi.",
+      "sentence": "Eles {blank} para o [hotel] de táxi.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} para a [cidade] quando a [reforma] terminar.",
+      "sentence": "Henrique e eu {blank} para a [cidade] quando a [reforma] terminar.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} da [excursão] no fim da tarde.",
+      "sentence": "Vitória e Lucas {blank} da [excursão] no fim da tarde.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [

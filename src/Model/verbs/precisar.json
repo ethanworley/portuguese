@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} de [férias] assim que possível.",
+      "sentence": "Luana {blank} de [férias] assim que possível.",
       "verb": "precisar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} de uma [resposta] rápida.",
+      "sentence": "Eduardo e eu {blank} de uma [resposta] rápida.",
       "verb": "precisar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} de um [laptop] para o curso.",
+      "sentence": "Daniel e Júlia {blank} de um [laptop] para o curso.",
       "verb": "precisar",
       "tense": "futuro",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ana {blank} de um [carro] novo para ir ao trabalho.",
+      "sentence": "Carla {blank} de um [carro] novo para ir ao trabalho.",
       "verb": "precisar",
       "tense": "presente",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} [pensar] em uma solução.",
+      "sentence": "Lucas e eu {blank} [pensar] em uma solução.",
       "verb": "precisar",
       "tense": "presente",
       "answers": [
@@ -203,7 +203,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [artistas|artista] {blank} de [apoio] para suas novas [ideias|ideia].",
+      "sentence": "Henrique e Rafaela {blank} de [apoio] para suas novas [ideias|ideia].",
       "verb": "precisar",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} de uma pausa após o [almoço].",
+      "sentence": "Joana {blank} de uma pausa após o [almoço].",
       "verb": "precisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} encontrar um bom [restaurante].",
+      "sentence": "Mariana e eu {blank} encontrar um bom [restaurante].",
       "verb": "precisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [médicos|médico] {blank} de mais [equipamentos|equipamento] no hospital.",
+      "sentence": "Bruna e Eduardo {blank} de mais [equipamentos|equipamento] no hospital.",
       "verb": "precisar",
       "tense": "pretérito perfeito",
       "answers": [

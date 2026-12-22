@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} os brinquedos no chão.",
+      "sentence": "Pedro e Luana {blank} os [brinquedos|brinquedo] no chão.",
       "verb": "colocar",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} as [plantas|planta] no [jardim].",
+      "sentence": "Camila e eu {blank} as [plantas|planta] no [jardim].",
       "verb": "colocar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [pedreiros|pedreiro] {blank} o piso novo na [cozinha].",
+      "sentence": "Marcos e Diego {blank} o piso novo na [cozinha].",
       "verb": "colocar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} os brinquedos na [caixa] depois de brincar.",
+      "sentence": "André e eu {blank} os brinquedos na [caixa] depois de brincar.",
       "verb": "colocar",
       "tense": "futuro",
       "answers": [

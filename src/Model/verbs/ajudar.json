@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} sua mãe nas [tarefas|tarefa] de casa.",
+      "sentence": "Bruno {blank} sua mãe nas [tarefas|tarefa] de casa.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} um ao outro em momentos [difíceis|difícil].",
+      "sentence": "Lúcia e eu {blank} um ao outro em momentos [difíceis|difícil].",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua amiga {blank} o [time] durante o campeonato.",
+      "sentence": "Laura e a amiga {blank} o [time] durante o campeonato.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} o [professor] com a apresentação.",
+      "sentence": "Sofia e Eduardo {blank} o [professor] com a apresentação.",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} João a [estudar] para o [exame].",
+      "sentence": "Laura {blank} João a [estudar] para o [exame].",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e Ana {blank} nossos amigos na [mudança].",
+      "sentence": "Eu e Sofia {blank} nossos amigos na [mudança].",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João e Maria {blank} os vizinhos a limpar o [parque] neste sábado.",
+      "sentence": "Rodrigo e Rafaela {blank} os vizinhos a limpar o [parque] neste sábado.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu e você {blank} os alunos a [estudar] para a [prova] na próxima semana.",
+      "sentence": "Eu e a Patrícia {blank} os alunos a [estudar] para a [prova] na próxima semana.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [

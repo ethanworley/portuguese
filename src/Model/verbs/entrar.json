@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João {blank} na festa com toda a [família].",
+      "sentence": "José {blank} na festa com toda a [família].",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} em [casa] quando começa a chover.",
+      "sentence": "Lúcia e eu {blank} em [casa] quando começa a chover.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} na [loja] para fazer compras.",
+      "sentence": "Laura e a irmã {blank} na [loja] para fazer compras.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Cláudia {blank} na [competição] este ano.",
+      "sentence": "A Patrícia {blank} na [competição] este ano.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -140,7 +140,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} no [evento] se confirmarem a presença.",
+      "sentence": "Isabela e Diego {blank} no [evento] se confirmarem a presença.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} no [parque] para o piquenique.",
+      "sentence": "Ricardo e eu {blank} no [parque] para o piquenique.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João e Maria {blank} na [consulta] médica a tempo.",
+      "sentence": "Luiz e Juliana {blank} na [consulta] médica a tempo.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [

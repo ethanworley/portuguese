@@ -24,6 +24,16 @@ The verb ending (`-ar`, `-er`, `-ir`) is not stored; it is derived from the infi
 
 Every verb has exactly 3 sentences for each person in each tense: 12 per tense, 36 per verb **(validated)**. This keeps any filter combination useful, and gives `eu` as much practice as the others even though its forms are often the most irregular (*faço*, *tenho*, *sei*, *fiz*). `haver` is exempt because it is impersonal: all of its sentences are `ele`.
 
+### Subjects
+
+For `ele`, `eles` and `nós`, the three sentences per tense have this shape **(validated)**:
+
+1. **One named subject**: a name for `ele` (*Rafael*, *a Júlia*), names for `eles` (*Bruno e Camila*), and *Nome e eu* or *Eu e Nome* for `nós`. Mapping a named subject to the right person is the useful complexity, especially *Camila e eu* → `nós`.
+2. **One pronoun subject**: *Ele/Ela/Você* (or *a gente*), *Eles/Elas/Vocês*, *Nós*.
+3. **One free choice**: a noun phrase (*Os vizinhos*, *Minha avó*), another name, *Você e eu*, and so on. Don't default to plural professions (*Os professores*, *Os pedreiros*); vary it.
+
+The subject is the text before the blank, after any leading clause ("Se vocês quiserem, {blank}…"). Names in a subject must come from `NAMES` in `scripts/validate.py`: common Brazilian first names, half women and half men. The validator warns when one name is more than 10% of named subjects, so spread them out rather than reaching for Maria and João.
+
 Definitions live in `src/Model/Definitions.json`: `verbsDictionary` (one entry per practiced verb) and `keywords` (vocabulary). Both use `{ description, en: { translation, description } }`.
 
 ## Filters

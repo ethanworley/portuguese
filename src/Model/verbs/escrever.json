@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} um [livro] sobre viagens durante as férias.",
+      "sentence": "José {blank} um [livro] sobre viagens durante as férias.",
       "verb": "escrever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma [carta] para o diretor da escola.",
+      "sentence": "Carla e eu {blank} uma [carta] para o diretor da escola.",
       "verb": "escrever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} um [discurso] para a formatura.",
+      "sentence": "Camila e Rodrigo {blank} um [discurso] para a formatura.",
       "verb": "escrever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} uma [carta] para sua avó toda semana.",
+      "sentence": "Lúcia {blank} uma [carta] para sua avó toda semana.",
       "verb": "escrever",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} nossos [pensamentos|pensamento] em um [diário].",
+      "sentence": "Luiz e eu {blank} nossos [pensamentos|pensamento] em um [diário].",
       "verb": "escrever",
       "tense": "presente",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} ensaios para a apresentação.",
+      "sentence": "Bruno e Letícia {blank} ensaios para a [apresentação].",
       "verb": "escrever",
       "tense": "presente",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O João {blank} um poema para a professora [amanhã].",
+      "sentence": "O Francisco {blank} um poema para a professora [amanhã].",
       "verb": "escrever",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} uma história juntos no próximo [ano].",
+      "sentence": "Laura e eu {blank} uma história juntos no próximo [ano].",
       "verb": "escrever",
       "tense": "futuro",
       "answers": [
@@ -328,7 +328,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [autores|autor] {blank} a continuação do [livro] juntos.",
+      "sentence": "Aline e Gustavo {blank} a continuação do [livro] juntos.",
       "verb": "escrever",
       "tense": "futuro",
       "answers": [

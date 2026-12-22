@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} com seus filhos no [parque].",
+      "sentence": "Gabriela {blank} com seus filhos no [parque].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Maria {blank} pelo centro da [cidade].",
+      "sentence": "Você e Letícia {blank} pelo centro da [cidade].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} de bicicleta para a [escola].",
+      "sentence": "Miguel {blank} de bicicleta para a [escola].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} com os amigos no [parque].",
+      "sentence": "Júlia {blank} com os amigos no [parque].",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -200,7 +200,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} de [barco] no [lago].",
+      "sentence": "Juliana e eu {blank} de [barco] no [lago].",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Meus [avós] {blank} de [trem] pela primeira vez.",
+      "sentence": "Carla e Rodrigo {blank} de [trem] pela primeira vez.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} pela [cidade] no próximo mês.",
+      "sentence": "Amanda e eu {blank} pela [cidade] no próximo mês.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} a pé para a [escola] amanhã.",
+      "sentence": "Gabriel {blank} a pé para a [escola] amanhã.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As [crianças|criança] {blank} a cavalo no [passeio] de sábado.",
+      "sentence": "Lucas e Amanda {blank} a cavalo no [passeio] de sábado.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [

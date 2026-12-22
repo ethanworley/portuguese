@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} a um [entendimento] mútuo.",
+      "sentence": "Júlia e eu {blank} a um [entendimento] mútuo.",
       "verb": "chegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [convidados|convidado] {blank} atrasados ao [casamento].",
+      "sentence": "Gustavo e Clara {blank} atrasados ao [casamento].",
       "verb": "chegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} sempre no mesmo [momento].",
+      "sentence": "Rafaela e eu {blank} sempre no mesmo [momento].",
       "verb": "chegar",
       "tense": "presente",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [ônibus] {blank} lotados no [horário] de pico.",
+      "sentence": "Laura e Miguel {blank} atrasados no [horário] de pico.",
       "verb": "chegar",
       "tense": "presente",
       "answers": [

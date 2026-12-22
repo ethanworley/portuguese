@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} com [dedicação] todos os dias.",
+      "sentence": "Larissa {blank} com [dedicação] todos os dias.",
       "verb": "trabalhar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} em um [projeto] [importante].",
+      "sentence": "Diego e eu {blank} em um [projeto] [importante].",
       "verb": "trabalhar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria e você {blank} no mesmo [escritório].",
+      "sentence": "Mariana e você {blank} no mesmo [escritório].",
       "verb": "trabalhar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ele {blank} o dia todo na [fábrica].",
+      "sentence": "O Marcos {blank} o dia todo na [fábrica].",
       "verb": "trabalhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} na mesma [empresa] por anos.",
+      "sentence": "Gabriela e Marcos {blank} na mesma [empresa] por anos.",
       "verb": "trabalhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} bem naquele [projeto].",
+      "sentence": "Eu e a Fernanda {blank} bem naquele [projeto].",
       "verb": "trabalhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João e Maria {blank} na organização do festival no próximo [mês].",
+      "sentence": "Miguel e Letícia {blank} na organização do festival no próximo [mês].",
       "verb": "trabalhar",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ele {blank} em um novo [livro] até o final do ano.",
+      "sentence": "O Henrique {blank} em um novo [livro] até o final do ano.",
       "verb": "trabalhar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} em um [projeto] [sustentável] no futuro.",
+      "sentence": "Beatriz e eu {blank} em um [projeto] [sustentável] no futuro.",
       "verb": "trabalhar",
       "tense": "futuro",
       "answers": [

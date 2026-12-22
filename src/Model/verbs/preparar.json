@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Carlos e Ana {blank} a [apresentação] para a reunião.",
+      "sentence": "Carlos e Lúcia {blank} a [apresentação] para a reunião.",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} tudo muito bem para o [evento].",
+      "sentence": "Laura {blank} tudo muito bem para o [evento].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} as [informações|informação] necessárias para a [pesquisa].",
+      "sentence": "Sofia e eu {blank} as [informações|informação] necessárias para a [pesquisa].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -150,7 +150,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} os materiais antes da [aula].",
+      "sentence": "Leonardo e Clara {blank} os materiais antes da [aula].",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} a [apresentação] para o trabalho.",
+      "sentence": "Marcos {blank} a [apresentação] para o trabalho.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -190,7 +190,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} o [almoço] para os convidados.",
+      "sentence": "Ricardo e eu {blank} o [almoço] para os convidados.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o [café] todas as [manhãs|manhã].",
+      "sentence": "Miguel {blank} o [café] todas as [manhãs|manhã].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Carlos {blank} tudo para o [casamento].",
+      "sentence": "Rafaela e Carlos {blank} tudo para o [casamento].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a [equipe] para o [torneio].",
+      "sentence": "Eu e o Rafael {blank} a [equipe] para o [torneio].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [

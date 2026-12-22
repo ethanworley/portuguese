@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} pelo site de compras antes de [decidir].",
+      "sentence": "Júlia {blank} pelo site de compras antes de [decidir].",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} na internet em busca de [informações|informação].",
+      "sentence": "Eu e o Bruno {blank} na internet em busca de [informações|informação].",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} pelo [site] do museu durante a aula.",
+      "sentence": "Felipe e Joana {blank} pelo [site] do museu durante a aula.",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} nas redes sociais para se conectar com os [amigos|amigo].",
+      "sentence": "Marcos {blank} nas redes sociais para se conectar com os [amigos|amigo].",
       "verb": "navegar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} pelo aplicativo a [semana] toda.",
+      "sentence": "Amanda e eu {blank} pelo aplicativo a [semana] toda.",
       "verb": "navegar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} por [vídeos|vídeo] no YouTube de vez em quando.",
+      "sentence": "Gabriel e Larissa {blank} por [vídeos|vídeo] no YouTube de vez em quando.",
       "verb": "navegar",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} pelo blog para aprender novas [receitas|receita].",
+      "sentence": "Bruna {blank} pelo blog para aprender novas [receitas|receita].",
       "verb": "navegar",
       "tense": "presente",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} juntos no próximo [feriado].",
+      "sentence": "Carolina e eu {blank} juntos no próximo [feriado].",
       "verb": "navegar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Elas {blank} por novas [aventuras|aventura] em breve.",
+      "sentence": "Fernanda e Clara {blank} por novas [aventuras|aventura] em breve.",
       "verb": "navegar",
       "tense": "futuro",
       "answers": [

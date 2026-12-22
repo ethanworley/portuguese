@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} o estoque toda [semana].",
+      "sentence": "Amanda e Daniel {blank} o estoque toda [semana].",
       "verb": "verificar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} as [informações|informação] juntos.",
+      "sentence": "Eu e a Carolina {blank} as [informações|informação] juntos.",
       "verb": "verificar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [médicos|médico] {blank} o [pulso] do paciente.",
+      "sentence": "Eles {blank} o [pulso] do paciente.",
       "verb": "verificar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O [professor] {blank} as [respostas|resposta] da [prova].",
+      "sentence": "O professor Eduardo {blank} as [respostas|resposta] da [prova].",
       "verb": "verificar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [pais] {blank} o [material] escolar dos filhos.",
+      "sentence": "Vitória e Daniel {blank} o [material] escolar dos filhos.",
       "verb": "verificar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} cada [detalhe] do [contrato].",
+      "sentence": "Rafaela e eu {blank} cada [detalhe] do [contrato].",
       "verb": "verificar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O [médico] {blank} os resultados do [exame] na sexta.",
+      "sentence": "O doutor Rodrigo {blank} os resultados do [exame] na sexta.",
       "verb": "verificar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} as [respostas|resposta] com o gabarito.",
+      "sentence": "Lucas e Amanda {blank} as [respostas|resposta] com o gabarito.",
       "verb": "verificar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} o [equipamento] antes da [competição].",
+      "sentence": "Vinícius e eu {blank} o [equipamento] antes da [competição].",
       "verb": "verificar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [professores|professor] {blank} a [presença] de todos na entrada.",
+      "sentence": "Elas {blank} a [presença] de todos na entrada.",
       "verb": "verificar",
       "tense": "futuro",
       "answers": [

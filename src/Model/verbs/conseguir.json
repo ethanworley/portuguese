@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} realizar a [tarefa] antes do [prazo].",
+      "sentence": "Eduardo {blank} realizar a [tarefa] antes do [prazo].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} atingir suas metas este [ano].",
+      "sentence": "A Aline {blank} atingir suas metas este [ano].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} tirar boas notas no [exame].",
+      "sentence": "Eu e o Gustavo {blank} tirar boas notas no [exame].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} terminar o [mural] até sexta.",
+      "sentence": "Felipe e Mariana {blank} terminar o [mural] até sexta.",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} concluir o [trabalho] com sucesso.",
+      "sentence": "Vitória e eu {blank} concluir o [trabalho] com sucesso.",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -221,7 +221,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} ver as notas no [site].",
+      "sentence": "Bruno e Clara {blank} ver as notas no [site].",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -266,7 +266,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João {blank} comprar os ingressos para o [show].",
+      "sentence": "Diego {blank} comprar os ingressos para o [show].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -302,7 +302,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} compartilhar [ideias|ideia] durante a reunião.",
+      "sentence": "Vitória e eu {blank} compartilhar [ideias|ideia] durante a reunião.",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [médicos|médico] {blank} salvar o paciente.",
+      "sentence": "Sofia e Ricardo {blank} salvar o [cachorro] ferido.",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [

@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os alunos {blank} as [respostas|resposta] antes da [prova].",
+      "sentence": "Júlia e Felipe {blank} as [respostas|resposta] antes da [prova].",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A [equipe] {blank} todos os requisitos do projeto.",
+      "sentence": "O Leonardo {blank} todos os requisitos do [projeto].",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -190,7 +190,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedrinho {blank} tudo que for importante na [reunião].",
+      "sentence": "Gabriela {blank} tudo que for importante na [reunião].",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -200,7 +200,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} os valores do orçamento [amanhã].",
+      "sentence": "Henrique e eu {blank} os valores do orçamento [amanhã].",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} os horários do [transporte público].",
+      "sentence": "Camila e eu {blank} os horários do [transporte público].",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} as [provas|prova] de segurança constantemente.",
+      "sentence": "Daniel e Amanda {blank} o estoque da [loja] toda semana.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [

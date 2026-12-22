@@ -62,7 +62,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} várias pessoas legais na [festa].",
+      "sentence": "Juliana e eu {blank} várias pessoas legais na [festa].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} o [museu] durante a [excursão].",
+      "sentence": "Leonardo e Sofia {blank} o [museu] durante a [excursão].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a nova professora da [escola].",
+      "sentence": "Larissa {blank} a nova professora da [escola].",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Ana {blank} aquele [artista] famoso?",
+      "sentence": "Você e Mariana {blank} aquele [artista] famoso?",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a nova professora na [semana] passada.",
+      "sentence": "Diego e eu {blank} a nova professora na [semana] passada.",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} a [cidade] quando foi a trabalho.",
+      "sentence": "Mateus {blank} a [cidade] quando foi a trabalho.",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e Carlos {blank} o famoso artista no [evento].",
+      "sentence": "Gabriela e Carlos {blank} o famoso artista no [evento].",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [

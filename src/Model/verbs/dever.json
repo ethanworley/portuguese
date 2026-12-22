@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} [participar] da [reunião] amanhã.",
+      "sentence": "Leonardo {blank} [participar] da [reunião] amanhã.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} buscar as [crianças|criança] na escola.",
+      "sentence": "Larissa e eu {blank} buscar as [crianças|criança] na escola.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} terminar a lição antes do [jantar].",
+      "sentence": "José {blank} terminar a lição antes do [jantar].",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} ir ao [médico] na próxima semana.",
+      "sentence": "Mariana e eu {blank} ir ao [médico] na próxima semana.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e seus amigos {blank} participar do [evento].",
+      "sentence": "Mariana e os amigos {blank} participar do [evento].",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -194,7 +194,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} comprar [leite] hoje à tarde.",
+      "sentence": "Gabriela {blank} comprar [leite] hoje à tarde.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -266,7 +266,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} duas [parcelas|parcela] do [empréstimo].",
+      "sentence": "Letícia {blank} duas [parcelas|parcela] do [empréstimo].",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele e Ana {blank} muito aos [pais] durante a [faculdade].",
+      "sentence": "Ele e Júlia {blank} muito aos [pais] durante a [faculdade].",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} dois meses de [aluguel] no ano passado.",
+      "sentence": "Aline e eu {blank} dois meses de [aluguel] no ano passado.",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [

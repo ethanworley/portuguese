@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} às suas dúvidas [amanhã].",
+      "sentence": "Mateus {blank} às suas dúvidas [amanhã].",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} a essa questão na próxima [aula].",
+      "sentence": "Aline e eu {blank} a essa questão na próxima [aula].",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eu"
     },
     {
-      "sentence": "As [crianças|criança] {blank} as [cartas|carta] que receberam do correio.",
+      "sentence": "Letícia e Rodrigo {blank} as [cartas|carta] que receberam do correio.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e a Ana {blank} aos pedidos de ajuda [amanhã].",
+      "sentence": "Eu e a Vitória {blank} aos pedidos de ajuda [amanhã].",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} honestamente às indagações do [professor].",
+      "sentence": "Vinícius {blank} honestamente às indagações do [professor].",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} as [mensagens|mensagem] dos amigos rapidamente.",
+      "sentence": "Isabela {blank} as [mensagens|mensagem] dos amigos rapidamente.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -203,7 +203,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} às [propostas|proposta] de forma muito clara.",
+      "sentence": "Fernanda e Gustavo {blank} às [propostas|proposta] de forma muito clara.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -221,7 +221,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} às [avaliações|avaliação] dos [clientes|cliente] em até um dia.",
+      "sentence": "Bruno e eu {blank} às [avaliações|avaliação] dos [clientes|cliente] em até um dia.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana {blank} a todos os [convites|convite] que recebeu.",
+      "sentence": "Luana {blank} a todos os [convites|convite] que recebeu.",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} à [pesquisa] da [empresa].",
+      "sentence": "Luiz e eu {blank} à [pesquisa] da [empresa].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -329,7 +329,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} à [pergunta] em coro.",
+      "sentence": "Júlia e Pedro {blank} à [pergunta] em coro.",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [

@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} um bom [emprego] no futuro.",
+      "sentence": "Rafael {blank} um bom [emprego] no futuro.",
       "verb": "possuir",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} um [barco] no próximo [verão].",
+      "sentence": "Bruna e eu {blank} um [barco] no próximo [verão].",
       "verb": "possuir",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e você {blank} uma [loja] juntas no futuro.",
+      "sentence": "Amanda e Clara {blank} uma [loja] juntas no futuro.",
       "verb": "possuir",
       "tense": "futuro",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} um interesse crescente por ciência.",
+      "sentence": "Gabriel e Larissa {blank} um interesse crescente por ciência na [escola].",
       "verb": "possuir",
       "tense": "presente",
       "answers": [
@@ -185,7 +185,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} um bom [entendimento] sobre o [projeto].",
+      "sentence": "Eu e o Rodrigo {blank} um bom [entendimento] sobre o [projeto].",
       "verb": "possuir",
       "tense": "presente",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Joana {blank} muitos [livros|livro] na estante.",
+      "sentence": "Fernanda e Joana {blank} muitos [livros|livro] na estante.",
       "verb": "possuir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} uma [loja] juntos por dez anos.",
+      "sentence": "Paulo e eu {blank} uma [loja] juntos por dez anos.",
       "verb": "possuir",
       "tense": "pretérito perfeito",
       "answers": [

@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} na melhor solução para o [problema].",
+      "sentence": "Mariana {blank} na melhor solução para o [problema].",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} que [precisamos|precisar] de mais tempo.",
+      "sentence": "André e eu {blank} que [precisamos|precisar] de mais tempo.",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} em voltar a [estudar].",
+      "sentence": "Gabriela {blank} em voltar a [estudar].",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} em fazer uma [viagem] juntos.",
+      "sentence": "Diego e Fernanda {blank} em fazer uma [viagem] juntos.",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} em viajar nas [férias].",
+      "sentence": "Letícia {blank} em viajar nas [férias].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} sobre a festa de [aniversário].",
+      "sentence": "Leonardo e eu {blank} sobre a festa de [aniversário].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Ana {blank} que era uma boa [escolha].",
+      "sentence": "Você e Júlia {blank} que era uma boa [escolha].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -238,7 +238,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} juntos sobre a [viagem] nas próximas semanas.",
+      "sentence": "Rodrigo e Amanda {blank} juntos sobre a [viagem] nas próximas semanas.",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} na estratégia para o próximo [ano].",
+      "sentence": "Amanda e eu {blank} na estratégia para o próximo [ano].",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} em um jeito de [economizar] mais.",
+      "sentence": "Bruna {blank} em um jeito de [economizar] mais.",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [

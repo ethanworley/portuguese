@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [proprietários|proprietário] {blank} a venda do [terreno].",
+      "sentence": "Daniel e Fernanda {blank} a venda do [terreno].",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -190,7 +190,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a petição até [amanhã].",
+      "sentence": "Isabela e Mateus {blank} a petição até [amanhã].",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} os [papéis|papel] juntos.",
+      "sentence": "Ricardo e eu {blank} os [papéis|papel] juntos.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As alunas {blank} a [lista] de presença em toda aula.",
+      "sentence": "Amanda e Bruna {blank} a [lista] de presença em toda aula.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [

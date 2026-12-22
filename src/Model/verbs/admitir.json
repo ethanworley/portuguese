@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Os [colegas|colega] {blank} ter cometido um erro no [relatório].",
+      "sentence": "Beatriz e Rodrigo {blank} ter cometido um erro no [relatório].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} dois novos [alunos|aluno] na [turma] ontem.",
+      "sentence": "Eu e a Patrícia {blank} dois novos [alunos|aluno] na [turma] ontem.",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todos os candidatos [amanhã].",
+      "sentence": "A Aline {blank} todos os candidatos [amanhã].",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} nossos erros quando a [avaliação] sair.",
+      "sentence": "Vinícius e eu {blank} nossos erros quando a [avaliação] sair.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} que temos que [melhorar].",
+      "sentence": "Mateus e eu {blank} que temos que [melhorar].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -311,7 +311,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} a importância da disciplina.",
+      "sentence": "Fernanda e Diego {blank} a importância da disciplina na [rotina].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [

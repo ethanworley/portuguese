@@ -52,7 +52,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a construção da nova [escola] até o mês que vem.",
+      "sentence": "Paulo e Gustavo {blank} a construção da nova [escola] até o mês que vem.",
       "verb": "planejar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a festa [surpresa] para a Maria.",
+      "sentence": "Bruno {blank} a festa [surpresa] para a Maria.",
       "verb": "planejar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} uma nova [estratégia] para o [projeto].",
+      "sentence": "Vitória e eu {blank} uma nova [estratégia] para o [projeto].",
       "verb": "planejar",
       "tense": "futuro",
       "answers": [
@@ -167,7 +167,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} a viagem de férias na [praia].",
+      "sentence": "Isabela e eu {blank} a viagem de férias na [praia].",
       "verb": "planejar",
       "tense": "presente",
       "answers": [
@@ -176,7 +176,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} uma [surpresa] para a mãe.",
+      "sentence": "Aline e a irmã {blank} uma [surpresa] para a mãe.",
       "verb": "planejar",
       "tense": "presente",
       "answers": [
@@ -266,7 +266,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a formação do [time] de [futebol].",
+      "sentence": "Rodrigo {blank} a formação do [time] de [futebol].",
       "verb": "planejar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -275,7 +275,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} todos os [passos|passo] do [projeto].",
+      "sentence": "Tiago e eu {blank} todos os [passos|passo] do [projeto].",
       "verb": "planejar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As meninas {blank} uma [surpresa] para a professora.",
+      "sentence": "Carla e Joana {blank} uma [surpresa] para a professora.",
       "verb": "planejar",
       "tense": "pretérito perfeito",
       "answers": [

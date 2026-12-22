@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Luis {blank} as vantagens e desvantagens da [proposta].",
+      "sentence": "Eduardo {blank} as vantagens e desvantagens da [proposta].",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} as possibilidades de [viagem].",
+      "sentence": "André e eu {blank} as possibilidades de [viagem].",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As professoras {blank} os trabalhos dos [alunos|aluno] ontem.",
+      "sentence": "Bruna e Isabela {blank} os trabalhos dos [alunos|aluno] ontem.",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -170,7 +170,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} o [projeto] juntos na semana que vem.",
+      "sentence": "Eu e o Henrique {blank} o [projeto] juntos na semana que vem.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -200,7 +200,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} os pontos importantes do [relatório] depois.",
+      "sentence": "Leonardo {blank} os pontos importantes do [relatório] depois.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -220,7 +220,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [professores|professor] {blank} as [provas|prova] no fim de semana.",
+      "sentence": "Sofia e Daniel {blank} as [provas|prova] no fim de semana.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -284,7 +284,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} as [evidências|evidência] do caso.",
+      "sentence": "Carolina e eu {blank} as [evidências|evidência] do caso.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -293,7 +293,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} o conteúdo da aula.",
+      "sentence": "Gabriel e Letícia {blank} o conteúdo da [aula].",
       "verb": "analisar",
       "tense": "presente",
       "answers": [

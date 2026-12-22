@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} seu laptop para o [trabalho] todas as semanas.",
+      "sentence": "O Eduardo {blank} seu laptop para o [trabalho] todas as semanas.",
       "verb": "levar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} frutas frescas do [mercado].",
+      "sentence": "Patrícia e Henrique {blank} frutas frescas do [mercado].",
       "verb": "levar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você e eu {blank} o projeto para discussão [amanhã].",
+      "sentence": "Júlia e eu {blank} o projeto para discussão [amanhã].",
       "verb": "levar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} seu cachorro ao veterinário [ontem].",
+      "sentence": "Rafael {blank} seu cachorro ao veterinário [ontem].",
       "verb": "levar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} muitos [presentes|presente] para a festa.",
+      "sentence": "Aline e eu {blank} muitos [presentes|presente] para a festa.",
       "verb": "levar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -209,7 +209,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [convidados|convidado] {blank} [vinho] para o [jantar].",
+      "sentence": "Bruna e Marcos {blank} [vinho] para o [jantar].",
       "verb": "levar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} nossos [amigos|amigo] para a festa.",
+      "sentence": "Daniel e eu {blank} nossos [amigos|amigo] para a festa.",
       "verb": "levar",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} suas obras de arte para a [exposição].",
+      "sentence": "Vinícius e Letícia {blank} suas obras de arte para a [exposição].",
       "verb": "levar",
       "tense": "futuro",
       "answers": [

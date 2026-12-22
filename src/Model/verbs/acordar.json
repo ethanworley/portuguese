@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} animada para a [festa].",
+      "sentence": "Aline {blank} animada para a [festa].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os meninos {blank} tarde aos [sábados|sábado].",
+      "sentence": "Tiago e Miguel {blank} tarde aos [sábados|sábado].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} [cansados|cansado] todos os dias.",
+      "sentence": "Fernanda e eu {blank} [cansados|cansado] todos os dias.",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As [crianças|criança] {blank} animadas para a escola.",
+      "sentence": "Clara e Beatriz {blank} animadas para a [escola].",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} antes do [amanhecer].",
+      "sentence": "Vitória e eu {blank} antes do [amanhecer].",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} mais cedo para o [trabalho] amanhã.",
+      "sentence": "Leonardo {blank} mais cedo para o [trabalho] amanhã.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} para a [festa] no próximo fim de semana.",
+      "sentence": "Isabela e eu {blank} para a [festa] no próximo fim de semana.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e você {blank} a tempo para o [evento].",
+      "sentence": "Luana e você {blank} a tempo para o [evento].",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [

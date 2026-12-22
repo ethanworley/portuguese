@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} em responsabilidade na [equipe].",
+      "sentence": "A Sofia {blank} em responsabilidade na [equipe].",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} mais [próximos|próximo] ao longo do tempo.",
+      "sentence": "Vinícius e eu {blank} mais [próximos|próximo] ao longo do tempo.",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} [rápido] em altura durante o [verão].",
+      "sentence": "Pedro e Laura {blank} [rápido] em altura durante o [verão].",
       "verb": "crescer",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} em conhecimento ao longo do [curso].",
+      "sentence": "Rafaela {blank} em conhecimento ao longo do [curso].",
       "verb": "crescer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e João {blank} muito nesse [projeto].",
+      "sentence": "Você e Luiz {blank} muito nesse [projeto].",
       "verb": "crescer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} na [cidade] de Recife.",
+      "sentence": "Beatriz {blank} na [cidade] de Recife.",
       "verb": "crescer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} em [sabedoria] e experiência ao longo do tempo.",
+      "sentence": "Felipe {blank} em [sabedoria] e experiência ao longo do tempo.",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} forte juntos para superar [desafios|desafio].",
+      "sentence": "Eu e o Marcos {blank} forte juntos para superar [desafios|desafio].",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Elas {blank} em número e influência no [mercado].",
+      "sentence": "Fernanda e Aline {blank} em número e influência no [mercado].",
       "verb": "crescer",
       "tense": "futuro",
       "answers": [

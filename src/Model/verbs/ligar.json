@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} para o Dr. Carlos [sempre].",
+      "sentence": "Joana {blank} para o Dr. Carlos [sempre].",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} para a [empresa] [frequentemente].",
+      "sentence": "Francisco {blank} para a [empresa] [frequentemente].",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} para nossos [pais] todos os sábados.",
+      "sentence": "Lúcia e eu {blank} para nossos [pais] todos os sábados.",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [clientes|cliente] {blank} para reclamar do [produto].",
+      "sentence": "Fernanda e Rafael {blank} para reclamar do [produto].",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} para o [irmão] dela no domingo.",
+      "sentence": "A Laura {blank} para o [irmão] dela no domingo.",
       "verb": "ligar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} para o [dentista] na semana passada.",
+      "sentence": "Gabriel e eu {blank} para o [dentista] na semana passada.",
       "verb": "ligar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "O João {blank} para a [namorada|namorado] dele na sexta-feira.",
+      "sentence": "O André {blank} para a [namorada|namorado] dele na sexta-feira.",
       "verb": "ligar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e a Ana {blank} para avisar sobre o [evento].",
+      "sentence": "Ela e a Rafaela {blank} para avisar sobre o [evento].",
       "verb": "ligar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} para a professora na próxima [aula].",
+      "sentence": "Leonardo {blank} para a professora na próxima [aula].",
       "verb": "ligar",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} para nossos [amigos|amigo] mais tarde.",
+      "sentence": "Beatriz e eu {blank} para nossos [amigos|amigo] mais tarde.",
       "verb": "ligar",
       "tense": "futuro",
       "answers": [
@@ -288,12 +288,12 @@
       "person": "ele"
     },
     {
-      "sentence": "As crianças {blank} para os [avós] durante o [feriado].",
+      "sentence": "Isabela e o irmão {blank} para os [avós] durante o [feriado].",
       "verb": "ligar",
       "tense": "futuro",
       "answers": [
-        "vão ligar",
-        "ligarão"
+        "ligarão",
+        "vão ligar"
       ],
       "person": "eles"
     },

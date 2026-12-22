@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} uma nova [conta] bancária semana passada.",
+      "sentence": "Larissa e eu {blank} uma nova [conta] bancária semana passada.",
       "verb": "abrir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} seus [livros|livro] na página 10.",
+      "sentence": "Bruno e Camila {blank} seus [livros|livro] na página 10.",
       "verb": "abrir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} nossos [livros|livro] para [estudar].",
+      "sentence": "Rafael e eu {blank} nossos [livros|livro] para [estudar].",
       "verb": "abrir",
       "tense": "presente",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eu"
     },
     {
-      "sentence": "O diretor {blank} a reunião com um [discurso].",
+      "sentence": "O Gustavo {blank} a reunião com um [discurso].",
       "verb": "abrir",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [loja] mais tarde durante o [feriado].",
+      "sentence": "Júlia e eu {blank} a [loja] mais tarde durante o [feriado].",
       "verb": "abrir",
       "tense": "futuro",
       "answers": [

@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} ao [parque] com os amigos.",
+      "sentence": "André {blank} ao [parque] com os amigos.",
       "verb": "ir",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} ao teatro hoje à [noite].",
+      "sentence": "Eu e o Mateus {blank} ao teatro hoje à [noite].",
       "verb": "ir",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} ao [médico] toda quarta-feira.",
+      "sentence": "Sofia e Pedro {blank} ao [médico] toda quarta-feira.",
       "verb": "ir",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} à escola pela [manhã].",
+      "sentence": "Beatriz {blank} à escola pela [manhã].",
       "verb": "ir",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Ana e o Carlos {blank} aos [jogos|jogo] de [futebol] no último mês.",
+      "sentence": "A Camila e o Carlos {blank} aos [jogos|jogo] de [futebol] no último mês.",
       "verb": "ir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} à [consulta] médica ontem.",
+      "sentence": "Leonardo {blank} à [consulta] médica ontem.",
       "verb": "ir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} ao teatro no último fim de [semana].",
+      "sentence": "Clara e eu {blank} ao teatro no último fim de [semana].",
       "verb": "ir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -282,7 +282,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} fazer compras [amanhã].",
+      "sentence": "Fernanda e eu {blank} fazer compras [amanhã].",
       "verb": "ir",
       "tense": "futuro",
       "answers": [
@@ -313,13 +313,12 @@
       "person": "ele"
     },
     {
-      "sentence": "Meus pais {blank} ao [médico] na próxima semana.",
+      "sentence": "Vitória e Gabriel {blank} ao [médico] na próxima semana.",
       "verb": "ir",
       "tense": "futuro",
       "answers": [
         "irão",
-        "vão",
-        "vão ir"
+        "vão"
       ],
       "person": "eles"
     },

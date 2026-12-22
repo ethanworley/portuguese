@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a [resposta] correta na [prova].",
+      "sentence": "Luiz {blank} a [resposta] correta na [prova].",
       "verb": "encontrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} muitos [amigos|amigo] em comum.",
+      "sentence": "Amanda e eu {blank} muitos [amigos|amigo] em comum.",
       "verb": "encontrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} um [presente] perfeito para a festa.",
+      "sentence": "Lúcia {blank} um [presente] perfeito para a festa.",
       "verb": "encontrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os [alunos|aluno] {blank} um [erro] no [mapa].",
+      "sentence": "Gabriel e Lucas {blank} um [erro] no [mapa].",
       "verb": "encontrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o [endereço] da escola.",
+      "sentence": "Gabriela {blank} o [endereço] da escola.",
       "verb": "encontrar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} um bom [restaurante] no centro.",
+      "sentence": "José e eu {blank} um bom [restaurante] no centro.",
       "verb": "encontrar",
       "tense": "presente",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As meninas {blank} novas brincadeiras para o [parque].",
+      "sentence": "Júlia e Camila {blank} novas brincadeiras para o [parque].",
       "verb": "encontrar",
       "tense": "presente",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} os [documentos|documento] que precisam amanhã.",
+      "sentence": "Eduardo e Rafaela {blank} os [documentos|documento] que precisam amanhã.",
       "verb": "encontrar",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} seus fones de ouvido na [casa] da Maria.",
+      "sentence": "A Carla {blank} os fones de ouvido na [casa] da avó.",
       "verb": "encontrar",
       "tense": "futuro",
       "answers": [
