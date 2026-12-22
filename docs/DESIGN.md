@@ -18,7 +18,7 @@ Each verb has a file in `src/Model/verbs/<verb>.json`, listed in `src/Model/verb
 
 `person` is the grammatical person of the conjugation, not the literal subject. *Você*, names and singular nouns are `ele`; *vocês*, plural nouns and pairs without *eu* ("Ana e Carlos") are `eles`; any group including *eu* ("Maria e eu") is `nós`; *a gente* is `ele`. In the UI these show as `eu`, `ele/ela/você`, `nós`, `eles/elas/vocês`.
 
-The verb ending (`-ar`, `-er`, `-ir`) is not stored; it is derived from the infinitive.
+The verb ending (`-ar`, `-er`, `-ir`) is not stored; it is derived from the infinitive. The exception is *pôr*, which is grouped with `-er` (it comes from Old Portuguese *poer* and is traditionally second conjugation), rather than getting its own `-or` button.
 
 ### Balance
 

@@ -1,0 +1,341 @@
+{
+  "verb": "pôr",
+  "problems": [
+    {
+      "sentence": "Eu {blank} [açúcar] no café toda manhã.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "ponho"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu sempre {blank} o [despertador] para as seis.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "ponho"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [lixo] para fora antes de dormir.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "ponho"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "A Carolina {blank} a [mesa] enquanto o pai cozinha.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "põe"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Ele {blank} a [culpa] em todo mundo, menos nele mesmo.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "põe"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Minha avó {blank} [canela] em tudo que cozinha.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "põe"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Eduardo e eu {blank} dinheiro na [poupança] todo mês.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "pomos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Nós {blank} as crianças para [dormir] às oito.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "pomos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Você e eu {blank} música para tocar durante a [faxina].",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "pomos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Lucas e Sofia {blank} os [casacos|casaco] antes de sair.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "põem"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eles {blank} os pés na água assim que chegam à [praia].",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "põem"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Os vizinhos {blank} o carro na nossa [vaga] toda semana.",
+      "verb": "pôr",
+      "tense": "presente",
+      "answers": [
+        "põem"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} sal demais no [feijão].",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pus"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o celular para [carregar] e esqueci em casa.",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pus"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} meu nome na [lista] de espera.",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pus"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "O Mateus {blank} um [anúncio] do apartamento na internet.",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pôs"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Ela {blank} o [vestido] azul para o casamento.",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pôs"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "O professor {blank} as notas no [mural].",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pôs"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Aline e eu {blank} as fotos da viagem num [porta-retratos].",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pusemos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Nós {blank} a [mesa] no quintal para o almoço.",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pusemos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu e meu irmão {blank} os móveis no lugar depois da [mudança].",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "pusemos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Gabriela e Diego {blank} fim ao [namoro] depois de três anos.",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "puseram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Vocês {blank} [protetor solar] antes de ir à praia?",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "puseram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Os pedreiros {blank} o piso novo da [cozinha] em dois dias.",
+      "verb": "pôr",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "puseram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} a [roupa] na máquina antes de sair.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porei",
+        "vou pôr"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} um [casaco] porque vai esfriar à noite.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porei",
+        "vou pôr"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} essas ideias em [prática] no próximo projeto.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porei",
+        "vou pôr"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "O Ricardo {blank} as [plantas|planta] no sol amanhã de manhã.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porá",
+        "vai pôr"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Você {blank} o bebê no [berço] depois do banho?",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porá",
+        "vai pôr"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "A empresa {blank} um anúncio no [jornal] procurando estagiários.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porá",
+        "vai pôr"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Juliana e eu {blank} a casa [à venda] no fim do ano.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "poremos",
+        "vamos pôr"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Nós {blank} ordem na [bagunça] do escritório amanhã.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "poremos",
+        "vamos pôr"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Você e eu {blank} as [decorações|decoração] de Natal no fim de semana.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "poremos",
+        "vamos pôr"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Bruno e Camila {blank} o nome da avó na [filha|filho].",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porão",
+        "vão pôr"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eles {blank} o [lixo] para fora quando o caminhão passar.",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porão",
+        "vão pôr"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Os organizadores {blank} mais cadeiras no [salão].",
+      "verb": "pôr",
+      "tense": "futuro",
+      "answers": [
+        "porão",
+        "vão pôr"
+      ],
+      "person": "eles"
+    }
+  ]
+}

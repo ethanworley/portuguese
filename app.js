@@ -111,6 +111,8 @@ function makeVerbTooltipHTML(verb) {
 }
 
 function verbEnding(verb) {
+  // pôr is traditionally a second-conjugation verb (from Old Portuguese poer)
+  if (verb === 'pôr') return 'er';
   return verb.slice(-2);
 }
 

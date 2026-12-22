@@ -748,6 +748,13 @@
         "translation": "to be",
         "description": "To be something by nature or identity: origin, profession, character. Also says where and when an event takes place."
       }
+    },
+    "pôr": {
+      "description": "Colocar algo em algum lugar ou em certa posição ou estado.",
+      "en": {
+        "translation": "to put",
+        "description": "To place something somewhere, or put it in a certain position or state."
+      }
     }
   },
   "keywords": {
@@ -961,6 +968,13 @@
         "description": "Old, or from a long time ago."
       }
     },
+    "anúncio": {
+      "description": "Aviso público para vender, alugar ou divulgar algo.",
+      "en": {
+        "translation": "ad; listing",
+        "description": "A public notice to sell, rent or promote something."
+      }
+    },
     "ao redor": {
       "description": "Em volta de algo ou de alguém.",
       "en": {
@@ -1129,6 +1143,20 @@
         "description": "Something that someone does."
       }
     },
+    "açúcar": {
+      "description": "Substância doce usada para adoçar.",
+      "en": {
+        "translation": "sugar",
+        "description": "A sweet substance used to sweeten food and drinks."
+      }
+    },
+    "bagunça": {
+      "description": "Desordem, coisas fora do lugar.",
+      "en": {
+        "translation": "mess",
+        "description": "Disorder; things out of place."
+      }
+    },
     "bairro": {
       "description": "Parte de uma cidade.",
       "en": {
@@ -1204,6 +1232,13 @@
       "en": {
         "translation": "benefit",
         "description": "An advantage or gain."
+      }
+    },
+    "berço": {
+      "description": "Cama de bebê.",
+      "en": {
+        "translation": "crib",
+        "description": "A baby's bed."
       }
     },
     "biblioteca": {
@@ -1346,6 +1381,13 @@
         "description": "No longer going to happen."
       }
     },
+    "canela": {
+      "description": "Tempero doce feito da casca de uma árvore.",
+      "en": {
+        "translation": "cinnamon",
+        "description": "A sweet spice made from tree bark."
+      }
+    },
     "cansado": {
       "description": "Estado de fadiga física ou mental.",
       "en": {
@@ -1395,6 +1437,13 @@
         "description": "The big street festival before Lent."
       }
     },
+    "carregar": {
+      "description": "Pôr energia na bateria; também, levar algo pesado.",
+      "en": {
+        "translation": "to charge; to carry",
+        "description": "To charge a battery, or to carry something heavy."
+      }
+    },
     "carro": {
       "description": "Veículo motorizado usado para transporte de pessoas e bens.",
       "en": {
@@ -1414,6 +1463,13 @@
       "en": {
         "translation": "house",
         "description": "A building intended to be a residence for people."
+      }
+    },
+    "casaco": {
+      "description": "Roupa grossa usada por cima de outras no frio.",
+      "en": {
+        "translation": "coat; jacket",
+        "description": "A warm garment worn over other clothes."
       }
     },
     "casamento": {
@@ -1822,6 +1878,13 @@
         "description": "The art or practice of cooking."
       }
     },
+    "culpa": {
+      "description": "Responsabilidade por um erro. \"Pôr a culpa em\" é acusar alguém.",
+      "en": {
+        "translation": "blame; fault",
+        "description": "Responsibility for a mistake. \"Pôr a culpa em\" means to blame someone."
+      }
+    },
     "cultura": {
       "description": "Costumes, artes e tradições de um povo.",
       "en": {
@@ -1885,6 +1948,13 @@
         "description": "The act of choosing between two or more options."
       }
     },
+    "decoração": {
+      "description": "Enfeites usados para deixar um lugar bonito.",
+      "en": {
+        "translation": "decoration",
+        "description": "Ornaments used to make a place look nice."
+      }
+    },
     "dedicação": {
       "description": "Ato de se empenhar com zelo e esforço em uma atividade ou causa.",
       "en": {
@@ -1946,6 +2016,13 @@
       "en": {
         "translation": "farewell",
         "description": "The moment of saying goodbye."
+      }
+    },
+    "despertador": {
+      "description": "Relógio ou alarme que toca para acordar.",
+      "en": {
+        "translation": "alarm clock",
+        "description": "A clock or alarm that rings to wake you up."
       }
     },
     "detalhe": {
@@ -2571,6 +2648,13 @@
         "description": "A stage of a process."
       }
     },
+    "faxina": {
+      "description": "Limpeza completa da casa.",
+      "en": {
+        "translation": "deep clean; cleaning",
+        "description": "A thorough cleaning of the house."
+      }
+    },
     "fazenda": {
       "description": "Grande propriedade rural.",
       "en": {
@@ -2590,6 +2674,13 @@
       "en": {
         "translation": "feijoada",
         "description": "A Brazilian dish of black beans with meats."
+      }
+    },
+    "feijão": {
+      "description": "Grão cozido muito comum na comida brasileira.",
+      "en": {
+        "translation": "beans",
+        "description": "Cooked beans, a staple of Brazilian food."
       }
     },
     "feira": {
@@ -3187,6 +3278,13 @@
         "description": "A collection of bound pages, containing text or images."
       }
     },
+    "lixo": {
+      "description": "O que se joga fora.",
+      "en": {
+        "translation": "trash; garbage",
+        "description": "Things you throw away."
+      }
+    },
     "loja": {
       "description": "Estabelecimento comercial onde produtos são vendidos.",
       "en": {
@@ -3334,6 +3432,13 @@
         "description": "A commercial establishment where various products are sold."
       }
     },
+    "mesa": {
+      "description": "Móvel com tampo onde se come ou trabalha. \"Pôr a mesa\" é arrumá-la para uma refeição.",
+      "en": {
+        "translation": "table",
+        "description": "A piece of furniture you eat or work at. \"Pôr a mesa\" means to set the table."
+      }
+    },
     "metrô": {
       "description": "Trem que circula sob a cidade.",
       "en": {
@@ -3465,6 +3570,13 @@
       "en": {
         "translation": "boyfriend / girlfriend",
         "description": "A person one is romantically dating."
+      }
+    },
+    "namoro": {
+      "description": "Relacionamento entre namorados.",
+      "en": {
+        "translation": "relationship; dating",
+        "description": "A romantic relationship between a couple."
       }
     },
     "natação": {
@@ -3957,6 +4069,13 @@
         "description": "An opening that lets you enter or leave a place."
       }
     },
+    "porta-retratos": {
+      "description": "Moldura para pôr fotos.",
+      "en": {
+        "translation": "picture frame",
+        "description": "A frame for displaying photos."
+      }
+    },
     "portaria": {
       "description": "Entrada de um prédio, onde fica o porteiro.",
       "en": {
@@ -3976,6 +4095,13 @@
       "en": {
         "translation": "post",
         "description": "Content published on the internet."
+      }
+    },
+    "poupança": {
+      "description": "Conta no banco para guardar dinheiro.",
+      "en": {
+        "translation": "savings account",
+        "description": "A bank account for saving money."
       }
     },
     "praia": {
@@ -4160,11 +4286,25 @@
         "description": "An aim or intention."
       }
     },
+    "protetor solar": {
+      "description": "Creme que protege a pele do sol.",
+      "en": {
+        "translation": "sunscreen",
+        "description": "A cream that protects your skin from the sun."
+      }
+    },
     "prova": {
       "description": "Avaliação escrita ou oral para medir o conhecimento de um aluno.",
       "en": {
         "translation": "test",
         "description": "A written or oral assessment to measure a student's knowledge."
+      }
+    },
+    "prática": {
+      "description": "O ato de fazer algo de verdade. \"Pôr em prática\" é aplicar uma ideia.",
+      "en": {
+        "translation": "practice",
+        "description": "Actually doing something. \"Pôr em prática\" means to put an idea into practice."
       }
     },
     "prédio": {
@@ -5028,6 +5168,13 @@
         "description": "An object used in the kitchen or for tasks."
       }
     },
+    "vaga": {
+      "description": "Lugar para estacionar; também, posição de emprego disponível.",
+      "en": {
+        "translation": "parking space; opening",
+        "description": "A parking spot, or an open job position."
+      }
+    },
     "vegetariano": {
       "description": "Sem carne.",
       "en": {
@@ -5166,6 +5313,13 @@
       "en": {
         "translation": "zoo",
         "description": "A park where animals are kept for the public to see."
+      }
+    },
+    "à venda": {
+      "description": "Disponível para ser comprado.",
+      "en": {
+        "translation": "for sale",
+        "description": "Available to buy."
       }
     },
     "álbum": {
