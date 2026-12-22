@@ -741,6 +741,13 @@
         "translation": "to live",
         "description": "To have life; to exist; to reside somewhere."
       }
+    },
+    "ser": {
+      "description": "Ter uma identidade, origem, profissão ou característica permanente; também indica onde e quando um evento acontece.",
+      "en": {
+        "translation": "to be",
+        "description": "To be something by nature or identity: origin, profession, character. Also says where and when an event takes place."
+      }
     }
   },
   "keywords": {
@@ -1185,6 +1192,13 @@
         "description": "A very young child."
       }
     },
+    "bem-vindo": {
+      "description": "Recebido com alegria.",
+      "en": {
+        "translation": "welcome",
+        "description": "Received gladly."
+      }
+    },
     "benefício": {
       "description": "Vantagem ou ganho.",
       "en": {
@@ -1337,6 +1351,13 @@
       "en": {
         "translation": "tired",
         "description": "A state of physical or mental fatigue."
+      }
+    },
+    "cansativo": {
+      "description": "Que deixa a pessoa cansada.",
+      "en": {
+        "translation": "tiring",
+        "description": "Something that wears you out."
       }
     },
     "capítulo": {
@@ -3047,6 +3068,13 @@
         "description": "A manner or way."
       }
     },
+    "jogador": {
+      "description": "Pessoa que joga um esporte ou um jogo.",
+      "en": {
+        "translation": "player",
+        "description": "A person who plays a sport or game."
+      }
+    },
     "jogo": {
       "description": "Atividade recreativa ou esportiva com regras específicas.",
       "en": {
@@ -3192,6 +3220,13 @@
       "en": {
         "translation": "language",
         "description": "A system of communication used by a group or country."
+      }
+    },
+    "madrinha": {
+      "description": "Mulher escolhida para acompanhar um casamento ou batizado.",
+      "en": {
+        "translation": "maid of honor; godmother",
+        "description": "A woman chosen to stand with the couple at a wedding, or a godparent at a baptism."
       }
     },
     "madrugada": {
@@ -3591,6 +3626,13 @@
       "en": {
         "translation": "bakery",
         "description": "A shop that makes and sells bread."
+      }
+    },
+    "padrinho": {
+      "description": "Homem escolhido para acompanhar um casamento ou batizado; padrinhos também pode se referir ao casal.",
+      "en": {
+        "translation": "best man; godfather",
+        "description": "A man chosen to stand with the couple at a wedding, or a godparent at a baptism."
       }
     },
     "pais": {
@@ -4342,6 +4384,13 @@
         "description": "An object that tells the time."
       }
     },
+    "república": {
+      "description": "Casa dividida por estudantes universitários.",
+      "en": {
+        "translation": "student house",
+        "description": "A house shared by university students."
+      }
+    },
     "responsabilidade": {
       "description": "Dever de responder pelos próprios atos.",
       "en": {
@@ -4566,11 +4615,25 @@
         "description": "A performance or artistic presentation conducted for an audience."
       }
     },
+    "simpático": {
+      "description": "Agradável e amigável com os outros.",
+      "en": {
+        "translation": "friendly; nice",
+        "description": "Pleasant and friendly to others."
+      }
+    },
     "sinceridade": {
       "description": "Qualidade de quem fala a verdade.",
       "en": {
         "translation": "sincerity; honesty",
         "description": "The quality of saying what you really think."
+      }
+    },
+    "sincero": {
+      "description": "Que diz o que realmente pensa.",
+      "en": {
+        "translation": "honest; sincere",
+        "description": "Saying what you really think."
       }
     },
     "sino": {
@@ -4727,6 +4790,13 @@
         "description": "A small property in the countryside."
       }
     },
+    "sócio": {
+      "description": "Pessoa que é dona de uma empresa junto com outras.",
+      "en": {
+        "translation": "business partner",
+        "description": "A person who co-owns a business."
+      }
+    },
     "tapete": {
       "description": "Peça de tecido que cobre o chão.",
       "en": {
@@ -4746,6 +4816,13 @@
       "en": {
         "translation": "technology",
         "description": "A set of knowledge and techniques applied to create tools, equipment, and processes that facilitate human activities."
+      }
+    },
+    "teimoso": {
+      "description": "Que não muda de ideia facilmente.",
+      "en": {
+        "translation": "stubborn",
+        "description": "Someone who does not easily change their mind."
       }
     },
     "telefone": {

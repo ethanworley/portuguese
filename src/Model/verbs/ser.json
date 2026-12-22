@@ -1,0 +1,341 @@
+{
+  "verb": "ser",
+  "problems": [
+    {
+      "sentence": "Eu {blank} [professor] de matemática numa escola pública.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "sou"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} de Belo Horizonte, mas [moro|morar] no Rio.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "sou"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} muito [teimoso], segundo a minha mãe.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "sou"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "A Bruna {blank} a melhor [jogadora|jogador] do time.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "é"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Ele {blank} [médico] no hospital do bairro.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "é"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "A festa {blank} na casa do [vizinho] às oito.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "é"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Gustavo e eu {blank} [colegas|colega] de trabalho há cinco anos.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "somos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Nós {blank} [irmãos|irmão] gêmeos.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "somos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Você e eu {blank} os únicos [vegetarianos|vegetariano] da turma.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "somos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Tiago e Luana {blank} [vizinhos|vizinho] desde pequenos.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "são"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Elas {blank} muito [pontuais|pontual] nos compromissos.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "são"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Os meus avós {blank} do [interior] de Minas.",
+      "verb": "ser",
+      "tense": "presente",
+      "answers": [
+        "são"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} [garçom] durante a faculdade.",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fui"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o último a saber da [notícia].",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fui"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} muito feliz naquela [cidade].",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fui"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Rafael {blank} o melhor [aluno] da turma no ano passado.",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "foi"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Ela {blank} a primeira da família a entrar na [faculdade].",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "foi"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "A nossa viagem de formatura {blank} [inesquecível].",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "foi"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Daniel e eu {blank} colegas de [república] na faculdade.",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fomos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Nós {blank} os campeões do [torneio] de vôlei.",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fomos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Você e eu {blank} os últimos a sair da [festa].",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "fomos"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Henrique e Joana {blank} [namorados|namorado] na escola.",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "foram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Vocês {blank} muito [simpáticos|simpático] com os convidados.",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "foram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "As aulas de ontem {blank} muito [cansativas|cansativo].",
+      "verb": "ser",
+      "tense": "pretérito perfeito",
+      "answers": [
+        "foram"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Eu {blank} [médico] quando crescer.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "serei",
+        "vou ser"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} o [padrinho] do casamento do meu irmão.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "serei",
+        "vou ser"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "Eu {blank} [sincero] com você: não gostei do filme.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "serei",
+        "vou ser"
+      ],
+      "person": "eu"
+    },
+    {
+      "sentence": "A Mariana {blank} a [madrinha] do meu filho.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "será",
+        "vai ser"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Você {blank} muito feliz no [emprego] novo.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "será",
+        "vai ser"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "A próxima reunião {blank} na sala do [chefe].",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "será",
+        "vai ser"
+      ],
+      "person": "ele"
+    },
+    {
+      "sentence": "Paulo e eu {blank} [sócios|sócio] na nova empresa.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "seremos",
+        "vamos ser"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Nós {blank} os primeiros da [fila] amanhã.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "seremos",
+        "vamos ser"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Eu e você {blank} [vizinhos|vizinho] a partir de março.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "seremos",
+        "vamos ser"
+      ],
+      "person": "nós"
+    },
+    {
+      "sentence": "Felipe e Larissa {blank} os [padrinhos|padrinho] do nosso casamento.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "serão",
+        "vão ser"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "Vocês {blank} sempre [bem-vindos|bem-vindo] na nossa casa.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "serão",
+        "vão ser"
+      ],
+      "person": "eles"
+    },
+    {
+      "sentence": "As aulas {blank} [online] durante a reforma da escola.",
+      "verb": "ser",
+      "tense": "futuro",
+      "answers": [
+        "serão",
+        "vão ser"
+      ],
+      "person": "eles"
+    }
+  ]
+}

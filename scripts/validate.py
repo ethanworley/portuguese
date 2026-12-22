@@ -29,6 +29,7 @@ IRREGULAR = {
     'poder': (['posso', 'pode', 'podemos', 'podem'], ['pude', 'pôde', 'pudemos', 'puderam'], None),
     'querer': (['quero', 'quer', 'queremos', 'querem'], ['quis', 'quis', 'quisemos', 'quiseram'], None),
     'saber': (['sei', 'sabe', 'sabemos', 'sabem'], ['soube', 'soube', 'soubemos', 'souberam'], None),
+    'ser': (['sou', 'é', 'somos', 'são'], ['fui', 'foi', 'fomos', 'foram'], None),
     'sair': (['saio', 'sai', 'saímos', 'saem'], ['saí', 'saiu', 'saímos', 'saíram'], None),
     'ter': (['tenho', 'tem', 'temos', 'têm'], ['tive', 'teve', 'tivemos', 'tiveram'], None),
     'trazer': (['trago', 'traz', 'trazemos', 'trazem'], ['trouxe', 'trouxe', 'trouxemos', 'trouxeram'], 'trar'),
