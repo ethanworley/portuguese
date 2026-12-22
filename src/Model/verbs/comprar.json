@@ -2,7 +2,7 @@
   "verb": "comprar",
   "problems": [
     {
-      "sentence": "Eu {blank} um presente especial para o meu amigo.",
+      "sentence": "Eu {blank} um [presente] [especial] para o meu amigo.",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} frutas frescas no mercado.",
+      "sentence": "Ela {blank} frutas frescas no [mercado].",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os ingressos para o show.",
+      "sentence": "Nós {blank} os ingressos para o [show].",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um carro novo recentemente.",
+      "sentence": "Você {blank} um [carro] novo recentemente.",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} roupas novas para o inverno.",
+      "sentence": "Eles {blank} [roupas|roupa] novas para o inverno.",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} tudo que precisava para a festa.",
+      "sentence": "Maria {blank} tudo que precisava para a [festa].",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} um livro interessante na livraria.",
+      "sentence": "João e eu {blank} um [livro] interessante na livraria.",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} um presente para a mãe de vocês.",
+      "sentence": "Você e sua irmã {blank} um [presente] para a mãe de vocês.",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} alimentos para a semana toda.",
+      "sentence": "Nós {blank} [alimentos|alimento] para a semana toda.",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} ingredientes para o jantar.",
+      "sentence": "Ela {blank} ingredientes para o [jantar].",
       "verb": "comprar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um presente para você no seu aniversário.",
+      "sentence": "Eu {blank} um [presente] para você no seu [aniversário].",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os ingressos para o show na próxima semana.",
+      "sentence": "Ela {blank} os ingressos para o [show] na próxima semana.",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um carro novo no próximo mês.",
+      "sentence": "Nós {blank} um [carro] novo no próximo mês.",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as flores para a festa de casamento.",
+      "sentence": "Vocês {blank} as [flores|flor] para a festa de [casamento].",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} um laptop melhor em breve.",
+      "sentence": "João {blank} um [laptop] melhor em breve.",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma passagem para a viagem.",
+      "sentence": "Maria e eu {blank} uma passagem para a [viagem].",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Carlos {blank} um novo celular no próximo ano.",
+      "sentence": "Carlos {blank} um novo celular no próximo [ano].",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} aquele traje elegante para a cerimônia.",
+      "sentence": "Vocês {blank} aquele traje elegante para a [cerimônia].",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e minha irmã {blank} novos livros para a escola.",
+      "sentence": "Eu e minha irmã {blank} novos [livros|livro] para a escola.",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} um vestido bonito para a festa.",
+      "sentence": "Ana {blank} um vestido bonito para a [festa].",
       "verb": "comprar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um presente para o meu amigo.",
+      "sentence": "Eu {blank} um [presente] para o meu amigo.",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} frutas frescas no mercado?",
+      "sentence": "Você {blank} frutas frescas no [mercado]?",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} roupas novas para a viagem.",
+      "sentence": "Ela {blank} [roupas|roupa] novas para a viagem.",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} novos livros para a biblioteca.",
+      "sentence": "Nós {blank} novos [livros|livro] para a [biblioteca].",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a comida para o jantar.",
+      "sentence": "Eles {blank} a [comida] para o [jantar].",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os ingressos para o show?",
+      "sentence": "Você {blank} os ingressos para o [show]?",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "A Maria {blank} pão toda manhã.",
+      "sentence": "A Maria {blank} pão toda [manhã].",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} um carro novo juntos.",
+      "sentence": "Você e eu {blank} um [carro] novo juntos.",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os alunos {blank} materiais escolares no início do ano.",
+      "sentence": "Os [alunos|aluno] {blank} materiais escolares no início do ano.",
       "verb": "comprar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O João {blank} um videogame novo esta semana.",
+      "sentence": "O João {blank} um videogame novo esta [semana].",
       "verb": "comprar",
       "tense": "presente",
       "answers": [

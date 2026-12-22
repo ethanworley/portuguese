@@ -2,7 +2,7 @@
   "verb": "admitir",
   "problems": [
     {
-      "sentence": "Eu {blank} o meu erro durante a reunião.",
+      "sentence": "Eu {blank} o meu erro durante a [reunião].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} que estava errada sobre a situação.",
+      "sentence": "Ela {blank} que estava errada sobre a [situação].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} que deveríamos ter agido diferente.",
+      "sentence": "Nós {blank} que deveríamos ter agido [diferente].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a verdade para mim no último encontro.",
+      "sentence": "Você {blank} a [verdade] para mim no último [encontro].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} suas falhas durante a entrevista.",
+      "sentence": "Eles {blank} suas [falhas|falha] durante a [entrevista].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} ter cometido um erro no relatório.",
+      "sentence": "Maria {blank} ter cometido um erro no [relatório].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} sua participação no projeto.",
+      "sentence": "João {blank} sua participação no [projeto].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as dificuldades enfrentadas.",
+      "sentence": "Vocês {blank} as [dificuldades|dificuldade] enfrentadas.",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} que precisávamos de ajuda para o trabalho.",
+      "sentence": "Nós {blank} que precisávamos de ajuda para o [trabalho].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A professora {blank} que os alunos estavam certos.",
+      "sentence": "A professora {blank} que os [alunos|aluno] estavam [certos|certo].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o novo funcionário na próxima semana.",
+      "sentence": "Eu {blank} o novo funcionário na próxima [semana].",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todos os candidatos amanhã.",
+      "sentence": "Ela {blank} todos os candidatos [amanhã].",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} vários estagiários no verão.",
+      "sentence": "Nós {blank} vários estagiários no [verão].",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} novas ideias para o projeto em breve.",
+      "sentence": "Vocês {blank} novas [ideias|ideia] para o projeto em breve.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a proposta na próxima reunião.",
+      "sentence": "Eu {blank} a [proposta] na próxima reunião.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} os erros cometidos na apresentação.",
+      "sentence": "Eles {blank} os erros cometidos na [apresentação].",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os desafios do novo projeto amanhã.",
+      "sentence": "Você {blank} os [desafios|desafio] do novo projeto amanhã.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e Carla {blank} a necessidade de mudanças na equipe.",
+      "sentence": "Ana e Carla {blank} a necessidade de [mudanças|mudança] na [equipe].",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a verdade sobre o ocorrido na próxima semana.",
+      "sentence": "Você {blank} a [verdade] sobre o ocorrido na próxima semana.",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um novo presidente para a comissão no próximo mês.",
+      "sentence": "Nós {blank} um novo presidente para a comissão no próximo [mês].",
       "verb": "admitir",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} a verdade sobre o que aconteceu.",
+      "sentence": "Eu {blank} a [verdade] sobre o que [aconteceu].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} que errou na tarefa.",
+      "sentence": "Ela {blank} que errou na [tarefa].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} que precisamos de ajuda.",
+      "sentence": "Nós {blank} que precisamos de [ajuda].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as falhas do projeto.",
+      "sentence": "Você {blank} as falhas do [projeto].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} que trabalharam duro para o sucesso.",
+      "sentence": "Eles {blank} que trabalharam duro para o [sucesso].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a responsabilidade pelo erro.",
+      "sentence": "João {blank} a [responsabilidade] pelo [erro].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} que o plano não está funcionando.",
+      "sentence": "Nós {blank} que o [plano] não está funcionando.",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} que temos que melhorar.",
+      "sentence": "Você e eu {blank} que temos que [melhorar].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} que ficou nervosa durante a apresentação.",
+      "sentence": "Maria {blank} que ficou nervosa durante a [apresentação].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} a importância da disciplina.",
+      "sentence": "Os [alunos|aluno] {blank} a importância da disciplina.",
       "verb": "admitir",
       "tense": "presente",
       "answers": [

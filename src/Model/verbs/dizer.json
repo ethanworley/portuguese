@@ -2,7 +2,7 @@
   "verb": "dizer",
   "problems": [
     {
-      "sentence": "Eu {blank} o que realmente aconteceu na reunião amanhã.",
+      "sentence": "Eu {blank} o que realmente [aconteceu] na reunião amanhã.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a verdade sobre o projeto na próxima semana.",
+      "sentence": "Você {blank} a [verdade] sobre o projeto na próxima semana.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} a resposta correta na próxima prova.",
+      "sentence": "Ela {blank} a [resposta] correta na próxima [prova].",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os resultados do teste na segunda-feira.",
+      "sentence": "Nós {blank} os resultados do [teste] na segunda-feira.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o que pensam sobre a nova proposta.",
+      "sentence": "Vocês {blank} o que pensam sobre a nova [proposta].",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} as novidades para os colegas ainda hoje.",
+      "sentence": "Maria {blank} as [novidades|novidade] para os [colegas|colega] ainda hoje.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} a mensagem assim que puder.",
+      "sentence": "João {blank} a [mensagem] assim que puder.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} o que aconteceu durante a reunião.",
+      "sentence": "Vocês {blank} o que [aconteceu] durante a reunião.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a verdade sobre o que fiz na viagem.",
+      "sentence": "Eu {blank} a [verdade] sobre o que fiz na viagem.",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} como foi a experiência depois do evento.",
+      "sentence": "Ela {blank} como foi a experiência depois do [evento].",
       "verb": "dizer",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a verdade sobre a situação.",
+      "sentence": "Eu {blank} a [verdade] sobre a [situação].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} sempre o que pensa.",
+      "sentence": "Ela {blank} sempre o que [pensa|pensar].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} aos alunos sobre as novas regras.",
+      "sentence": "Nós {blank} aos [alunos|aluno] que as regras mudaram.",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} que precisam estudar mais.",
+      "sentence": "Vocês {blank} que precisam [estudar] mais.",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} que vai participar do evento.",
+      "sentence": "Ele {blank} que vai participar do [evento].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} as instruções claramente.",
+      "sentence": "Você {blank} as [instruções|instrução] claramente.",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} sempre a verdade.",
+      "sentence": "Maria {blank} sempre a [verdade].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} que estamos prontos.",
+      "sentence": "João e eu {blank} que estamos [prontos|pronto].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Ana {blank} suas opiniões sobre o assunto.",
+      "sentence": "Você e Ana {blank} suas [opiniões|opinião] sobre o [assunto].",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} que a situação vai melhorar.",
+      "sentence": "Eles {blank} que a [situação] vai melhorar.",
       "verb": "dizer",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a verdade sobre o que aconteceu.",
+      "sentence": "Eu {blank} a [verdade] sobre o que [aconteceu].",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} que iria chegar mais cedo.",
+      "sentence": "Ela {blank} que iria chegar mais [cedo].",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} para eles a nossa decisão.",
+      "sentence": "Nós {blank} para eles a nossa [decisão].",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} como se sentia naquele dia.",
+      "sentence": "Você {blank} como se sentia naquele [dia].",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} que estavam prontos para sair.",
+      "sentence": "Eles {blank} que estavam [prontos|pronto] para sair.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} que viria mais tarde.",
+      "sentence": "João {blank} que [viria|vir] mais tarde.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} que a festa foi incrível.",
+      "sentence": "Maria e eu {blank} que a [festa] foi incrível.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} a verdade uns para os outros.",
+      "sentence": "Você e sua irmã {blank} a [verdade] uma para a outra.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A professora {blank} que teríamos prova na semana seguinte.",
+      "sentence": "A professora {blank} que teríamos [prova] na semana seguinte.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} que entenderam a matéria.",
+      "sentence": "Os [alunos|aluno] {blank} que entenderam a matéria.",
       "verb": "dizer",
       "tense": "pretérito perfeito",
       "answers": [

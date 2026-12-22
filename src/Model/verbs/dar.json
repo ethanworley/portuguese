@@ -2,7 +2,7 @@
   "verb": "dar",
   "problems": [
     {
-      "sentence": "Eu {blank} um presente para o aniversário da Maria.",
+      "sentence": "Eu {blank} um [presente] para o [aniversário] da Maria.",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} aulas de dança durante a semana.",
+      "sentence": "Ela {blank} [aulas|aula] de dança durante a semana.",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} apoio aos alunos que precisam.",
+      "sentence": "Nós {blank} [apoio] aos [alunos|aluno] que precisam.",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre boas sugestões.",
+      "sentence": "Você {blank} sempre boas [sugestões|sugestão].",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} uma festa de aniversário este mês.",
+      "sentence": "Eles {blank} uma festa de [aniversário] este mês.",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} conselhos valiosos para sua equipe.",
+      "sentence": "João {blank} conselhos valiosos para sua [equipe].",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} assistência aos novos alunos.",
+      "sentence": "Ana e eu {blank} assistência aos novos [alunos|aluno].",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Meu pai {blank} muitas risadas em casa.",
+      "sentence": "Meu pai {blank} muitas risadas em [casa].",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} ótimos exemplos para os outros.",
+      "sentence": "Vocês {blank} ótimos [exemplos|exemplo] para os outros.",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} muitos elogios ao seu trabalho.",
+      "sentence": "Ela {blank} muitos elogios ao seu [trabalho].",
       "verb": "dar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um presente para o meu amigo no aniversário dele.",
+      "sentence": "Eu {blank} um [presente] para o meu amigo no [aniversário] dele.",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} uma boa explicação sobre o projeto.",
+      "sentence": "Ela {blank} uma boa explicação sobre o [projeto].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ajuda aos nossos vizinhos na mudança.",
+      "sentence": "Nós {blank} ajuda aos nossos vizinhos na [mudança].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a resposta correta na prova.",
+      "sentence": "Você {blank} a [resposta] correta na [prova].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Carlos {blank} uma ótima apresentação na conferência.",
+      "sentence": "Carlos {blank} uma ótima apresentação na [conferência].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} um conselho valioso sobre o investimento.",
+      "sentence": "Eles {blank} um [conselho] valioso sobre o [investimento].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} um passeio incrível no parque.",
+      "sentence": "Ana e eu {blank} um [passeio] incrível no [parque].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e seu irmão {blank} apoio às suas amigas durante a competição.",
+      "sentence": "Você e seu irmão {blank} [apoio] às suas amigas durante a [competição].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} a oportunidade de trabalhar no novo projeto.",
+      "sentence": "Ela {blank} a [oportunidade] de trabalhar no novo projeto.",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a notícia boa para todos da equipe.",
+      "sentence": "Eu {blank} a [notícia] boa para todos da [equipe].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} um presente para você no seu aniversário.",
+      "sentence": "Eu {blank} um [presente] para você no seu [aniversário].",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} aulas de francês para as crianças no próximo mês.",
+      "sentence": "Ela {blank} aulas de francês para as [crianças|criança] no próximo mês.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma festa surpresa para o Bruno no sábado.",
+      "sentence": "Nós {blank} uma festa [surpresa] para o Bruno no sábado.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} todo o suporte necessário para a equipe amanhã.",
+      "sentence": "Vocês {blank} todo o suporte necessário para a [equipe] amanhã.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O professor {blank} feedback sobre o trabalho na próxima aula.",
+      "sentence": "O [professor] {blank} feedback sobre o trabalho na próxima aula.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} o nosso melhor durante a apresentação.",
+      "sentence": "Eu e você {blank} o nosso melhor durante a [apresentação].",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a prioridade aos projetos mais importantes em breve.",
+      "sentence": "Eles {blank} a prioridade aos [projetos|projeto] mais importantes em breve.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} uma explicação clara sobre o assunto na próxima reunião.",
+      "sentence": "A Maria {blank} uma explicação clara sobre o assunto na próxima [reunião].",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} apoio aos novos membros da equipe em breve.",
+      "sentence": "Nós {blank} [apoio] aos novos membros da [equipe] em breve.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muitos conselhos úteis para seus amigos na próxima semana.",
+      "sentence": "Você {blank} muitos conselhos úteis para seus [amigos|amigo] na próxima semana.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [

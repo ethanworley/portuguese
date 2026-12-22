@@ -2,7 +2,7 @@
   "verb": "explorar",
   "problems": [
     {
-      "sentence": "Eu {blank} novas cidades durante as férias.",
+      "sentence": "Eu {blank} novas [cidades|cidade] durante as férias.",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as opções de viagem disponíveis.",
+      "sentence": "Ela {blank} as [opções|opção] de viagem disponíveis.",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a cultura local quando viajamos.",
+      "sentence": "Nós {blank} a [cultura] local quando viajamos.",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as belezas naturais da região no verão passado.",
+      "sentence": "Vocês {blank} as belezas naturais da região no [verão] passado.",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} várias trilhas na montanha.",
+      "sentence": "Ele {blank} várias [trilhas|trilha] na [montanha].",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} o museu durante sua visita à cidade.",
+      "sentence": "Maria {blank} o [museu] durante sua [visita] à cidade.",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} diferentes áreas da cidade.",
+      "sentence": "João e eu {blank} [diferentes|diferente] áreas da [cidade].",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o mercado local no fim de semana.",
+      "sentence": "Vocês {blank} o [mercado] local no fim de semana.",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A equipe {blank} as opções de investimento antes de decidir.",
+      "sentence": "A equipe {blank} as [opções|opção] de investimento antes de [decidir].",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Simon {blank} os novos restauantes da cidade na última visita.",
+      "sentence": "Simon {blank} os novos [restaurantes|restaurante] da cidade na última [visita].",
       "verb": "explorar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} novos destinos todo mês.",
+      "sentence": "Eu {blank} novos destinos todo [mês].",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} várias opções de viagem.",
+      "sentence": "Ela {blank} várias [opções|opção] de viagem.",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o centro da cidade frequentemente.",
+      "sentence": "Nós {blank} o centro da [cidade] [frequentemente].",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a cultura local durante o feriado.",
+      "sentence": "Vocês {blank} a cultura local durante o [feriado].",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} novas trilhas na montanha.",
+      "sentence": "Ele {blank} novas [trilhas|trilha] na [montanha].",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} as belezas da natureza todos os dias.",
+      "sentence": "Maria {blank} as belezas da natureza todos os [dias|dia].",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} diferentes métodos de aprendizado.",
+      "sentence": "Eu e você {blank} [diferentes|diferente] métodos de aprendizado.",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} o parque durante a tarde.",
+      "sentence": "As [crianças|criança] {blank} o [parque] durante a tarde.",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} as opções de emprego na cidade.",
+      "sentence": "Carlos {blank} as [opções|opção] de [emprego] na cidade.",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as novas tecnologias na escola.",
+      "sentence": "Vocês {blank} as novas [tecnologias|tecnologia] na escola.",
       "verb": "explorar",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} a nova área do parque no próximo mês.",
+      "sentence": "Nós {blank} a nova área do [parque] no próximo mês.",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} as montanhas na próxima semana.",
+      "sentence": "Eu {blank} as montanhas na próxima [semana].",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a cidade antiga depois das férias.",
+      "sentence": "Ela {blank} a [cidade] antiga depois das férias.",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} o museu novo no próximo domingo.",
+      "sentence": "Você {blank} o [museu] novo no próximo domingo.",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a floresta na próxima primavera.",
+      "sentence": "Eles {blank} a floresta na próxima [primavera].",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} novos lugares na viagem de férias.",
+      "sentence": "Nós {blank} novos lugares na viagem de [férias].",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} as tradições da região no verão.",
+      "sentence": "João {blank} as tradições da região no [verão].",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as opções de turismo na próxima reunião.",
+      "sentence": "Vocês {blank} as [opções|opção] de turismo na próxima reunião.",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} novos restaurantes na cidade.",
+      "sentence": "Maria e eu {blank} novos [restaurantes|restaurante] na [cidade].",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Elas {blank} as belezas naturais do país nas férias.",
+      "sentence": "Elas {blank} as belezas naturais do [país] nas férias.",
       "verb": "explorar",
       "tense": "futuro",
       "answers": [

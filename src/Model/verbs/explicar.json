@@ -2,7 +2,7 @@
   "verb": "explicar",
   "problems": [
     {
-      "sentence": "Eu {blank} o projeto para a equipe ontem.",
+      "sentence": "Eu {blank} o projeto para a [equipe] ontem.",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a matéria para a prova na semana passada.",
+      "sentence": "Ela {blank} a matéria para a [prova] na semana passada.",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as regras do jogo durante a reunião.",
+      "sentence": "Nós {blank} as regras do [jogo] durante a reunião.",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} como funciona o novo sistema, não foi?",
+      "sentence": "Você {blank} como funciona o novo [sistema], não foi?",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as dúvidas que surgiram na aula.",
+      "sentence": "Eles {blank} as dúvidas que surgiram na [aula].",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A professora {blank} o tema da redação claramente.",
+      "sentence": "A professora {blank} o [tema] da redação claramente.",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} tudo o que precisávamos saber para o evento.",
+      "sentence": "Nós {blank} tudo o que precisávamos saber para o [evento].",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} a situação para a família.",
+      "sentence": "João {blank} a [situação] para a [família].",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} o motivo da mudança de planos.",
+      "sentence": "Vocês {blank} o motivo da [mudança] de [planos|plano].",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} sobre a importância da leitura para os alunos.",
+      "sentence": "Maria {blank} sobre a importância da leitura para os [alunos|aluno].",
       "verb": "explicar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a lição de matemática todos os dias.",
+      "sentence": "Eu {blank} a lição de matemática todos os [dias|dia].",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as regras do jogo com paciência.",
+      "sentence": "Ela {blank} as regras do [jogo] com [paciência].",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} nossas ideias sobre o projeto.",
+      "sentence": "Nós {blank} nossas [ideias|ideia] sobre o projeto.",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito bem o conceito de gravidade.",
+      "sentence": "Você {blank} muito bem o [conceito] de [gravidade].",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as instruções em português.",
+      "sentence": "Eles {blank} as [instruções|instrução] em português.",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os objetivos da reunião claramente.",
+      "sentence": "João {blank} os [objetivos|objetivo] da reunião claramente.",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} as etapas do processo.",
+      "sentence": "Maria e eu {blank} as etapas do [processo].",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua amiga {blank} o conteúdo da aula para os outros.",
+      "sentence": "Você e sua amiga {blank} o conteúdo da [aula] para os outros.",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} sobre a importância da reciclagem.",
+      "sentence": "Ela e eu {blank} sobre a importância da [reciclagem].",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os professores {blank} o tema do projeto aos alunos.",
+      "sentence": "Os [professores|professor] {blank} o [tema] do projeto aos alunos.",
       "verb": "explicar",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} a lição de casa amanhã.",
+      "sentence": "Nós {blank} a lição de [casa] amanhã.",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o conceito na próxima aula.",
+      "sentence": "Você {blank} o conceito na próxima [aula].",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} as normas do projeto no sábado.",
+      "sentence": "Ela {blank} as normas do projeto no [sábado].",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a tarefa para você na próxima sessão.",
+      "sentence": "Eu {blank} a [tarefa] para você na próxima sessão.",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} os benefícios do programa na reunião.",
+      "sentence": "Eles {blank} os benefícios do programa na [reunião].",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} a proposta de forma clara amanhã.",
+      "sentence": "Vocês {blank} a [proposta] de forma clara amanhã.",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} a metodologia no próximo encontro.",
+      "sentence": "Maria e eu {blank} a metodologia no próximo [encontro].",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "O professor {blank} a matéria para os alunos na próxima semana.",
+      "sentence": "O [professor] {blank} a matéria para os [alunos|aluno] na próxima semana.",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} o tema no seminário na quarta-feira.",
+      "sentence": "João {blank} o [tema] no seminário na quarta-feira.",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as regras do jogo antes do início.",
+      "sentence": "Nós {blank} as regras do [jogo] antes do início.",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [

@@ -2,7 +2,7 @@
   "verb": "odiar",
   "problems": [
     {
-      "sentence": "Eu {blank} a lição de casa todos os dias.",
+      "sentence": "Eu {blank} a lição de casa todos os [dias|dia].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} esperar por muito tempo.",
+      "sentence": "Você {blank} [esperar] por muito tempo.",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} que as pessoas não respeitem as regras.",
+      "sentence": "Ela {blank} que as pessoas não respeitem as [regras|regra].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} festas barulhentas.",
+      "sentence": "Nós {blank} [festas|festa] barulhentas.",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} acordar cedo.",
+      "sentence": "Eles {blank} acordar [cedo].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} discutir sobre política.",
+      "sentence": "Você e eu {blank} discutir sobre [política].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A Maria {blank} fazer exercícios de matemática.",
+      "sentence": "A Maria {blank} fazer [exercícios|exercício] de matemática.",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os meninos {blank} ir ao cinema.",
+      "sentence": "Os meninos {blank} ir ao [cinema].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} fazer trabalho em grupo.",
+      "sentence": "Você {blank} fazer trabalho em [grupo].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "O João {blank} o trânsito caótico da cidade.",
+      "sentence": "O João {blank} o trânsito caótico da [cidade].",
       "verb": "odiar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o filme que você recomendou.",
+      "sentence": "Eu {blank} o [filme] que você recomendou.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a comida da festa.",
+      "sentence": "Ela {blank} a [comida] da festa.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o clima daquela cidade.",
+      "sentence": "Nós {blank} o clima daquela [cidade].",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a nova música que lançaram.",
+      "sentence": "Eles {blank} a nova [música] que lançaram.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a apresentação do projeto.",
+      "sentence": "Você {blank} a [apresentação] do projeto.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} a ideia de mudar de trabalho.",
+      "sentence": "João {blank} a [ideia] de mudar de trabalho.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} aquele livro que você nos deu.",
+      "sentence": "Nós {blank} aquele [livro] que você nos deu.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e eu {blank} a série que assistimos.",
+      "sentence": "Ela e eu {blank} a [série] que assistimos.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a forma como ele falou com você.",
+      "sentence": "Você {blank} a [forma] como ele falou com você.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Francisco {blank} a maneira como as coisas foram organizadas.",
+      "sentence": "Francisco {blank} a [maneira] como as coisas foram organizadas.",
       "verb": "odiar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o calor do verão.",
+      "sentence": "Eu {blank} o calor do [verão].",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} esperar por muito tempo.",
+      "sentence": "Ela {blank} [esperar] por muito tempo.",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} pessoas que não ajudam.",
+      "sentence": "Nós {blank} acordar [cedo] na segunda-feira.",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ter que acordar cedo.",
+      "sentence": "Você {blank} ter que acordar [cedo].",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a chuva no inverno.",
+      "sentence": "Eles {blank} a [chuva] no inverno.",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} quando não há luz.",
+      "sentence": "Maria {blank} quando faltar [luz].",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} mesmo assim.",
+      "sentence": "João e eu {blank} a viagem de [ônibus] de doze horas.",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a pressão do trabalho.",
+      "sentence": "Vocês {blank} a pressão do [trabalho].",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e você {blank} as longas filas.",
+      "sentence": "Ela e você {blank} as longas [filas|fila].",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} as reuniões sem propósito.",
+      "sentence": "Eu e você {blank} as [reuniões|reunião] sem propósito.",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [

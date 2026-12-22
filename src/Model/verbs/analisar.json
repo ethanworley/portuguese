@@ -2,7 +2,7 @@
   "verb": "analisar",
   "problems": [
     {
-      "sentence": "Eu {blank} todos os dados para o relatório.",
+      "sentence": "Eu {blank} todos os [dados|dado] para o [relatório].",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as opções disponíveis antes de decidir.",
+      "sentence": "Ela {blank} as [opções|opção] disponíveis antes de [decidir].",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o projeto com atenção.",
+      "sentence": "Nós {blank} o [projeto] com atenção.",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o desempenho da equipe no último mês.",
+      "sentence": "Você {blank} o desempenho da [equipe] no último mês.",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Luis {blank} as vantagens e desvantagens da proposta.",
+      "sentence": "Luis {blank} as vantagens e desvantagens da [proposta].",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} os resultados da pesquisa com cuidado.",
+      "sentence": "Eles {blank} os resultados da [pesquisa] com cuidado.",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} as condições do contrato antes de assinar.",
+      "sentence": "Nós {blank} as condições do [contrato] antes de assinar.",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} as possibilidades de viagem.",
+      "sentence": "Você e eu {blank} as possibilidades de [viagem].",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} a antiga biblioteca da faculdade.",
+      "sentence": "Maria {blank} a antiga [biblioteca] da [faculdade].",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As professoras {blank} os trabalhos dos alunos ontem.",
+      "sentence": "As professoras {blank} os trabalhos dos [alunos|aluno] ontem.",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a proposta antes da reunião.",
+      "sentence": "Eu {blank} a [proposta] antes da reunião.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} as estatísticas na próxima semana.",
+      "sentence": "Você {blank} as estatísticas na próxima [semana].",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os resultados do experimento amanhã.",
+      "sentence": "Nós {blank} os resultados do experimento [amanhã].",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} todos os dados antes da apresentação.",
+      "sentence": "Ela {blank} todos os [dados|dado] antes da apresentação.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as opções disponíveis até sexta-feira.",
+      "sentence": "Eles {blank} as [opções|opção] disponíveis até sexta-feira.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} o relatório final na próxima reunião.",
+      "sentence": "Nós {blank} o [relatório] final na próxima reunião.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} o projeto juntos na semana que vem.",
+      "sentence": "Você e eu {blank} o [projeto] juntos na semana que vem.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as novas diretrizes na próxima segunda.",
+      "sentence": "Eles {blank} as novas [diretrizes|diretriz] na próxima segunda.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} as informações que você me enviou.",
+      "sentence": "Eu {blank} as [informações|informação] que você me enviou.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} os pontos importantes do relatório depois.",
+      "sentence": "Você {blank} os pontos importantes do [relatório] depois.",
       "verb": "analisar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} todos os dados antes da reunião.",
+      "sentence": "Eu {blank} todos os [dados|dado] antes da reunião.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o relatório com muito cuidado.",
+      "sentence": "Ela {blank} o [relatório] com muito cuidado.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as informações essenciais para o projeto.",
+      "sentence": "Nós {blank} as [informações|informação] essenciais para o projeto.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as alternativas disponíveis.",
+      "sentence": "Você {blank} as [alternativas|alternativa] disponíveis.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o cenário antes de tomar a decisão.",
+      "sentence": "Eles {blank} o cenário antes de tomar a [decisão].",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} as propostas recebidas.",
+      "sentence": "Maria {blank} as [propostas|proposta] recebidas.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} as evidências do caso.",
+      "sentence": "Você e eu {blank} as [evidências|evidência] do caso.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os alunos {blank} o conteúdo da aula.",
+      "sentence": "Os [alunos|aluno] {blank} o conteúdo da aula.",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e você {blank} os resultados do experimento.",
+      "sentence": "Ela e você {blank} os resultados do [experimento].",
       "verb": "analisar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu amigo {blank} os dados estatísticos do estudo.",
+      "sentence": "Meu amigo {blank} os [dados|dado] estatísticos do [estudo].",
       "verb": "analisar",
       "tense": "presente",
       "answers": [

@@ -2,7 +2,7 @@
   "verb": "entender",
   "problems": [
     {
-      "sentence": "Eu {blank} a lição de casa ontem à noite.",
+      "sentence": "Eu {blank} a lição de casa ontem à [noite].",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} tudo sobre o projeto na reunião.",
+      "sentence": "Ela {blank} tudo sobre o projeto na [reunião].",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as instruções depois de revisar o material.",
+      "sentence": "Nós {blank} as [instruções|instrução] depois de revisar o material.",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a matéria para o teste na semana passada.",
+      "sentence": "Você {blank} a matéria para o [teste] na semana passada.",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a situação e decidiram atuar.",
+      "sentence": "Eles {blank} a [situação] e decidiram atuar.",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a gravidade da situação após a explicação.",
+      "sentence": "Maria {blank} a gravidade da [situação] após a explicação.",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} todos os conceitos apresentados na aula.",
+      "sentence": "João {blank} todos os conceitos apresentados na [aula].",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a importância daquele evento para a comunidade.",
+      "sentence": "Nós {blank} a importância daquele [evento] para a comunidade.",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as regras do jogo antes de começarem a jogar.",
+      "sentence": "Vocês {blank} as regras do [jogo] antes de começarem a jogar.",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} o que era esperado de nós naquele momento.",
+      "sentence": "Você e eu {blank} o que era esperado de nós naquele [momento].",
       "verb": "entender",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} o que você está dizendo.",
+      "sentence": "Eu {blank} o que você está [dizendo|dizer].",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito bem as instruções.",
+      "sentence": "Ela {blank} muito bem as [instruções|instrução].",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a situação atual do projeto.",
+      "sentence": "Nós {blank} a [situação] atual do projeto.",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os conceitos apresentados na aula.",
+      "sentence": "Você {blank} os conceitos apresentados na [aula].",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} que a tarefa é importante.",
+      "sentence": "Eles {blank} que a [tarefa] é importante.",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} melhor depois da explicação.",
+      "sentence": "Maria {blank} melhor depois da [explicação].",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Carlos e eu {blank} bem a mensagem.",
+      "sentence": "Carlos e eu {blank} bem a [mensagem].",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as regras do jogo?",
+      "sentence": "Vocês {blank} as regras do [jogo]?",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a importância de estudar regularmente.",
+      "sentence": "João {blank} a importância de [estudar] regularmente.",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Meu irmão {blank} tudo o que acontece na escola.",
+      "sentence": "Meu irmão {blank} tudo o que acontece na [escola].",
       "verb": "entender",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a matéria antes do exame.",
+      "sentence": "Eu {blank} a matéria antes do [exame].",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todos os conceitos na aula de amanhã.",
+      "sentence": "Ela {blank} todos os conceitos na [aula] de amanhã.",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} melhor as instruções no próximo encontro.",
+      "sentence": "Nós {blank} melhor as [instruções|instrução] no próximo [encontro].",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a explicação do professor na semana que vem.",
+      "sentence": "Eles {blank} a explicação do [professor] na semana que vem.",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} tudo o que eu disser na próxima vez.",
+      "sentence": "Você {blank} tudo o que eu [disser|dizer] na próxima vez.",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o seu ponto de vista na reunião de amanhã.",
+      "sentence": "Eu {blank} o seu ponto de vista na [reunião] de amanhã.",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela e eu {blank} as regras do jogo no próximo encontro.",
+      "sentence": "Ela e eu {blank} as regras do [jogo] no próximo [encontro].",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e seu amigo {blank} o tema da apresentação posteriormente.",
+      "sentence": "Você e seu amigo {blank} o [tema] da apresentação posteriormente.",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A professora {blank} a dúvida dos alunos na próxima aula.",
+      "sentence": "A professora {blank} a dúvida dos [alunos|aluno] na próxima aula.",
       "verb": "entender",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} como resolver o problema até lá.",
+      "sentence": "Nós {blank} como [resolver] o [problema] até lá.",
       "verb": "entender",
       "tense": "futuro",
       "answers": [

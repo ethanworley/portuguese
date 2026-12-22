@@ -2,7 +2,7 @@
   "verb": "fazer",
   "problems": [
     {
-      "sentence": "Eu {blank} o relatório ontem à noite.",
+      "sentence": "Eu {blank} o [relatório] ontem à [noite].",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um bolo de chocolate para o aniversário.",
+      "sentence": "Ela {blank} um bolo de chocolate para o [aniversário].",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a tarefa juntos no sábado.",
+      "sentence": "Nós {blank} a [tarefa] juntos no sábado.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a mudança de planos de última hora.",
+      "sentence": "Você {blank} a [mudança] de [planos|plano] de última hora.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} uma apresentação excelente na reunião.",
+      "sentence": "Eles {blank} uma [apresentação] excelente na reunião.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} um excelente trabalho no projeto.",
+      "sentence": "Maria {blank} um excelente [trabalho] no projeto.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro e eu {blank} a reserva do hotel para as férias.",
+      "sentence": "Pedro e eu {blank} a reserva do [hotel] para as férias.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a inscrição para o curso ontem.",
+      "sentence": "Vocês {blank} a [inscrição] para o [curso] ontem.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} um plano de ação para o projeto.",
+      "sentence": "Eu e você {blank} um [plano] de ação para o projeto.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} uma viagem incrível no último mês.",
+      "sentence": "Ana {blank} uma [viagem] incrível no último mês.",
       "verb": "fazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o trabalho de casa todos os dias.",
+      "sentence": "Eu {blank} o trabalho de casa todos os [dias|dia].",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} um excelente ponto sobre o projeto.",
+      "sentence": "Você {blank} [perguntas|pergunta] excelentes nas reuniões.",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} as compras no supermercado.",
+      "sentence": "Ela {blank} as compras no [supermercado].",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o planejamento para as férias.",
+      "sentence": "Nós {blank} o planejamento para as [férias].",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} exercícios todos os dias.",
+      "sentence": "Eles {blank} [exercícios|exercício] todos os dias.",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} um ótimo trabalho nas apresentações.",
+      "sentence": "Você {blank} um ótimo trabalho nas [apresentações|apresentação].",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "O Paulo {blank} um ótimo trabalho na reunião.",
+      "sentence": "O Paulo {blank} um ótimo trabalho na [empresa].",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As garotas {blank} as atividades da escola juntas.",
+      "sentence": "As garotas {blank} as atividades da [escola] juntas.",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} as malas antes da viagem.",
+      "sentence": "Nós {blank} as malas antes da [viagem].",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} um bom time.",
+      "sentence": "Você e eu {blank} um bom [time].",
       "verb": "fazer",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} o relatório até amanhã.",
+      "sentence": "Eu {blank} o [relatório] até amanhã.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} uma apresentação incrível na próxima semana.",
+      "sentence": "Ela {blank} uma [apresentação] incrível na próxima semana.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um passeio no parque no domingo.",
+      "sentence": "Nós {blank} um [passeio] no [parque] no domingo.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a tarefa de casa mais tarde.",
+      "sentence": "Você {blank} a [tarefa] de casa mais tarde.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o que for necessário para ajudar.",
+      "sentence": "Eles {blank} o que for necessário para [ajudar].",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os planos para a festa no próximo mês.",
+      "sentence": "João {blank} os [planos|plano] para a festa no próximo mês.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma nova receita de bolo.",
+      "sentence": "Maria e eu {blank} uma nova [receita] de bolo.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a reunião na próxima sexta-feira.",
+      "sentence": "Vocês {blank} a [reunião] na próxima sexta-feira.",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A professora {blank} uma revisão para o exame.",
+      "sentence": "A professora {blank} uma revisão para o [exame].",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} uma parceria para o projeto.",
+      "sentence": "Eu e você {blank} uma parceria para o [projeto].",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [

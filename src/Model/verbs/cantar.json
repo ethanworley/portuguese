@@ -2,7 +2,7 @@
   "verb": "cantar",
   "problems": [
     {
-      "sentence": "Eu {blank} uma nova música no sábado passado.",
+      "sentence": "Eu {blank} uma nova [música] no sábado passado.",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} no concurso de talentos na escola.",
+      "sentence": "Ela {blank} no [concurso] de talentos na escola.",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos no chá de bebê da Maria.",
+      "sentence": "Nós {blank} juntos no [chá de bebê] da Maria.",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} uma canção linda durante a festa.",
+      "sentence": "Você {blank} uma canção linda durante a [festa].",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} no coro da igreja na semana passada.",
+      "sentence": "Eles {blank} no coro da igreja na [semana] passada.",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Ana {blank} sua música favorita no karaokê.",
+      "sentence": "A Ana {blank} sua [música] favorita no karaokê.",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} felizes durante a apresentação da escola.",
+      "sentence": "Nós {blank} [felizes|feliz] durante a apresentação da escola.",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e o João {blank} juntos no evento de caridade.",
+      "sentence": "Você e o João {blank} juntos no [evento] de caridade.",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} no aniversário do Pedro no mês passado.",
+      "sentence": "Eu {blank} no [aniversário] do Pedro no mês passado.",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela e suas amigas {blank} uma canção famosa no verão.",
+      "sentence": "Ela e suas amigas {blank} uma canção famosa no [verão].",
       "verb": "cantar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} todos os dias no chuveiro.",
+      "sentence": "Eu {blank} todos os [dias|dia] no chuveiro.",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito bem quando está feliz.",
+      "sentence": "Ela {blank} muito bem quando está [feliz].",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos durante as festas.",
+      "sentence": "Nós {blank} juntos durante as [festas|festa].",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a música nova da banda.",
+      "sentence": "Você {blank} a [música] nova da banda.",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} em coro durante a apresentação.",
+      "sentence": "Eles {blank} em coro durante a [apresentação].",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} com sua banda no festival.",
+      "sentence": "Maria {blank} com sua [banda] no [festival].",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} em um dueto.",
+      "sentence": "João e eu {blank} em um [dueto].",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as músicas antigas na festa.",
+      "sentence": "Vocês {blank} as [músicas|música] antigas na festa.",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} as canções que aprendemos na escola.",
+      "sentence": "Nós {blank} as canções que aprendemos na [escola].",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Lucas {blank} muito bem no concurso.",
+      "sentence": "Lucas {blank} muito bem no [concurso].",
       "verb": "cantar",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} na festa de aniversário do João.",
+      "sentence": "Eu {blank} na festa de [aniversário] do João.",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} uma canção nova no próximo show.",
+      "sentence": "Ela {blank} uma canção nova no próximo [show].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos no evento de música.",
+      "sentence": "Nós {blank} juntos no evento de [música].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} um dueto na próxima apresentação.",
+      "sentence": "Vocês {blank} um dueto na próxima [apresentação].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e Maria {blank} na competição de talentos.",
+      "sentence": "Eu e Maria {blank} na [competição] de talentos.",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} suas músicas favoritas na festa.",
+      "sentence": "Ele {blank} suas [músicas|música] favoritas na festa.",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} para o público no próximo mês.",
+      "sentence": "Vocês {blank} para o público no próximo [mês].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} um solo impressionante na próxima gravação.",
+      "sentence": "Eu {blank} um [solo] impressionante na próxima [gravação].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela e eu {blank} em um evento beneficente este verão.",
+      "sentence": "Ela e eu {blank} em um evento beneficente este [verão].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} todos os clássicos na próxima reunião.",
+      "sentence": "Eles {blank} todos os clássicos na próxima [reunião].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [

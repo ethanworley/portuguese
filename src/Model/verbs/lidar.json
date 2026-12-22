@@ -2,7 +2,7 @@
   "verb": "lidar",
   "problems": [
     {
-      "sentence": "Eu {blank} bem com os meus sentimentos.",
+      "sentence": "Eu {blank} bem com os meus [sentimentos|sentimento].",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} sempre com as críticas de forma construtiva.",
+      "sentence": "Ela {blank} sempre com as [críticas|crítica] de forma construtiva.",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} com várias situações difíceis no trabalho.",
+      "sentence": "Nós {blank} com várias [situações|situação] difíceis no trabalho.",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} melhor com os desafios diários.",
+      "sentence": "Você {blank} melhor com os [desafios|desafio] diários.",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} com os problemas de forma eficaz.",
+      "sentence": "Eles {blank} com os [problemas|problema] de forma eficaz.",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} bem com o estresse da rotina.",
+      "sentence": "João {blank} bem com o [estresse] da [rotina].",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} juntos com os conflitos.",
+      "sentence": "Maria e eu {blank} juntos com os [conflitos|conflito].",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} bem com a mudança.",
+      "sentence": "Vocês {blank} bem com a [mudança].",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O time {blank} com a pressão nas competições.",
+      "sentence": "O [time] {blank} com a pressão nas [competições|competição].",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e você {blank} com todos os desafios que surgem.",
+      "sentence": "Ela e você {blank} com todos os [desafios|desafio] que surgem.",
       "verb": "lidar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} com a situação delicada na reunião.",
+      "sentence": "Eu {blank} com a [situação] delicada na reunião.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito bem com os problemas apresentados.",
+      "sentence": "Ela {blank} muito bem com os [problemas|problema] apresentados.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} com as dificuldades da equipe.",
+      "sentence": "Nós {blank} com as dificuldades da [equipe].",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} perfeitamente com a situação difícil.",
+      "sentence": "Você {blank} perfeitamente com a [situação] difícil.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} com a pressão das provas.",
+      "sentence": "Os [alunos|aluno] {blank} com a pressão das [provas|prova].",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Joana {blank} muito bem com o estresse do trabalho.",
+      "sentence": "Joana {blank} muito bem com o estresse do [trabalho].",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} com a mudança de planos inesperada.",
+      "sentence": "Nós {blank} com a [mudança] de [planos|plano] inesperada.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} com a situação complicadora sem dificuldades.",
+      "sentence": "Ele {blank} com a [situação] complicada sem dificuldades.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} com a crítica de forma construtiva.",
+      "sentence": "Vocês {blank} com a [crítica] de forma construtiva.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} muito bem com os desafios do projeto.",
+      "sentence": "Maria {blank} muito bem com os [desafios|desafio] do projeto.",
       "verb": "lidar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} melhor com os novos desafios no trabalho.",
+      "sentence": "Eu {blank} melhor com os novos [desafios|desafio] no trabalho.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} com a situação delicada na próxima reunião.",
+      "sentence": "Você {blank} com a [situação] delicada na próxima reunião.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} com os problemas de forma eficiente.",
+      "sentence": "Ela {blank} com os [problemas|problema] de forma eficiente.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} com as expectativas dos clientes na semana que vem.",
+      "sentence": "Nós {blank} com as expectativas dos [clientes|cliente] na semana que vem.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} com essa situação complicada juntos.",
+      "sentence": "Eles {blank} com essa [situação] complicada juntos.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} com os desafios da vida adulta.",
+      "sentence": "Você e eu {blank} com os [desafios|desafio] da vida adulta.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} com as críticas de maneira profissional.",
+      "sentence": "João {blank} com as [críticas|crítica] de maneira profissional.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Pedro {blank} com a pressão do trabalho em equipe.",
+      "sentence": "Maria e Pedro {blank} com a pressão do trabalho em [equipe].",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} com qualquer situação que surgir.",
+      "sentence": "Vocês {blank} com qualquer [situação] que surgir.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} melhor com os desafios neste novo projeto.",
+      "sentence": "Ele {blank} melhor com os [desafios|desafio] neste novo projeto.",
       "verb": "lidar",
       "tense": "futuro",
       "answers": [

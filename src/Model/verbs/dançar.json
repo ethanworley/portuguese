@@ -2,7 +2,7 @@
   "verb": "dançar",
   "problems": [
     {
-      "sentence": "Nós {blank} na festa de aniversário da Maria.",
+      "sentence": "Nós {blank} na festa de [aniversário] da Maria.",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} com os amigos na balada na sexta-feira.",
+      "sentence": "Ele {blank} com os [amigos|amigo] na balada na sexta-feira.",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} muito bem na apresentação de dança.",
+      "sentence": "Você {blank} muito bem na [apresentação] de dança.",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} com alegria no festival de música.",
+      "sentence": "Ela {blank} com alegria no festival de [música].",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} até o amanhecer na festa.",
+      "sentence": "Eu {blank} até o [amanhecer] na festa.",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Os alunos {blank} em grupo na aula de dança.",
+      "sentence": "Os [alunos|aluno] {blank} em [grupo] na aula de dança.",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Lucas e Ana {blank} juntos no evento escolar.",
+      "sentence": "Lucas e Ana {blank} juntos no [evento] escolar.",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} uma coreografia linda no concurso.",
+      "sentence": "Vocês {blank} uma coreografia linda no [concurso].",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e meu irmão {blank} a noite toda durante a festa.",
+      "sentence": "Eu e meu irmão {blank} a [noite] toda durante a festa.",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A turma {blank} para celebrar a vitória.",
+      "sentence": "A [turma] {blank} para celebrar a [vitória].",
       "verb": "dançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} na festa de aniversário da Maria.",
+      "sentence": "Eu {blank} na festa de [aniversário] da Maria.",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito bem nas aulas de dança.",
+      "sentence": "Ela {blank} muito bem nas [aulas|aula] de dança.",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na festa na semana passada.",
+      "sentence": "Nós {blank} juntos nas festas da [família].",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a coreografia nova na competição.",
+      "sentence": "Vocês {blank} a coreografia nova na [competição].",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} todos os sábados na escola de dança.",
+      "sentence": "Ele {blank} todos os [sábados|sábado] na escola de dança.",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} por horas na festa.",
+      "sentence": "Ana e eu {blank} por horas na [festa].",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} muito alegremente na celebração.",
+      "sentence": "Vocês {blank} muito alegremente na [celebração].",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} com a namorada durante a festa.",
+      "sentence": "Meu irmão {blank} com a namorada durante a [festa].",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Esther {blank} a música favorita dela.",
+      "sentence": "Esther {blank} a [música] favorita dela.",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "A gente {blank} muito quando estamos juntos.",
+      "sentence": "[A gente] {blank} muito quando estamos juntos.",
       "verb": "dançar",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} na festa de aniversário do João no próximo mês.",
+      "sentence": "Eu {blank} na festa de [aniversário] do João no próximo mês.",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} no casamento da sua irmã no próximo verão.",
+      "sentence": "Ela {blank} no [casamento] da sua irmã no próximo [verão].",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos no evento da escola na próxima semana.",
+      "sentence": "Nós {blank} juntos no evento da [escola] na próxima semana.",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} na competição de dança no próximo ano.",
+      "sentence": "Vocês {blank} na [competição] de dança no próximo ano.",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O Lucas e a Maria {blank} na balada no próximo sábado.",
+      "sentence": "O Lucas e a Maria {blank} na balada no próximo [sábado].",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} em um concurso de dança no próximo mês.",
+      "sentence": "Eu e você {blank} em um [concurso] de dança no próximo mês.",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} na aula de dança na próxima quarta-feira.",
+      "sentence": "Ela {blank} na [aula] de dança na próxima quarta-feira.",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} no festival de cultura no próximo verão.",
+      "sentence": "Nós {blank} no festival de cultura no próximo [verão].",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} no encontro de família na próxima festa.",
+      "sentence": "Eles {blank} no próximo [encontro] de [família].",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} no show de talentos na próxima semana.",
+      "sentence": "Você {blank} no [show] de talentos na próxima semana.",
       "verb": "dançar",
       "tense": "futuro",
       "answers": [

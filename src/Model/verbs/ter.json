@@ -2,7 +2,7 @@
   "verb": "ter",
   "problems": [
     {
-      "sentence": "Eu {blank} uma surpresa para o seu aniversário.",
+      "sentence": "Eu {blank} uma [surpresa] para o seu [aniversário].",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um novo carro até o final do ano.",
+      "sentence": "Ela {blank} um novo [carro] até o final do ano.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a resposta correta na prova.",
+      "sentence": "Nós {blank} a [resposta] correta na [prova].",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} tempo suficiente para terminar o trabalho.",
+      "sentence": "Vocês {blank} tempo suficiente para terminar o [trabalho].",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} muitos amigos na nova escola.",
+      "sentence": "Ele {blank} muitos amigos na nova [escola].",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} um bom motivo para celebrar.",
+      "sentence": "Ana e eu {blank} um bom [motivo] para [celebrar].",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a chance de viajar no próximo mês.",
+      "sentence": "Vocês {blank} a [chance] de viajar no próximo mês.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} um projeto interessante para apresentar.",
+      "sentence": "Ela {blank} um [projeto] interessante para apresentar.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro e Maria {blank} um novo cachorro em breve.",
+      "sentence": "Pedro e Maria {blank} um novo [cachorro] em breve.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a resposta pronta amanhã.",
+      "sentence": "Eu {blank} a [resposta] pronta amanhã.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} um novo desafio na escola.",
+      "sentence": "Eu {blank} um novo [desafio] na escola.",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um plano para o fim de semana.",
+      "sentence": "Ela {blank} um [plano] para o fim de semana.",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} que estudar mais para a prova.",
+      "sentence": "Nós {blank} que [estudar] mais para a [prova].",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um ótimo senso de humor.",
+      "sentence": "Você {blank} um ótimo [senso de humor].",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} muitos amigos na escola.",
+      "sentence": "Eles {blank} muitos amigos na [escola].",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} uma coleção impressionante de livros.",
+      "sentence": "João {blank} uma coleção impressionante de [livros|livro].",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e José {blank} um sonho de viajar pelo mundo.",
+      "sentence": "Maria e José {blank} um sonho de viajar pelo [mundo].",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O cachorro {blank} muito carinho de sua família.",
+      "sentence": "O cachorro {blank} muita [energia].",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} várias opções para escolher.",
+      "sentence": "Vocês {blank} várias [opções|opção] para escolher.",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} um grande desafio pela frente.",
+      "sentence": "Eu e você {blank} um grande [desafio] pela frente.",
       "verb": "ter",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} um novo carro na semana passada.",
+      "sentence": "Eu {blank} uma dor de cabeça na [semana] passada.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um ótimo desempenho na prova.",
+      "sentence": "Ela {blank} um ótimo desempenho na [prova].",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma reunião importante ontem.",
+      "sentence": "Nós {blank} uma reunião importante [ontem].",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a oportunidade de viajar com a família.",
+      "sentence": "Você {blank} a [oportunidade] de viajar com a [família].",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} um dia incrível na praia.",
+      "sentence": "Eles {blank} um dia incrível na [praia].",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} uma ideia brilhante para o projeto.",
+      "sentence": "João {blank} uma [ideia] brilhante para o projeto.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma conversa interessante sobre arte.",
+      "sentence": "Maria e eu {blank} uma [conversa] interessante sobre arte.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} um ano desafiador, mas gratificante.",
+      "sentence": "Vocês {blank} um [ano] desafiador, mas gratificante.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} todos os requisitos para a vaga.",
+      "sentence": "Ela {blank} um [problema] com o [carro] ontem.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} que tomar uma decisão rápida.",
+      "sentence": "Nós {blank} que tomar uma [decisão] rápida.",
       "verb": "ter",
       "tense": "pretérito perfeito",
       "answers": [

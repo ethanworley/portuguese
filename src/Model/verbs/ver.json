@@ -2,7 +2,7 @@
   "verb": "ver",
   "problems": [
     {
-      "sentence": "Eu {blank} a película nova que está em cartaz.",
+      "sentence": "Eu {blank} o [filme] novo que está em cartaz.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o encontro marcado para a próxima semana.",
+      "sentence": "Ela {blank} os [avós] na próxima semana.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a apresentação das novidades no evento.",
+      "sentence": "Nós {blank} a [apresentação] das novidades no evento.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a festa que vai acontecer amanhã.",
+      "sentence": "Vocês {blank} os fogos de artifício [amanhã].",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} a prova na próxima quarta-feira.",
+      "sentence": "Pedro {blank} a nota da [prova] na próxima quarta-feira.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} o filme de suspense este final de semana.",
+      "sentence": "Maria e eu {blank} o [filme] de suspense este final de semana.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as fotos da viagem em breve.",
+      "sentence": "Você {blank} as fotos da [viagem] em breve.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e Carlos {blank} a nova exposição no museu.",
+      "sentence": "Ana e Carlos {blank} a nova [exposição] no [museu].",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a série que todo mundo está comentando.",
+      "sentence": "Eu e você {blank} a série que todo [mundo] está comentando.",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as novas opções de menu no restaurante.",
+      "sentence": "Eles {blank} as novas [opções|opção] de menu no [restaurante].",
       "verb": "ver",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o filme que você recomendou.",
+      "sentence": "Eu {blank} o [filme] que você recomendou.",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a série nova todos os sábados.",
+      "sentence": "Ela {blank} a série nova todos os [sábados|sábado].",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o jogo na televisão agora.",
+      "sentence": "Nós {blank} o [jogo] na televisão agora.",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a apresentação deles ao vivo?",
+      "sentence": "Vocês {blank} a [apresentação] deles ao vivo?",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O João {blank} a cidade de Lisboa com frequência.",
+      "sentence": "O João {blank} os [amigos|amigo] com frequência.",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} o sol nascer pela manhã.",
+      "sentence": "Eu e você {blank} o sol nascer pela [manhã].",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} os pássaros no parque.",
+      "sentence": "As [crianças|criança] {blank} os pássaros no [parque].",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} as mudanças que aconteceram?",
+      "sentence": "Você {blank} as [mudanças|mudança] que aconteceram?",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} o que acontece ao seu redor.",
+      "sentence": "Maria {blank} o que acontece [ao seu redor|ao redor].",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as notícias diariamente.",
+      "sentence": "Nós {blank} as [notícias|notícia] diariamente.",
       "verb": "ver",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} o filme que você me recomendou.",
+      "sentence": "Eu {blank} o [filme] que você me recomendou.",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a apresentação ontem à noite.",
+      "sentence": "Ela {blank} a apresentação ontem à [noite].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as obras de arte no museu.",
+      "sentence": "Nós {blank} as obras de arte no [museu].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} como ele tocava piano.",
+      "sentence": "Você {blank} como ele tocava [piano].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a situação com atenção.",
+      "sentence": "Eles {blank} um [acidente] na [estrada].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} seu amigo no parque.",
+      "sentence": "João {blank} seu amigo no [parque].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as flores que plantamos.",
+      "sentence": "Nós {blank} as [flores|flor] que plantamos.",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} o jogo juntos.",
+      "sentence": "Você e eu {blank} o [jogo] juntos.",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} o resultado do exame.",
+      "sentence": "Maria {blank} o resultado do [exame].",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} a palestra interessante.",
+      "sentence": "Os [alunos|aluno] {blank} a palestra interessante.",
       "verb": "ver",
       "tense": "pretérito perfeito",
       "answers": [

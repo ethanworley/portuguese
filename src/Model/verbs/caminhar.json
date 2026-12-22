@@ -2,7 +2,7 @@
   "verb": "caminhar",
   "problems": [
     {
-      "sentence": "Eu {blank} no parque ontem à tarde.",
+      "sentence": "Eu {blank} no [parque] ontem à tarde.",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} com o cachorro antes do jantar.",
+      "sentence": "Ela {blank} com o cachorro antes do [jantar].",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} pela praia durante o fim de semana.",
+      "sentence": "Nós {blank} pela [praia] durante o fim de semana.",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito rápido na última corrida.",
+      "sentence": "Você {blank} muito [rápido] na última corrida.",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} até a escola pela manhã.",
+      "sentence": "Maria {blank} até a escola pela [manhã].",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e João {blank} juntos no centro da cidade.",
+      "sentence": "Eu e João {blank} juntos no centro da [cidade].",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} em direção ao campo no sábado.",
+      "sentence": "Eles {blank} em direção ao campo no [sábado].",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e Ana {blank} ao redor do lago.",
+      "sentence": "Você e Ana {blank} ao redor do [lago].",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} na trilha e viu muitos pássaros.",
+      "sentence": "Ele {blank} na [trilha] e viu muitos [pássaros|pássaro].",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} pela cidade e conhecemos novos lugares.",
+      "sentence": "Nós {blank} pela [cidade] e conhecemos novos lugares.",
       "verb": "caminhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} na trilha amanhã de manhã.",
+      "sentence": "Eu {blank} na trilha amanhã de [manhã].",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} pelo parque no próximo domingo.",
+      "sentence": "Ela {blank} pelo [parque] no próximo domingo.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na corrida da semana que vem.",
+      "sentence": "Nós {blank} juntos na corrida da [semana] que vem.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} na praia durante as férias.",
+      "sentence": "Você {blank} na [praia] durante as férias.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} para a cidade na próxima [quinta-feira].",
+      "sentence": "Eles {blank} para a [cidade] na próxima [quinta-feira].",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Lúcia e eu {blank} até a escola tomorrow.",
+      "sentence": "Lúcia e eu {blank} até a [escola] amanhã.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} no deserto durante a expedição.",
+      "sentence": "Você {blank} no [deserto] durante a [expedição].",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Marcos {blank} no bosque na próxima semana.",
+      "sentence": "Marcos {blank} no bosque na próxima [semana].",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} para a montanha no próximo feriado.",
+      "sentence": "Vocês {blank} para a montanha no próximo [feriado].",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e Ana {blank} pela orla na próxima tarde.",
+      "sentence": "Eu e Ana {blank} pela orla [amanhã] à tarde.",
       "verb": "caminhar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} todos os dias no parque.",
+      "sentence": "Eu {blank} todos os dias no [parque].",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} rapidamente na manhã.",
+      "sentence": "Você {blank} rapidamente de [manhã].",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} com seus amigos nos finais de semana.",
+      "sentence": "Ela {blank} com seus [amigos|amigo] nos finais de semana.",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} pela praia durante as férias.",
+      "sentence": "Nós {blank} pela [praia] durante as férias.",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} juntos para a escola.",
+      "sentence": "Eles {blank} juntos para a [escola].",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} na trilha todas as manhãs.",
+      "sentence": "João {blank} na trilha todas as [manhãs|manhã].",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} por horas no centro da cidade.",
+      "sentence": "Maria e eu {blank} por horas no centro da [cidade].",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} na quadra depois da escola.",
+      "sentence": "Você e sua irmã {blank} na quadra depois da [escola].",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} na floresta frequentemente.",
+      "sentence": "Eles {blank} na floresta [frequentemente].",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} para o trabalho juntos.",
+      "sentence": "Eu e você {blank} para o [trabalho] juntos.",
       "verb": "caminhar",
       "tense": "presente",
       "answers": [

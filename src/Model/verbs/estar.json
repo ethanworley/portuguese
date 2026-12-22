@@ -2,7 +2,7 @@
   "verb": "estar",
   "problems": [
     {
-      "sentence": "Eu {blank} na casa da minha avó no fim de semana passado.",
+      "sentence": "Eu {blank} na [casa] da minha avó no fim de semana passado.",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} em casa quando o telefone tocou.",
+      "sentence": "Você {blank} em casa quando o [telefone] tocou.",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} muito feliz com a surpresa.",
+      "sentence": "Ela {blank} muito [feliz] com a [surpresa].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} no cinema ontem à noite.",
+      "sentence": "Nós {blank} no [cinema] ontem à [noite].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} na festa de aniversário do João.",
+      "sentence": "Eles {blank} na festa de [aniversário] do João.",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} durante a reunião na sexta-feira.",
+      "sentence": "Você e eu {blank} juntos na [reunião] de sexta-feira.",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A Maria {blank} preocupada com o exame.",
+      "sentence": "A Maria {blank} preocupada com o [exame].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "O Pedro {blank} muito ocupado na semana passada.",
+      "sentence": "O Pedro {blank} muito ocupado na [semana] passada.",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} na biblioteca para estudar.",
+      "sentence": "Nós {blank} na [biblioteca] para [estudar].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} brincando no parque.",
+      "sentence": "As [crianças|criança] {blank} brincando no [parque].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} feliz com a notícia que recebi.",
+      "sentence": "Eu {blank} [feliz] com a [notícia] que recebi.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} trabalhando no novo projeto hoje.",
+      "sentence": "Ela {blank} trabalhando no novo [projeto] hoje.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} prontos para a apresentação.",
+      "sentence": "Nós {blank} prontos para a [apresentação].",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre tão gentil com os outros.",
+      "sentence": "Você {blank} sempre tão [gentil] com os outros.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} no parque agora.",
+      "sentence": "Eles {blank} no [parque] agora.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} ansioso para o resultado do exame.",
+      "sentence": "João {blank} ansioso para o resultado do [exame].",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} em um momento importante da nossa vida.",
+      "sentence": "Nós {blank} em um [momento] importante da nossa vida.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} cientes da nova política da empresa?",
+      "sentence": "Vocês {blank} cientes da nova política da [empresa]?",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Mariana e Felipe {blank} na aula de dança.",
+      "sentence": "Mariana e Felipe {blank} na [aula] de dança.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} na mesma equipe para o projeto.",
+      "sentence": "Eu e você {blank} na mesma [equipe] para o projeto.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} muito feliz com a nova promoção.",
+      "sentence": "Eu {blank} muito [feliz] com a nova promoção.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} em casa na próxima semana.",
+      "sentence": "Ela {blank} em [casa] na próxima semana.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} prontos para a viagem amanhã.",
+      "sentence": "Nós {blank} prontos para a [viagem] amanhã.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} no evento às 18 horas.",
+      "sentence": "Vocês {blank} no [evento] às 18 horas.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} no futebol no fim de semana.",
+      "sentence": "Ela e eu {blank} no [futebol] no fim de semana.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} na reunião de negócios na sexta-feira.",
+      "sentence": "Você {blank} na reunião de [negócios|negócio] na sexta-feira.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} preocupado com a prova quarta-feira.",
+      "sentence": "João {blank} preocupado com a [prova] na quarta-feira.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} muito ocupadas com o novo projeto.",
+      "sentence": "Elas {blank} muito ocupadas com o novo [projeto].",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} na mesma sala para a apresentação.",
+      "sentence": "Eu e você {blank} na mesma sala para a [apresentação].",
       "verb": "estar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Carlos e Ana {blank} animados para o show na próxima semana.",
+      "sentence": "Carlos e Ana {blank} animados para o [show] na próxima semana.",
       "verb": "estar",
       "tense": "futuro",
       "answers": [

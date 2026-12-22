@@ -2,7 +2,7 @@
   "verb": "regar",
   "problems": [
     {
-      "sentence": "Eu {blank} as plantas antes de viajar.",
+      "sentence": "Eu {blank} as [plantas|planta] antes de viajar.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o jardim no fim de semana passado.",
+      "sentence": "Ela {blank} o [jardim] no fim de semana passado.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as flores para a festa de aniversário.",
+      "sentence": "Nós {blank} as [flores|flor] para a festa de [aniversário].",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as verduras para o almoço ontem.",
+      "sentence": "Você {blank} a horta [ontem].",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as plantas que estavam secas.",
+      "sentence": "Eles {blank} as [plantas|planta] que estavam secas.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os bonsai com muito cuidado.",
+      "sentence": "João {blank} os [bonsais|bonsai] com muito cuidado.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} os cactos ontem à tarde.",
+      "sentence": "Maria e eu {blank} os cactos [ontem] à tarde.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} os vasos na varanda antes da chuva.",
+      "sentence": "Vocês {blank} os vasos na varanda antes da [chuva].",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} as suculentas na semana passada.",
+      "sentence": "Ana {blank} as suculentas na [semana] passada.",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a grama do quintal com muito zelo.",
+      "sentence": "Eles {blank} a [grama] do [quintal] com muito [zelo].",
       "verb": "regar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} as plantas no próximo fim de semana.",
+      "sentence": "Eu {blank} as [plantas|planta] no próximo fim de semana.",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o jardim amanhã de manhã.",
+      "sentence": "Ela {blank} o [jardim] amanhã de [manhã].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as flores na semana que vem.",
+      "sentence": "Nós {blank} as [flores|flor] na semana que vem.",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as plantas antes da festa.",
+      "sentence": "Vocês {blank} as [plantas|planta] antes da festa.",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O Paulo {blank} os vasos neste sábado.",
+      "sentence": "O Paulo {blank} os vasos neste [sábado].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e a Maria {blank} o jardim juntas na próxima quarta.",
+      "sentence": "Ela e a Maria {blank} o [jardim] juntas na próxima [quarta].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os pés de tomate esta semana.",
+      "sentence": "Você {blank} os pés de tomate esta [semana].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e o João {blank} as ervas da horta na próxima noite.",
+      "sentence": "Eu e o João {blank} as [ervas|erva] da horta amanhã à [noite].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as plantações antes da colheita.",
+      "sentence": "Eles {blank} as [plantações|plantação] antes da [colheita].",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} as flores do seu jardim neste domingo.",
+      "sentence": "Você {blank} as [flores|flor] do seu [jardim] neste domingo.",
       "verb": "regar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} as plantas toda semana.",
+      "sentence": "Eu {blank} as [plantas|planta] toda semana.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} as flores no final da tarde.",
+      "sentence": "Você {blank} as [flores|flor] no final da tarde.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} o jardim com muito carinho.",
+      "sentence": "Ela {blank} o [jardim] com muito [carinho].",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a grama do parque em dias de sol.",
+      "sentence": "Nós {blank} a [grama] do [parque] em dias de sol.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as ervas do quintal atualmente.",
+      "sentence": "Eles {blank} as [ervas|erva] do [quintal] todas as manhãs.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} as plantas da sala diariamente.",
+      "sentence": "João {blank} as [plantas|planta] da sala diariamente.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} os vasos depois do almoço.",
+      "sentence": "Maria e eu {blank} os vasos depois do [almoço].",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Pedro {blank} os bonsais com atenção.",
+      "sentence": "Você e Pedro {blank} os [bonsais|bonsai] com atenção.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "As crianças {blank} as árvores no final de semana.",
+      "sentence": "As [crianças|criança] {blank} as árvores no final de semana.",
       "verb": "regar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} as flores da varanda juntos.",
+      "sentence": "Eu e você {blank} as [flores|flor] da varanda juntos.",
       "verb": "regar",
       "tense": "presente",
       "answers": [

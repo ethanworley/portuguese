@@ -2,7 +2,7 @@
   "verb": "visitar",
   "problems": [
     {
-      "sentence": "Eu {blank} meus avós todos os finais de semana.",
+      "sentence": "Eu {blank} meus [avós] todos os finais de semana.",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o museu regularmente.",
+      "sentence": "Ela {blank} o [museu] regularmente.",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} diferentes países nas férias.",
+      "sentence": "Nós {blank} [diferentes|diferente] [países|país] nas férias.",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} amigos em outras cidades.",
+      "sentence": "Eles {blank} amigos em outras [cidades|cidade].",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} a biblioteca toda semana.",
+      "sentence": "Pedro {blank} a [biblioteca] toda semana.",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} novos lugares durante as férias?",
+      "sentence": "Você {blank} novos lugares durante as [férias]?",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} museus de [arte moderna].",
+      "sentence": "Maria e João {blank} [museus|museu] de [arte moderna].",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a exposição amanhã.",
+      "sentence": "Eu e você {blank} a [exposição] amanhã.",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} o zoológico na primavera.",
+      "sentence": "As [crianças|criança] {blank} o zoológico na [primavera].",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} parentes em outras cidades?",
+      "sentence": "Vocês {blank} [parentes] em outras [cidades|cidade]?",
       "verb": "visitar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} meus avós no fim de semana passado.",
+      "sentence": "Eu {blank} meus [avós] no fim de semana passado.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o museu ontem.",
+      "sentence": "Ela {blank} o [museu] ontem.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} diferentes países nas últimas férias.",
+      "sentence": "Nós {blank} [diferentes|diferente] [países|país] nas últimas férias.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} amigos em outras cidades no ano passado.",
+      "sentence": "Eles {blank} amigos em outras [cidades|cidade] no ano passado.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} a biblioteca na semana passada.",
+      "sentence": "Pedro {blank} a [biblioteca] na semana passada.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} novos lugares durante as férias?",
+      "sentence": "Você {blank} novos lugares durante as [férias]?",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} museus de [arte moderna].",
+      "sentence": "Maria e João {blank} [museus|museu] de [arte moderna].",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a exposição ontem.",
+      "sentence": "Eu e você {blank} a [exposição] ontem.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} o zoológico na primavera passada.",
+      "sentence": "As [crianças|criança] {blank} o zoológico na [primavera] passada.",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} parentes em outras cidades?",
+      "sentence": "Vocês {blank} [parentes] em outras [cidades|cidade]?",
       "verb": "visitar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} meus avós no próximo fim de semana.",
+      "sentence": "Eu {blank} meus [avós] no próximo fim de semana.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o museu amanhã.",
+      "sentence": "Ela {blank} o [museu] amanhã.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} diferentes países nas próximas férias.",
+      "sentence": "Nós {blank} [diferentes|diferente] [países|país] nas próximas férias.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} amigos em outras cidades no ano que vem.",
+      "sentence": "Eles {blank} amigos em outras [cidades|cidade] no ano que vem.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} a biblioteca amanhã.",
+      "sentence": "Pedro {blank} a [biblioteca] amanhã.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} novos lugares durante as férias?",
+      "sentence": "Você {blank} novos lugares durante as [férias]?",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} museus de [arte moderna].",
+      "sentence": "Maria e João {blank} [museus|museu] de [arte moderna].",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a exposição amanhã.",
+      "sentence": "Eu e você {blank} a [exposição] amanhã.",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} o zoológico na próxima primavera.",
+      "sentence": "As [crianças|criança] {blank} o zoológico na próxima [primavera].",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} parentes em outras cidades?",
+      "sentence": "Vocês {blank} [parentes] em outras [cidades|cidade]?",
       "verb": "visitar",
       "tense": "futuro",
       "answers": [

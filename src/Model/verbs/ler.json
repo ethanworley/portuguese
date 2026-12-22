@@ -2,7 +2,7 @@
   "verb": "ler",
   "problems": [
     {
-      "sentence": "Eu {blank} o livro que você me recomendou.",
+      "sentence": "Eu {blank} o [livro] que você me recomendou.",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todos os capítulos antes do exame.",
+      "sentence": "Ela {blank} todos os [capítulos|capítulo] antes do [exame].",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a mensagem que você enviou ontem.",
+      "sentence": "Nós {blank} a [mensagem] que você enviou ontem.",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a revista nova que chegou na biblioteca?",
+      "sentence": "Você {blank} a revista nova que [chegou] na [biblioteca]?",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o relatório antes da apresentação.",
+      "sentence": "Eles {blank} o [relatório] antes da apresentação.",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} aquele artigo interessante sobre ciência.",
+      "sentence": "Maria {blank} aquele [artigo] interessante sobre ciência.",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} as instruções e fez tudo certo.",
+      "sentence": "João {blank} as [instruções|instrução] e fez tudo [certo].",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} o novo livro do autor famoso?",
+      "sentence": "Vocês {blank} o novo [livro] do autor famoso?",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o texto completo antes de comentar.",
+      "sentence": "Eu {blank} o [texto] completo antes de [comentar].",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} as regras do jogo antes de começar.",
+      "sentence": "Eles {blank} as regras do [jogo] antes de começar.",
       "verb": "ler",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o livro que você me recomendou.",
+      "sentence": "Eu {blank} o [livro] que você me recomendou.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as mensagens importantes antes da reunião.",
+      "sentence": "Ela {blank} as [mensagens|mensagem] importantes antes da reunião.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o relatório até amanhã.",
+      "sentence": "Nós {blank} o [relatório] até amanhã.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as instruções antes de começarem.",
+      "sentence": "Vocês {blank} as [instruções|instrução] antes de começarem.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os capítulos que estavam faltando.",
+      "sentence": "João {blank} os [capítulos|capítulo] que estavam faltando.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Meu amigo e eu {blank} o artigo no fim de semana.",
+      "sentence": "Meu amigo e eu {blank} o [artigo] no fim de semana.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a obra completa do autor famoso.",
+      "sentence": "Vocês {blank} a [obra] completa do [autor] famoso.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} todas as notícias do dia.",
+      "sentence": "Ana {blank} todas as [notícias|notícia] do dia.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} as regras do jogo antes de jogarmos.",
+      "sentence": "Eu e você {blank} as regras do [jogo] antes de jogarmos.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as pesquisas de campo com atenção.",
+      "sentence": "Eles {blank} as [pesquisas|pesquisa] de campo com atenção.",
       "verb": "ler",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} todos os dias antes do trabalho.",
+      "sentence": "Eu {blank} todos os [dias|dia] antes do trabalho.",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o livro que ganhou de presente.",
+      "sentence": "Ela {blank} o [livro] que ganhou de [presente].",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as notícias sempre pela manhã.",
+      "sentence": "Nós {blank} as [notícias|notícia] sempre pela [manhã].",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os relatórios antes da reunião.",
+      "sentence": "Você {blank} os [relatórios|relatório] antes da reunião.",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a mesma revista todos os meses.",
+      "sentence": "Eles {blank} a mesma [revista] todos os meses.",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} as postagens nas redes sociais.",
+      "sentence": "Maria {blank} as [postagens|postagem] nas [redes sociais|rede social].",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} juntos os livros da biblioteca.",
+      "sentence": "Eu e você {blank} juntos os [livros|livro] da [biblioteca].",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} as instruções cuidadosamente.",
+      "sentence": "João {blank} as [instruções|instrução] cuidadosamente.",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} revistas de moda regularmente.",
+      "sentence": "Elas {blank} [revistas|revista] de [moda] regularmente.",
       "verb": "ler",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} os artigos mais recentes sobre ciência.",
+      "sentence": "Vocês {blank} os [artigos|artigo] mais recentes sobre ciência.",
       "verb": "ler",
       "tense": "presente",
       "answers": [

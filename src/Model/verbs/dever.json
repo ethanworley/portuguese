@@ -2,7 +2,7 @@
   "verb": "dever",
   "problems": [
     {
-      "sentence": "Eu {blank} o trabalho até amanhã.",
+      "sentence": "Eu {blank} entregar o [trabalho] até amanhã.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} trazer os livros que pediu.",
+      "sentence": "Você {blank} trazer os [livros|livro] que pediu.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} entregar o relatório na sexta-feira.",
+      "sentence": "Ela {blank} entregar o [relatório] na sexta-feira.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} revisar o projeto juntos.",
+      "sentence": "Nós {blank} revisar o [projeto] juntos.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} cumprir os prazos estabelecidos.",
+      "sentence": "Vocês {blank} cumprir os [prazos|prazo] estabelecidos.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} participar da reunião amanhã.",
+      "sentence": "João {blank} participar da [reunião] amanhã.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} buscar as crianças na escola.",
+      "sentence": "Maria e eu {blank} buscar as [crianças|criança] na escola.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Pedro {blank} encontrar com a equipe na quinta.",
+      "sentence": "Você e Pedro {blank} encontrar com a [equipe] na quinta.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eles"
     },
     {
-      "sentence": "As meninas {blank} fazer o trabalho de casa hoje.",
+      "sentence": "As meninas {blank} fazer o trabalho de [casa] hoje.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu pai {blank} levar o carro para a revisão.",
+      "sentence": "Meu pai {blank} levar o [carro] para a revisão.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} as minhas tarefas todos os dias.",
+      "sentence": "Eu {blank} fazer as minhas [tarefas|tarefa] todos os dias.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} se exercitar regularmente.",
+      "sentence": "Ela {blank} [se exercitar|exercitar-se] regularmente.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} estudar para a prova amanhã.",
+      "sentence": "Nós {blank} [estudar] para a [prova] amanhã.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ser mais pontual.",
+      "sentence": "Você {blank} ser mais [pontual].",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} ajudar no projeto este mês.",
+      "sentence": "Eles {blank} [ajudar] no projeto este mês.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} terminar a lição antes do jantar.",
+      "sentence": "João {blank} terminar a lição antes do [jantar].",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} ir ao médico na próxima semana.",
+      "sentence": "Maria e eu {blank} ir ao [médico] na próxima semana.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e seus amigos {blank} participar do evento.",
+      "sentence": "Você e seus amigos {blank} participar do [evento].",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} comprar leite hoje à tarde.",
+      "sentence": "Ana {blank} comprar [leite] hoje à tarde.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} respeitar as regras do local.",
+      "sentence": "Nós {blank} respeitar as [regras|regra] do local.",
       "verb": "dever",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} a verdade para ela ontem.",
+      "sentence": "Eu {blank} a minha [vitória] ao meu [treinador].",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} dinheiro ao banco no ano passado.",
+      "sentence": "Você {blank} dinheiro ao [banco] no ano passado.",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ele {blank} terminar o projeto a tempo.",
+      "sentence": "Ele {blank} o [aluguel] por dois meses.",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} respeitar as regras da casa.",
+      "sentence": "No ano passado, nós {blank} dinheiro ao [banco].",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} ajudar os colegas com a tarefa.",
+      "sentence": "Maria {blank} duas [parcelas|parcela] do [empréstimo].",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} sair mais cedo do trabalho.",
+      "sentence": "Vocês {blank} três meses de [aluguel] ao [proprietário].",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele e Ana {blank} ir à festa juntos.",
+      "sentence": "Ele e Ana {blank} muito aos [pais] durante a [faculdade].",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} voltar para casa antes da meia-noite.",
+      "sentence": "Eu {blank} [dinheiro] ao meu irmão por muito tempo.",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} ser mais cuidadosos com as palavras.",
+      "sentence": "Durante a [reforma], nós {blank} dinheiro ao [pedreiro].",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} lembrar de trazer o material.",
+      "sentence": "Você {blank} [explicações|explicação] ao [chefe] depois do erro.",
       "verb": "dever",
       "tense": "pretérito perfeito",
       "answers": [

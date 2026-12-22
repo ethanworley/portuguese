@@ -2,7 +2,7 @@
   "verb": "comer",
   "problems": [
     {
-      "sentence": "Eu {blank} uma salada todos os dias.",
+      "sentence": "Eu {blank} uma salada todos os [dias|dia].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} um lanche saudável agora.",
+      "sentence": "Você {blank} um [lanche] [saudável] agora.",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} frutas todos os sábados.",
+      "sentence": "Ela {blank} frutas todos os [sábados|sábado].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} no restaurante toda sexta-feira.",
+      "sentence": "Nós {blank} no [restaurante] toda sexta-feira.",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} pizza nas festas de aniversário.",
+      "sentence": "Eles {blank} pizza nas festas de [aniversário].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} juntos no bar.",
+      "sentence": "Você e eu {blank} juntos no [bar].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} um pudim delicioso.",
+      "sentence": "Maria {blank} um [pudim] delicioso.",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro {blank} bastante em cada refeição.",
+      "sentence": "Pedro {blank} bastante em cada [refeição].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} bolo de chocolate frequentemente.",
+      "sentence": "Eles {blank} bolo de chocolate [frequentemente].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} muito bem para a saúde.",
+      "sentence": "Você {blank} muito bem para a [saúde].",
       "verb": "comer",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} uma pizza deliciosa ontem à noite.",
+      "sentence": "Eu {blank} uma pizza deliciosa ontem à [noite].",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito bem na festa na semana passada.",
+      "sentence": "Ela {blank} muito bem na [festa] na semana passada.",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um bolo incrível no aniversário de Maria.",
+      "sentence": "Nós {blank} um bolo incrível no [aniversário] de Maria.",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} frutas frescas durante as férias.",
+      "sentence": "Você {blank} frutas frescas durante as [férias].",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} sushi na nova restaurante no sábado.",
+      "sentence": "Eles {blank} sushi no novo [restaurante] no sábado.",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} um lanche rápido antes da reunião.",
+      "sentence": "João {blank} um lanche [rápido] antes da reunião.",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as massas que você fez na festa.",
+      "sentence": "Nós {blank} as massas que você fez na [festa].",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Ana {blank} um sorvete no parque.",
+      "sentence": "Você e Ana {blank} um sorvete no [parque].",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} no restaurante italiano da esquina.",
+      "sentence": "Eles {blank} no [restaurante] italiano da esquina.",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} um bom livro enquanto esperava pelo jantar.",
+      "sentence": "Eu {blank} um petisco enquanto esperava pelo [jantar].",
       "verb": "comer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} uma salada para o jantar amanhã.",
+      "sentence": "Eu {blank} uma salada para o [jantar] amanhã.",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} pizza no sábado à noite.",
+      "sentence": "Você {blank} pizza no sábado à [noite].",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} sobremesa depois do almoço.",
+      "sentence": "Ela {blank} [sobremesa] depois do [almoço].",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} sushi no próximo fim de semana.",
+      "sentence": "Nós {blank} sushi no próximo fim de [semana].",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} um bom jantar na sexta-feira.",
+      "sentence": "Eles {blank} um bom [jantar] na sexta-feira.",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} na mesma mesa no restaurante.",
+      "sentence": "Você e eu {blank} na mesma mesa no [restaurante].",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "O João {blank} uma feijoada no próximo domingo.",
+      "sentence": "O João {blank} uma [feijoada] no próximo domingo.",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As meninas {blank} um lanche após a aula.",
+      "sentence": "As meninas {blank} um lanche após a [aula].",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu pai {blank} um doce que ele adora.",
+      "sentence": "Meu pai {blank} um [doce] que ele adora.",
       "verb": "comer",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "A equipe {blank} todos os pratos do buffet.",
+      "sentence": "A [equipe] {blank} todos os pratos do buffet.",
       "verb": "comer",
       "tense": "futuro",
       "answers": [

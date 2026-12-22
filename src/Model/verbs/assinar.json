@@ -2,7 +2,7 @@
   "verb": "assinar",
   "problems": [
     {
-      "sentence": "Eu {blank} o contrato na [quinta-feira] passada.",
+      "sentence": "Eu {blank} o [contrato] na [quinta-feira] passada.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todos os papéis que precisávamos.",
+      "sentence": "Ela {blank} todos os [papéis|papel] que precisávamos.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a proposta durante a reunião.",
+      "sentence": "Nós {blank} a [proposta] durante a reunião.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o documento que enviei?",
+      "sentence": "Você {blank} o [documento] que enviei?",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} o termo de compromisso ontem.",
+      "sentence": "João {blank} o termo de [compromisso] ontem.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} o acordo na presença de todos.",
+      "sentence": "Maria e eu {blank} o [acordo] na [presença] de todos.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} os contratos com as cláusulas revisadas.",
+      "sentence": "Vocês {blank} os [contratos|contrato] com as cláusulas revisadas.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} o registro na semana passada.",
+      "sentence": "Ana {blank} o registro na [semana] passada.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} os documentos necessário para a matrícula.",
+      "sentence": "Os [alunos|aluno] {blank} os [documentos|documento] necessários para a matrícula.",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a petição antes do prazo.",
+      "sentence": "Eu e você {blank} a petição antes do [prazo].",
       "verb": "assinar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} o contrato amanhã.",
+      "sentence": "Eu {blank} o [contrato] amanhã.",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} os papéis na próxima semana.",
+      "sentence": "Vocês {blank} os papéis na próxima [semana].",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} o documento importante depois do almoço.",
+      "sentence": "Ela {blank} o [documento] importante depois do [almoço].",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o acordo na próxima reunião.",
+      "sentence": "Nós {blank} o acordo na próxima [reunião].",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os termos de serviço no site.",
+      "sentence": "Você {blank} os [termos de serviço] no site.",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o compromisso com a empresa na sexta-feira.",
+      "sentence": "Eles {blank} o [compromisso] com a [empresa] na sexta-feira.",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o formulário até o final do dia.",
+      "sentence": "Maria {blank} o formulário até o final do [dia].",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} o novo projeto em breve.",
+      "sentence": "João e eu {blank} o novo [projeto] em breve.",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a petição até amanhã.",
+      "sentence": "Vocês {blank} a petição até [amanhã].",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} o contrato de locação na segunda-feira.",
+      "sentence": "Ela e eu {blank} o [contrato] de locação na segunda-feira.",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} o contrato hoje de manhã.",
+      "sentence": "Eu {blank} o [contrato] hoje de [manhã].",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a petição para o juiz.",
+      "sentence": "Você {blank} a [petição] para o [juiz].",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} todos os documentos antes do prazo.",
+      "sentence": "Ela {blank} todos os [documentos|documento] antes do [prazo].",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o acordo na próxima reunião.",
+      "sentence": "Nós {blank} o acordo na próxima [reunião].",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a minuta que você pediu.",
+      "sentence": "Eles {blank} a [minuta] que você pediu.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Lucas {blank} o recibo corretamente.",
+      "sentence": "Lucas {blank} o [recibo] corretamente.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} os papéis juntos.",
+      "sentence": "Você e eu {blank} os [papéis|papel] juntos.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As alunas {blank} o projeto na última aula.",
+      "sentence": "As alunas {blank} a [lista] de presença em toda aula.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A diretora {blank} o plano de ação nesta semana.",
+      "sentence": "A diretora {blank} o [plano] de ação nesta semana.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a proposta para o cliente ontem.",
+      "sentence": "Você {blank} a [proposta] para o [cliente] hoje.",
       "verb": "assinar",
       "tense": "presente",
       "answers": [

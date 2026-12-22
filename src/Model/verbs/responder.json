@@ -2,7 +2,7 @@
   "verb": "responder",
   "problems": [
     {
-      "sentence": "Eu {blank} à sua mensagem amanhã.",
+      "sentence": "Eu {blank} à sua [mensagem] amanhã.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as perguntas no final da reunião.",
+      "sentence": "Ela {blank} as [perguntas|pergunta] no final da reunião.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} todos os [e-mails] até o próximo mês.",
+      "sentence": "Nós {blank} todos os [e-mails|e-mail] até o próximo mês.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} ao cliente na próxima terça-feira.",
+      "sentence": "Vocês {blank} ao [cliente] na próxima terça-feira.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} às suas dúvidas amanhã.",
+      "sentence": "João {blank} às suas dúvidas [amanhã].",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} a essa questão na próxima aula.",
+      "sentence": "Maria e eu {blank} a essa questão na próxima [aula].",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Um dos professores {blank} aos alunos depois da aula.",
+      "sentence": "Um dos [professores|professor] {blank} aos [alunos|aluno] depois da aula.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a pesquisa até o final da semana.",
+      "sentence": "Você {blank} a [pesquisa] até o final da semana.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As crianças {blank} as cartas que receberam do correio.",
+      "sentence": "As [crianças|criança] {blank} as [cartas|carta] que receberam do correio.",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e a Ana {blank} aos pedidos de ajuda amanhã.",
+      "sentence": "Eu e a Ana {blank} aos pedidos de ajuda [amanhã].",
       "verb": "responder",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} todas as perguntas durante a reunião.",
+      "sentence": "Eu {blank} todas as [perguntas|pergunta] durante a reunião.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} rapidamente aos [e-mails] que recebe.",
+      "sentence": "Ela {blank} rapidamente aos [e-mails|e-mail] que recebe.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} sempre as dúvidas dos alunos.",
+      "sentence": "Nós {blank} sempre as dúvidas dos [alunos|aluno].",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} com clareza as perguntas feitas.",
+      "sentence": "Vocês {blank} com clareza as [perguntas|pergunta] feitas.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} às críticas de forma construtiva.",
+      "sentence": "Eles {blank} às [críticas|crítica] de forma construtiva.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} honestamente às indagações do professor.",
+      "sentence": "João {blank} honestamente às indagações do [professor].",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} as mensagens dos amigos rapidamente.",
+      "sentence": "Maria {blank} as [mensagens|mensagem] dos amigos rapidamente.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} todas as questões da prova com facilidade.",
+      "sentence": "Você {blank} todas as questões da [prova] com facilidade.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ao público após a apresentação.",
+      "sentence": "Nós {blank} ao público após a [apresentação].",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} às propostas de forma muito clara.",
+      "sentence": "Eles {blank} às [propostas|proposta] de forma muito clara.",
       "verb": "responder",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} à sua pergunta rapidamente.",
+      "sentence": "Eu {blank} à sua [pergunta] rapidamente.",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todas as cartas na semana passada.",
+      "sentence": "Ela {blank} todas as [cartas|carta] na semana passada.",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ao cliente sobre o problema.",
+      "sentence": "Nós {blank} ao [cliente] sobre o [problema].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} às mensagens ontem à noite.",
+      "sentence": "Vocês {blank} às [mensagens|mensagem] ontem à [noite].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} ao professor sobre a atividade.",
+      "sentence": "Ele {blank} ao [professor] sobre a atividade.",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana {blank} a todos os convites que recebeu.",
+      "sentence": "Ana {blank} a todos os [convites|convite] que recebeu.",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} à pesquisa da empresa.",
+      "sentence": "João e eu {blank} à [pesquisa] da [empresa].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} corretamente às perguntas do teste.",
+      "sentence": "Você {blank} corretamente às [perguntas|pergunta] do [teste].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} ao [e-mail] do gerente hoje de manhã.",
+      "sentence": "Elas {blank} ao [e-mail] do gerente hoje de [manhã].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} sobre as estratégias do projeto.",
+      "sentence": "Nós {blank} sobre as estratégias do [projeto].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [

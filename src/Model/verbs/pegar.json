@@ -2,7 +2,7 @@
   "verb": "pegar",
   "problems": [
     {
-      "sentence": "Eu {blank} o ônibus todos os dias.",
+      "sentence": "Eu {blank} o [ônibus] todos os dias.",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um livro interessante na biblioteca.",
+      "sentence": "Ela {blank} um [livro] interessante na [biblioteca].",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} carona com nossos amigos frequentemente.",
+      "sentence": "Nós {blank} carona com nossos amigos [frequentemente].",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} sempre as melhores ofertas.",
+      "sentence": "Vocês {blank} sempre as melhores [ofertas|oferta].",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o ônibus das 8 horas todas as manhãs.",
+      "sentence": "João {blank} o [ônibus] das 8 horas todas as [manhãs|manhã].",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} emprestados os materiais.",
+      "sentence": "Maria e eu {blank} [emprestados|emprestado] os [materiais|material].",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as chaves na mesa da cozinha?",
+      "sentence": "Você {blank} as [chaves|chave] na mesa da [cozinha]?",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} sempre carona na volta da escola.",
+      "sentence": "Eles {blank} sempre carona na volta da [escola].",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} um café toda manhã antes de trabalhar.",
+      "sentence": "Carlos {blank} um [café] toda [manhã] antes de trabalhar.",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As meninas {blank} a linha de metrô para chegar ao centro.",
+      "sentence": "As meninas {blank} a linha de [metrô] para chegar ao centro.",
       "verb": "pegar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o livro que você me pediu.",
+      "sentence": "Eu {blank} o [livro] que você me pediu.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o ônibus na hora certa.",
+      "sentence": "Ela {blank} o [ônibus] na hora certa.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} várias informações úteis na reunião.",
+      "sentence": "Nós {blank} várias [informações|informação] úteis na reunião.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o melhor assento no cinema.",
+      "sentence": "Você {blank} o melhor assento no [cinema].",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as malas antes de viajar.",
+      "sentence": "Eles {blank} as [malas|mala] antes de viajar.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} um copo d’água ao acordar.",
+      "sentence": "Maria {blank} um [copo] d’água ao acordar.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} muita chuva durante a viagem.",
+      "sentence": "João e eu {blank} muita [chuva] durante a viagem.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} excelentes notas no exame.",
+      "sentence": "Vocês {blank} um [táxi] para o [aeroporto].",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A equipe {blank} a liderança do campeonato.",
+      "sentence": "A [equipe] {blank} a liderança do campeonato.",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} o primeiro lugar na competição.",
+      "sentence": "Ela {blank} o primeiro lugar na [competição].",
       "verb": "pegar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o carro na oficina amanhã.",
+      "sentence": "Eu {blank} o [carro] na oficina amanhã.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as chaves da casa na próxima semana.",
+      "sentence": "Ela {blank} as chaves da [casa] na próxima semana.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os livros na biblioteca na [quinta-feira].",
+      "sentence": "Nós {blank} os livros na [biblioteca] na [quinta-feira].",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} os ingredientes para a receita amanhã.",
+      "sentence": "Vocês {blank} os ingredientes para a [receita] amanhã.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} o ônibus das 8 horas na segunda-feira.",
+      "sentence": "Carlos {blank} o [ônibus] das 8 horas na segunda-feira.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} muita coisa nova no curso no próximo mês.",
+      "sentence": "Você {blank} muita coisa nova no [curso] no próximo mês.",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} algumas dicas valiosas durante a palestra.",
+      "sentence": "Nós {blank} algumas [dicas|dica] valiosas durante a [palestra].",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e eu {blank} um atalho para chegar mais rápido.",
+      "sentence": "Ela e eu {blank} um atalho para chegar mais [rápido].",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} um bom emprego depois da faculdade.",
+      "sentence": "João {blank} um bom [emprego] depois da [faculdade].",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as melhores cadeiras para o show.",
+      "sentence": "Vocês {blank} as melhores cadeiras para o [show].",
       "verb": "pegar",
       "tense": "futuro",
       "answers": [

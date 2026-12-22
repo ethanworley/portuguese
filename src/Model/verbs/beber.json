@@ -2,7 +2,7 @@
   "verb": "beber",
   "problems": [
     {
-      "sentence": "Eu {blank} um copo de água antes da corrida.",
+      "sentence": "Eu {blank} um [copo] de água antes da [corrida].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um suco natural na festa.",
+      "sentence": "Ela {blank} um suco natural na [festa].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} cerveja na reunião de amigos.",
+      "sentence": "Nós {blank} cerveja na reunião de [amigos|amigo].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito refrigerante na festa de aniversário.",
+      "sentence": "Você {blank} muito refrigerante na festa de [aniversário].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Lucas {blank} vinho tinto em seu jantar.",
+      "sentence": "Lucas {blank} vinho tinto em seu [jantar].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} água de coco na praia.",
+      "sentence": "Elas {blank} água de coco na [praia].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} café quente pela manhã.",
+      "sentence": "Nós {blank} [café] quente pela [manhã].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} um chá relaxante à noite.",
+      "sentence": "João {blank} um chá relaxante à [noite].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} seus líquidos diários recomendados.",
+      "sentence": "Vocês {blank} muita água durante a [trilha].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} uma limonada muito refrescante.",
+      "sentence": "Ana {blank} uma [limonada] muito [refrescante].",
       "verb": "beber",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um copo de água antes da reunião.",
+      "sentence": "Eu {blank} um copo de água antes da [reunião].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um refrigerante no aniversário.",
+      "sentence": "Ela {blank} um refrigerante no [aniversário].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um brinde especial na festa.",
+      "sentence": "Nós {blank} um brinde [especial] na festa.",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} suco natural amanhã.",
+      "sentence": "Vocês {blank} suco natural [amanhã].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} vinho na comemoração.",
+      "sentence": "Ele {blank} [vinho] na [comemoração].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} mais água durante o treino.",
+      "sentence": "Eu {blank} mais água durante o [treino].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Maria {blank} um café quentinho à tarde.",
+      "sentence": "Maria {blank} um [café] quentinho à tarde.",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} chá gelado no verão.",
+      "sentence": "Você {blank} chá gelado no [verão].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} cerveja na próxima festa.",
+      "sentence": "Nós {blank} cerveja na próxima [festa].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} um coquetel diferente este fim de semana.",
+      "sentence": "Eles {blank} um coquetel [diferente] este fim de semana.",
       "verb": "beber",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} água todos os dias.",
+      "sentence": "Eu {blank} água todos os [dias|dia].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} suco de laranja no café da manhã.",
+      "sentence": "Ela {blank} suco de laranja no [café] da [manhã].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} vinho tinto durante o jantar.",
+      "sentence": "Nós {blank} vinho tinto durante o [jantar].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} cerveja nas festas.",
+      "sentence": "Vocês {blank} cerveja nas [festas|festa].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} água mineral no trabalho.",
+      "sentence": "Ele {blank} água mineral no [trabalho].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} chá todos os dias.",
+      "sentence": "Maria {blank} chá todos os [dias|dia].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} refrigerante juntos.",
+      "sentence": "João e eu {blank} [refrigerante] juntos.",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} sempre café pela manhã.",
+      "sentence": "Vocês {blank} sempre [café] pela [manhã].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e Ana {blank} água de coco na praia.",
+      "sentence": "Eu e Ana {blank} água de coco na [praia].",
       "verb": "beber",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} leite com chocolate antes de dormir.",
+      "sentence": "Ele {blank} leite com chocolate antes de [dormir].",
       "verb": "beber",
       "tense": "presente",
       "answers": [

@@ -2,7 +2,7 @@
   "verb": "pensar",
   "problems": [
     {
-      "sentence": "Eu {blank} frequentemente sobre o futuro.",
+      "sentence": "Eu {blank} [frequentemente] sobre o futuro.",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} que devemos sair mais cedo.",
+      "sentence": "Ela {blank} que devemos sair mais [cedo].",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} nas opções disponíveis.",
+      "sentence": "Nós {blank} nas [opções|opção] disponíveis.",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} que o projeto é importante?",
+      "sentence": "Você {blank} que o [projeto] é importante?",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} em como melhorar a equipe.",
+      "sentence": "Eles {blank} em como melhorar a [equipe].",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} na melhor solução para o problema.",
+      "sentence": "Maria {blank} na melhor solução para o [problema].",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} que precisamos de mais tempo.",
+      "sentence": "João e eu {blank} que [precisamos|precisar] de mais tempo.",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} em voltar a estudar.",
+      "sentence": "Ana {blank} em voltar a [estudar].",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} em fazer uma viagem juntos.",
+      "sentence": "Vocês {blank} em fazer uma [viagem] juntos.",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} que é uma boa ideia?",
+      "sentence": "Você {blank} que é uma boa [ideia]?",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} que era uma boa ideia.",
+      "sentence": "Eu {blank} que era uma boa [ideia].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito antes de tomar a decisão.",
+      "sentence": "Ela {blank} muito antes de tomar a [decisão].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} na estratégia correta para o projeto.",
+      "sentence": "Nós {blank} na estratégia correta para o [projeto].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sobre o que falou ontem.",
+      "sentence": "Você {blank} sobre o que falou [ontem].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} nas consequências de suas ações.",
+      "sentence": "Eles {blank} nas [consequências|consequência] de suas [ações|ação].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} em viajar nas férias.",
+      "sentence": "Maria {blank} em viajar nas [férias].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} sobre a festa de aniversário.",
+      "sentence": "João e eu {blank} sobre a festa de [aniversário].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Ana {blank} que era uma boa escolha.",
+      "sentence": "Você e Ana {blank} que era uma boa [escolha].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O professor {blank} em como motivar os alunos.",
+      "sentence": "O [professor] {blank} em como motivar os [alunos|aluno].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós todos {blank} na possibilidade de um acampamento.",
+      "sentence": "Nós todos {blank} na [possibilidade] de um [acampamento].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} em como vamos organizar o projeto.",
+      "sentence": "Eu {blank} em como vamos organizar o [projeto].",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} nas soluções para os problemas.",
+      "sentence": "Você {blank} nas soluções para os [problemas|problema].",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} juntos sobre a viagem nas próximas semanas.",
+      "sentence": "Eles {blank} juntos sobre a [viagem] nas próximas semanas.",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} na estratégia para o próximo ano.",
+      "sentence": "Ana e eu {blank} na estratégia para o próximo [ano].",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} em como pode melhorar seu desempenho.",
+      "sentence": "Ela {blank} em como pode melhorar seu [desempenho].",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} em novas ideias para a apresentação.",
+      "sentence": "Nós {blank} em novas [ideias|ideia] para a apresentação.",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} em um bom plano para o evento.",
+      "sentence": "Você e eu {blank} em um bom [plano] para o evento.",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} na importância da colaboração.",
+      "sentence": "Eles {blank} na importância da [colaboração].",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} em um jeito de economizar mais.",
+      "sentence": "Maria {blank} em um jeito de [economizar] mais.",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} em como vão se preparar para o exame.",
+      "sentence": "Vocês {blank} em como vão se preparar para o [exame].",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [

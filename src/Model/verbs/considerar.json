@@ -2,7 +2,7 @@
   "verb": "considerar",
   "problems": [
     {
-      "sentence": "Eu {blank} sua proposta na reunião ontem.",
+      "sentence": "Eu {blank} sua [proposta] na reunião ontem.",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todas as opções antes de decidir.",
+      "sentence": "Ela {blank} todas as [opções|opção] antes de [decidir].",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a possibilidade de viagem à Europa.",
+      "sentence": "Nós {blank} a possibilidade de viagem à [Europa].",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as consequências da sua decisão?",
+      "sentence": "Você {blank} as consequências da sua [decisão]?",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} a proposta do professor.",
+      "sentence": "Os alunos {blank} a [proposta] do [professor].",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} mudar de emprego no mês passado.",
+      "sentence": "Maria {blank} mudar de [emprego] no mês passado.",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e João {blank} as críticas sobre o projeto.",
+      "sentence": "Eu e João {blank} as [críticas|crítica] sobre o projeto.",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a importância de trabalhar em equipe.",
+      "sentence": "Vocês {blank} a importância de trabalhar em [equipe].",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} as ideias que você apresentou.",
+      "sentence": "Ele {blank} as [ideias|ideia] que você apresentou.",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as várias opções antes de fazer a escolha final.",
+      "sentence": "Nós {blank} as várias [opções|opção] antes de fazer a escolha final.",
       "verb": "considerar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} todas as opções antes de decidir.",
+      "sentence": "Eu {blank} todas as [opções|opção] antes de [decidir].",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} diferentes abordagens para o projeto.",
+      "sentence": "Nós {blank} [diferentes|diferente] abordagens para o projeto.",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a proposta na próxima reunião.",
+      "sentence": "Eles {blank} a [proposta] na próxima reunião.",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os resultados antes de fazer qualquer mudança.",
+      "sentence": "Você {blank} os resultados antes de fazer qualquer [mudança].",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} participar do evento no mês que vem.",
+      "sentence": "Maria {blank} participar do [evento] no mês que vem.",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as implicações da decisão amanhã.",
+      "sentence": "Nós {blank} as implicações da [decisão] amanhã.",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a possibilidade de viajar nas férias.",
+      "sentence": "Vocês {blank} a possibilidade de viajar nas [férias].",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} a sua sugestão na próxima semana.",
+      "sentence": "Ele {blank} a sua sugestão na próxima [semana].",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} os prós e contras da mudança.",
+      "sentence": "Ana e eu {blank} os prós e contras da [mudança].",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as consequências da decisão.",
+      "sentence": "Você {blank} as consequências da [decisão].",
       "verb": "considerar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} as opções disponíveis antes de decidir.",
+      "sentence": "Eu {blank} as [opções|opção] disponíveis antes de [decidir].",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todas as consequências de suas ações.",
+      "sentence": "Ela {blank} todas as [consequências|consequência] de suas ações.",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a possibilidade de viajar no próximo mês.",
+      "sentence": "Nós {blank} a possibilidade de viajar no próximo [mês].",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} esse projeto muito importante.",
+      "sentence": "Você {blank} esse [projeto] muito importante.",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as opiniões de todos os envolvidos.",
+      "sentence": "Eles {blank} as [opiniões|opinião] de todos os envolvidos.",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a ideia de abrir um novo negócio.",
+      "sentence": "João {blank} a [ideia] de abrir um novo [negócio].",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} mudar de cidade no futuro.",
+      "sentence": "Maria e eu {blank} mudar de [cidade] no futuro.",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as regras do jogo antes de começar.",
+      "sentence": "Vocês {blank} as regras do [jogo] antes de começar.",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e Pedro {blank} todas as alternativas disponíveis.",
+      "sentence": "Ana e Pedro {blank} todas as [alternativas|alternativa] disponíveis.",
       "verb": "considerar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} os pros e contras dessa decisão.",
+      "sentence": "Eu e você {blank} os pros e contras dessa [decisão].",
       "verb": "considerar",
       "tense": "presente",
       "answers": [

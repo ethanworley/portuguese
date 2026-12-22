@@ -2,7 +2,7 @@
   "verb": "discutir",
   "problems": [
     {
-      "sentence": "Nós {blank} sobre o projeto na última reunião.",
+      "sentence": "Nós {blank} sobre o projeto na última [reunião].",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} os resultados com a equipe ontem.",
+      "sentence": "Ela {blank} os resultados com a [equipe] ontem.",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} os problemas que tivemos na semana passada.",
+      "sentence": "Eu {blank} os [problemas|problema] que tivemos na semana passada.",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a nova estratégia com o chefe recentemente.",
+      "sentence": "Você {blank} a nova [estratégia] com o [chefe] recentemente.",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a proposta na conferência anterior.",
+      "sentence": "Eles {blank} a [proposta] na [conferência] anterior.",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} as opções de investimento ontem.",
+      "sentence": "Ana e eu {blank} as [opções|opção] de investimento ontem.",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e ela {blank} sobre as mudanças no plano.",
+      "sentence": "Você e ela {blank} sobre as [mudanças|mudança] no [plano].",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "José {blank} a questão da sustentabilidade na reunião.",
+      "sentence": "José {blank} a questão da sustentabilidade na [reunião].",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os detalhes do evento na última semana.",
+      "sentence": "Nós {blank} os detalhes do [evento] na última semana.",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a importância da colaboração recentemente.",
+      "sentence": "Vocês {blank} a importância da [colaboração] recentemente.",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} sobre o novo projeto com a equipe.",
+      "sentence": "Eu {blank} sobre o novo projeto com a [equipe].",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} frequentemente com o gerente sobre as metas.",
+      "sentence": "Ela {blank} [frequentemente] com o gerente sobre as metas.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as prioridades na reunião de hoje.",
+      "sentence": "Nós {blank} as prioridades na [reunião] de hoje.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as ideias que propus no encontro.",
+      "sentence": "Você {blank} as [ideias|ideia] que propus no [encontro].",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a situação política atual com frequência.",
+      "sentence": "Eles {blank} a [situação] política atual com frequência.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carla e João {blank} sobre as férias recentemente.",
+      "sentence": "Carla e João {blank} sobre as [férias] todo ano.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} o relatório na próxima semana.",
+      "sentence": "Eu e você {blank} o [relatório] na próxima semana.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} a melhor estratégia com os colegas.",
+      "sentence": "Ela {blank} a melhor [estratégia] com os [colegas|colega].",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a nova política da empresa amanhã.",
+      "sentence": "Nós {blank} a nova política da [empresa] amanhã.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o problema técnico que enfrentaram.",
+      "sentence": "Vocês {blank} o [problema] técnico que enfrentaram.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} sobre o projeto na próxima reunião.",
+      "sentence": "Nós {blank} sobre o projeto na próxima [reunião].",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} os detalhes do evento amanhã.",
+      "sentence": "Ela {blank} os detalhes do [evento] amanhã.",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as opções disponíveis no próximo mês.",
+      "sentence": "Vocês {blank} as [opções|opção] disponíveis no próximo mês.",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} as metas do time na sexta-feira.",
+      "sentence": "Eu {blank} as metas do [time] na sexta-feira.",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João e Maria {blank} as estratégias para o projeto.",
+      "sentence": "João e Maria {blank} as estratégias para o [projeto].",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a situação com seu supervisor amanhã.",
+      "sentence": "Você {blank} a [situação] com seu supervisor amanhã.",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a proposta com o cliente na próxima semana.",
+      "sentence": "Nós {blank} a [proposta] com o [cliente] na próxima semana.",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} as implicações da mudança de plano.",
+      "sentence": "Ana {blank} as implicações da [mudança] de [plano].",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} as ideias na próxima chamada.",
+      "sentence": "Você e eu {blank} as [ideias|ideia] na próxima chamada.",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} o orçamento durante a conferência.",
+      "sentence": "Eles {blank} o orçamento durante a [conferência].",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [

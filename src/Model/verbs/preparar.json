@@ -2,7 +2,7 @@
   "verb": "preparar",
   "problems": [
     {
-      "sentence": "Eu {blank} tudo para a festa de aniversário.",
+      "sentence": "Eu {blank} tudo para a festa de [aniversário].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um ótimo jantar para os amigos.",
+      "sentence": "Ela {blank} um ótimo [jantar] para os amigos.",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as malas para a viagem de férias.",
+      "sentence": "Nós {blank} as malas para a viagem de [férias].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Carlos e Ana {blank} a apresentação para a reunião.",
+      "sentence": "Carlos e Ana {blank} a [apresentação] para a reunião.",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} o relatório final antes do prazo.",
+      "sentence": "Você {blank} o [relatório] final antes do [prazo].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} várias receitas novas para o almoço.",
+      "sentence": "Nós {blank} várias [receitas|receita] novas para o [almoço].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} o discurso para a cerimônia.",
+      "sentence": "Ele {blank} o [discurso] para a [cerimônia].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} tudo muito bem para o evento.",
+      "sentence": "Maria {blank} tudo muito bem para o [evento].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} uma surpresa incrível para o professor.",
+      "sentence": "Vocês {blank} uma [surpresa] incrível para o [professor].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} as informações necessárias para a pesquisa.",
+      "sentence": "Eu e você {blank} as [informações|informação] necessárias para a [pesquisa].",
       "verb": "preparar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} o relatório para a reunião amanhã.",
+      "sentence": "Eu {blank} o [relatório] para a reunião amanhã.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} o evento para o próximo mês.",
+      "sentence": "Vocês {blank} o [evento] para o próximo mês.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} o jantar especial para o aniversário.",
+      "sentence": "Ela {blank} o [jantar] [especial] para o aniversário.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as apresentações para a conferência.",
+      "sentence": "Nós {blank} as apresentações para a [conferência].",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} os materiais antes da aula.",
+      "sentence": "Eles {blank} os materiais antes da [aula].",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a festa surpresa para o amigo.",
+      "sentence": "Você {blank} a festa [surpresa] para o amigo.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} a apresentação para o trabalho.",
+      "sentence": "João {blank} a [apresentação] para o trabalho.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o terreno para o novo projeto.",
+      "sentence": "Nós {blank} o terreno para o novo [projeto].",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} o almoço para os convidados.",
+      "sentence": "Você e eu {blank} o [almoço] para os convidados.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Elas {blank} os documentos para a reunião de amanhã.",
+      "sentence": "Elas {blank} os [documentos|documento] para a reunião de amanhã.",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o jantar para nós esta noite.",
+      "sentence": "Eu {blank} o [jantar] para nós esta [noite].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um relatório para a reunião semanal.",
+      "sentence": "Ela {blank} um [relatório] para a reunião semanal.",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um evento especial para o aniversário dele.",
+      "sentence": "Nós {blank} um evento [especial] para o [aniversário] dele.",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a apresentação para o projeto de amanhã.",
+      "sentence": "Vocês {blank} a [apresentação] para o projeto de amanhã.",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} os alunos para o teste final.",
+      "sentence": "Você {blank} os [alunos|aluno] para o [teste] final.",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as malas para a viagem.",
+      "sentence": "Eles {blank} as malas para a [viagem].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o café todas as manhãs.",
+      "sentence": "João {blank} o [café] todas as [manhãs|manhã].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Carlos {blank} tudo para o casamento.",
+      "sentence": "Maria e Carlos {blank} tudo para o [casamento].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} a equipe para o torneio.",
+      "sentence": "Eu e você {blank} a [equipe] para o [torneio].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A professora {blank} os alunos para a competição.",
+      "sentence": "A professora {blank} os [alunos|aluno] para a [competição].",
       "verb": "preparar",
       "tense": "presente",
       "answers": [

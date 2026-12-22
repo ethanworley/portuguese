@@ -2,7 +2,7 @@
   "verb": "revisar",
   "problems": [
     {
-      "sentence": "Eu {blank} o relatório antes da reunião.",
+      "sentence": "Eu {blank} o [relatório] antes da reunião.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os textos para o trabalho escolar.",
+      "sentence": "Ela {blank} os textos para o [trabalho] escolar.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as anotações da aula anterior.",
+      "sentence": "Nós {blank} as anotações da [aula] anterior.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sua apresentação antes de apresentá-la.",
+      "sentence": "Você {blank} sua [apresentação] antes de apresentá-la.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o contrato com atenção.",
+      "sentence": "Eles {blank} o [contrato] com atenção.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o material para a prova.",
+      "sentence": "Maria {blank} o material para a [prova].",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} os planos para o evento.",
+      "sentence": "João e eu {blank} os [planos|plano] para o evento.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as regras do jogo corretamente.",
+      "sentence": "Vocês {blank} as regras do [jogo] corretamente.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A professora {blank} as redações dos alunos.",
+      "sentence": "A professora {blank} as redações dos [alunos|aluno].",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o projeto antes de entregá-lo.",
+      "sentence": "Eles {blank} o [projeto] antes de entregá-lo.",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a apresentação antes da reunião.",
+      "sentence": "Eu {blank} a [apresentação] antes da reunião.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} os relatórios na próxima semana.",
+      "sentence": "Você {blank} os [relatórios|relatório] na próxima semana.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} o trabalho que fez para a escola.",
+      "sentence": "Ela {blank} o trabalho que fez para a [escola].",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as notas antes da prova.",
+      "sentence": "Nós {blank} as notas antes da [prova].",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} os documentos juntos amanhã.",
+      "sentence": "Você e eu {blank} os [documentos|documento] juntos amanhã.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} o projeto na próxima sexta-feira.",
+      "sentence": "Eles {blank} o [projeto] na próxima sexta-feira.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} o texto que escreveu para o concurso.",
+      "sentence": "A Maria {blank} o texto que escreveu para o [concurso].",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} o plano antes de apresentar.",
+      "sentence": "Vocês {blank} o [plano] antes de apresentar.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O João {blank} as regras do jogo antes de jogar.",
+      "sentence": "O João {blank} as regras do [jogo] antes de jogar.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e o Pedro {blank} as mudanças no documento na próxima versão.",
+      "sentence": "Eu e o Pedro {blank} as [mudanças|mudança] no [documento] na próxima versão.",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} os relatórios toda semana.",
+      "sentence": "Eu {blank} os [relatórios|relatório] toda semana.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os artigos antes de enviar.",
+      "sentence": "Ela {blank} os [artigos|artigo] antes de enviar.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} os planos de marketing neste mês.",
+      "sentence": "Você {blank} os [planos|plano] de marketing neste mês.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o projeto durante a reunião.",
+      "sentence": "Nós {blank} o projeto durante a [reunião].",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} o conteúdo do site frequentemente.",
+      "sentence": "Eles {blank} o conteúdo do site [frequentemente].",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} as propostas antes de decidir.",
+      "sentence": "Você e eu {blank} as [propostas|proposta] antes de [decidir].",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} os documentos antes da apresentação.",
+      "sentence": "Maria {blank} os [documentos|documento] antes da apresentação.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} as instruções detalhadamente.",
+      "sentence": "João {blank} as [instruções|instrução] detalhadamente.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os professores {blank} as avaliações regularmente.",
+      "sentence": "Os [professores|professor] {blank} as [avaliações|avaliação] regularmente.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} o material para a aula de amanhã.",
+      "sentence": "Vocês {blank} o material para a [aula] de amanhã.",
       "verb": "revisar",
       "tense": "presente",
       "answers": [

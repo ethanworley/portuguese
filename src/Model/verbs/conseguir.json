@@ -2,7 +2,7 @@
   "verb": "conseguir",
   "problems": [
     {
-      "sentence": "Eu {blank} uma promoção incrível no próximo mês.",
+      "sentence": "Eu {blank} uma promoção incrível no próximo [mês].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um novo emprego logo mais.",
+      "sentence": "Ela {blank} um novo [emprego] logo mais.",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} terminar o projeto até sexta-feira.",
+      "sentence": "Nós {blank} terminar o [projeto] até sexta-feira.",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} resolver esse problema rapidamente.",
+      "sentence": "Você {blank} [resolver] esse [problema] rapidamente.",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} encontrar uma solução para a disputa.",
+      "sentence": "Eles {blank} encontrar uma [solução] para a [disputa].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} realizar a tarefa antes do prazo.",
+      "sentence": "João {blank} realizar a [tarefa] antes do [prazo].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} alcançar nossos objetivos no próximo ano.",
+      "sentence": "Nós {blank} alcançar nossos [objetivos|objetivo] no próximo ano.",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} superar essa dificuldade juntos.",
+      "sentence": "Vocês {blank} superar essa [dificuldade] juntos.",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} atingir suas metas este ano.",
+      "sentence": "A Maria {blank} atingir suas metas este [ano].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} tirar boas notas no exame.",
+      "sentence": "Eu e você {blank} tirar boas notas no [exame].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} sempre concluir meus projetos a tempo.",
+      "sentence": "Eu {blank} sempre concluir meus [projetos|projeto] a tempo.",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} obter ajuda dos professores.",
+      "sentence": "Ela {blank} obter ajuda dos [professores|professor].",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} resolver a situação juntos.",
+      "sentence": "Nós {blank} [resolver] a [situação] juntos.",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} alcançar seus objetivos este ano.",
+      "sentence": "Vocês {blank} alcançar seus [objetivos|objetivo] este ano.",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} superar todos os desafios.",
+      "sentence": "Carlos {blank} superar todos os [desafios|desafio].",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} concluir o trabalho com sucesso.",
+      "sentence": "Ana e eu {blank} concluir o [trabalho] com sucesso.",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} praticar o idioma todos os dias.",
+      "sentence": "Você {blank} praticar o idioma todos os [dias|dia].",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} manter o foco nos estudos.",
+      "sentence": "Eles {blank} manter o foco nos [estudos|estudo].",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Juliana {blank} fazer todos os exercícios de casa.",
+      "sentence": "Juliana {blank} fazer todos os [exercícios|exercício] de casa.",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} participar da conferência anual.",
+      "sentence": "Nós {blank} participar da [conferência] anual.",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} resolver o problema rapidamente.",
+      "sentence": "Eu {blank} [resolver] o [problema] rapidamente.",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} terminar o relatório antes do prazo.",
+      "sentence": "Ela {blank} terminar o [relatório] antes do [prazo].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} chegar a tempo ao evento.",
+      "sentence": "Nós {blank} chegar a tempo ao [evento].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} encontrar o caminho certo para o restaurante.",
+      "sentence": "Você {blank} encontrar o caminho [certo] para o [restaurante].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} comprar os ingressos para o show.",
+      "sentence": "João {blank} comprar os ingressos para o [show].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} organizar todo o material para a apresentação.",
+      "sentence": "Elas {blank} organizar todo o material para a [apresentação].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} aprender os novos conceitos rapidamente.",
+      "sentence": "Nós {blank} aprender os novos [conceitos|conceito] rapidamente.",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} convencer os diretores a investir no projeto.",
+      "sentence": "Vocês {blank} convencer os diretores a investir no [projeto].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} compartilhar ideias durante a reunião.",
+      "sentence": "Ela e eu {blank} compartilhar [ideias|ideia] durante a reunião.",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "O time {blank} vencer o campeonato este ano.",
+      "sentence": "O [time] {blank} vencer o campeonato este ano.",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [

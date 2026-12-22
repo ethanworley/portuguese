@@ -2,7 +2,7 @@
   "verb": "começar",
   "problems": [
     {
-      "sentence": "Eu {blank} o projeto na semana passada.",
+      "sentence": "Eu {blank} o [projeto] na semana passada.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a aula mais cedo ontem.",
+      "sentence": "Ela {blank} a [aula] mais cedo ontem.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a reunião às 10 horas.",
+      "sentence": "Nós {blank} a [reunião] às 10 horas.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a leitura do livro na terça.",
+      "sentence": "Você {blank} a leitura do [livro] na terça.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a festa sem avisar ninguém.",
+      "sentence": "Eles {blank} a [festa] sem avisar ninguém.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o curso de francês recentemente.",
+      "sentence": "Maria {blank} o [curso] de francês recentemente.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a atividade logo após o almoço.",
+      "sentence": "Nós {blank} a atividade logo após o [almoço].",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} a prática de esportes juntos.",
+      "sentence": "Você e eu {blank} a [prática] de [esportes|esporte] juntos.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Pedro {blank} a escrever seu livro há um mês.",
+      "sentence": "Pedro {blank} a escrever seu [livro] há um mês.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As aulas {blank} com uma dinâmica interessante.",
+      "sentence": "As [aulas|aula] {blank} com uma dinâmica interessante.",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} um novo projeto no próximo mês.",
+      "sentence": "Eu {blank} um novo projeto no próximo [mês].",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a apresentação na semana que vem.",
+      "sentence": "Ela {blank} a [apresentação] na semana que vem.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a reunião às 10 horas amanhã.",
+      "sentence": "Nós {blank} a [reunião] às 10 horas amanhã.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a leitura do livro na sexta-feira.",
+      "sentence": "Vocês {blank} a leitura do [livro] na sexta-feira.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu amigo {blank} um curso de inglês em breve.",
+      "sentence": "Meu amigo {blank} um [curso] de inglês em breve.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} a nova dieta na próxima semana.",
+      "sentence": "Eu e você {blank} a nova dieta na próxima [semana].",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os alunos {blank} a trabalhar no projeto na próxima aula.",
+      "sentence": "Os [alunos|aluno] {blank} a trabalhar no projeto na próxima aula.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A professora {blank} a explicar o novo tema amanhã.",
+      "sentence": "A professora {blank} a explicar o novo [tema] amanhã.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a preparar a festa no próximo fim de semana.",
+      "sentence": "Nós {blank} a preparar a [festa] no próximo fim de semana.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a praticar para o campeonato na próxima semana.",
+      "sentence": "Eles {blank} a praticar para o campeonato na próxima [semana].",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a minha nova rotina hoje.",
+      "sentence": "Eu {blank} a minha nova [rotina] hoje.",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o projeto assim que tiver tempo.",
+      "sentence": "Ela {blank} o [projeto] assim que tiver tempo.",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a estudar para as provas na próxima semana.",
+      "sentence": "Nós {blank} a [estudar] para as [provas|prova] na próxima semana.",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a entender melhor a matéria agora?",
+      "sentence": "Você {blank} a entender melhor a [matéria] agora?",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Carlos {blank} a trabalhar em um novo projeto hoje.",
+      "sentence": "Carlos {blank} a trabalhar em um novo [projeto] hoje.",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} a planejar a viagem para o próximo mês.",
+      "sentence": "Elas {blank} a planejar a [viagem] para o próximo mês.",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João e Pedro {blank} o treinamento na próxima segunda-feira.",
+      "sentence": "João e Pedro {blank} o [treinamento] na próxima segunda-feira.",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} a reunir informações sobre o projeto.",
+      "sentence": "Vocês {blank} a reunir [informações|informação] sobre o projeto.",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A professora {blank} a explicar a nova matéria agora.",
+      "sentence": "A professora {blank} a explicar a nova [matéria] agora.",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a cuidar do jardim neste fim de semana.",
+      "sentence": "Nós {blank} a cuidar do [jardim] neste fim de semana.",
       "verb": "começar",
       "tense": "presente",
       "answers": [

@@ -2,7 +2,7 @@
   "verb": "viver",
   "problems": [
     {
-      "sentence": "Eu {blank} numa cidade linda.",
+      "sentence": "Eu {blank} numa [cidade] linda.",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} com a família no novo apartamento.",
+      "sentence": "Ela {blank} com a [família] no novo [apartamento].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} felizes com as nossas conquistas.",
+      "sentence": "Nós {blank} [felizes|feliz] com as nossas conquistas.",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito bem aqui.",
+      "sentence": "Você {blank} muito bem [aqui].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a vida do jeito que desejam.",
+      "sentence": "Eles {blank} a vida do [jeito] que desejam.",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e João {blank} em harmonia.",
+      "sentence": "Maria e João {blank} em [harmonia].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} muitas aventuras juntos.",
+      "sentence": "Nós {blank} muitas [aventuras|aventura] juntos.",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} bem perto do trabalho.",
+      "sentence": "Você {blank} bem perto do [trabalho].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e você {blank} momentos incríveis.",
+      "sentence": "Ela e você {blank} [momentos|momento] [incríveis|incrível].",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} em outro país agora.",
+      "sentence": "Meu irmão {blank} em outro [país] agora.",
       "verb": "viver",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} em São Paulo por cinco anos.",
+      "sentence": "Eu {blank} em São Paulo por cinco [anos|ano].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} uma experiência incrível na viagem.",
+      "sentence": "Ela {blank} uma experiência incrível na [viagem].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} momentos inesquecíveis juntos.",
+      "sentence": "Nós {blank} momentos [inesquecíveis|inesquecível] juntos.",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} tantas aventuras na sua infância.",
+      "sentence": "Você {blank} tantas [aventuras|aventura] na sua [infância].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} na Europa durante um semestre.",
+      "sentence": "Eles {blank} na [Europa] durante um [semestre].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ricardo {blank} na praia todo o verão.",
+      "sentence": "Ricardo {blank} na [praia] todo o [verão].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} a mesma situação durante a festa.",
+      "sentence": "Maria e eu {blank} a mesma [situação] durante a festa.",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} muitas emoções em seus treinos.",
+      "sentence": "Vocês {blank} muitas emoções em seus [treinos|treino].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} suas férias mais legais este ano.",
+      "sentence": "Ana {blank} suas [férias] mais legais este ano.",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} momentos de alegria e tristeza.",
+      "sentence": "Nós {blank} momentos de [alegria] e [tristeza].",
       "verb": "viver",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} em Paris durante o próximo verão.",
+      "sentence": "Eu {blank} em Paris durante o próximo [verão].",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} novas experiências na Austrália.",
+      "sentence": "Ela {blank} novas [experiências|experiência] na Austrália.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} momentos inesquecíveis na viagem.",
+      "sentence": "Nós {blank} momentos inesquecíveis na [viagem].",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} uma nova fase de suas vidas.",
+      "sentence": "Vocês {blank} uma nova [fase] de suas vidas.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} uma nova aventura em breve.",
+      "sentence": "João {blank} uma nova [aventura] em breve.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma experiência cultural única.",
+      "sentence": "Maria e eu {blank} uma [experiência] cultural única.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} um ano incrível juntos.",
+      "sentence": "Vocês {blank} um [ano] incrível juntos.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} a vida plena de fé e amor.",
+      "sentence": "Carlos {blank} uma vida plena de [fé] e amor.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma reforma extraordinária na casa.",
+      "sentence": "Nós {blank} em uma casa nova no próximo [ano].",
       "verb": "viver",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um futuro brilhante pela frente.",
+      "sentence": "Você {blank} um [futuro] [brilhante] pela frente.",
       "verb": "viver",
       "tense": "futuro",
       "answers": [

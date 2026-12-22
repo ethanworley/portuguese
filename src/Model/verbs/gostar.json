@@ -2,7 +2,7 @@
   "verb": "gostar",
   "problems": [
     {
-      "sentence": "Eu {blank} a nova música do artista.",
+      "sentence": "Eu {blank} da nova [música] do artista.",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Nós {blank} da festa de aniversário dela.",
+      "sentence": "Nós {blank} da festa de [aniversário] dela.",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} do filme que está no cinema.",
+      "sentence": "Vocês {blank} do [filme] que está no [cinema].",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Elas {blank} do novo restaurante na cidade.",
+      "sentence": "Elas {blank} do novo [restaurante] na [cidade].",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} do jogo que lançaram ontem.",
+      "sentence": "Ele {blank} do [jogo] que lançaram ontem.",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} das novidades do mês passado.",
+      "sentence": "Ana e eu {blank} das novidades do próximo [mês].",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} da coleção de livros dela.",
+      "sentence": "Você {blank} da coleção de [livros|livro] dela.",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Luís {blank} do passeio que fizemos.",
+      "sentence": "Maria e Luís {blank} do [passeio] que planejamos.",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} da nova exposição no museu.",
+      "sentence": "Nós {blank} da nova [exposição] no [museu].",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} das músicas que tocaram no show.",
+      "sentence": "Você e eu {blank} das [músicas|música] que vão tocar no [show].",
       "verb": "gostar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} muito de arte moderna.",
+      "sentence": "Eu {blank} muito de [arte moderna].",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} de assistir filmes de comédia.",
+      "sentence": "Ela {blank} de assistir [filmes|filme] de comédia.",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} de viajar nas férias.",
+      "sentence": "Nós {blank} de viajar nas [férias].",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} de ler livros de ficção científica.",
+      "sentence": "Você {blank} de ler [livros|livro] de ficção científica.",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} de jogar futebol aos sábados.",
+      "sentence": "Eles {blank} de jogar [futebol] aos sábados.",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} de cozinhar juntas.",
+      "sentence": "Maria e eu {blank} de [cozinhar] juntas.",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Carlos {blank} muito de estudar matemática.",
+      "sentence": "Carlos {blank} muito de [estudar] matemática.",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} de ir ao parque no domingo.",
+      "sentence": "Vocês {blank} de ir ao [parque] no domingo.",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} de tocar guitarra à noite.",
+      "sentence": "Ele {blank} de tocar guitarra à [noite].",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} de passar tempo em família.",
+      "sentence": "Nós {blank} de passar tempo em [família].",
       "verb": "gostar",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} do novo filme que assistimos ontem.",
+      "sentence": "Eu {blank} do novo [filme] que assistimos ontem.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} da apresentação da equipe.",
+      "sentence": "Você {blank} da apresentação da [equipe].",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} da festa de aniversário do Carlos.",
+      "sentence": "Ela {blank} da festa de [aniversário] do Carlos.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} muito da viagem para o Rio de Janeiro.",
+      "sentence": "Nós {blank} muito da [viagem] para o Rio de Janeiro.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} daquele restaurante novo.",
+      "sentence": "Eles {blank} daquele [restaurante] novo.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} da música que tocou.",
+      "sentence": "Você e eu {blank} da [música] que tocou.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A Ana {blank} da nova coleção de roupas.",
+      "sentence": "A Ana {blank} da nova coleção de [roupas|roupa].",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "O João {blank} do livro que leu na semana passada.",
+      "sentence": "O João {blank} do [livro] que leu na semana passada.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós dois {blank} da ideia que você trouxe.",
+      "sentence": "Nós dois {blank} da [ideia] que você trouxe.",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} muito das atividades do final de semana.",
+      "sentence": "Vocês {blank} muito das atividades do final de [semana].",
       "verb": "gostar",
       "tense": "pretérito perfeito",
       "answers": [

@@ -2,7 +2,7 @@
   "verb": "acordar",
   "problems": [
     {
-      "sentence": "Eu {blank} cedo todos os dias.",
+      "sentence": "Eu {blank} cedo todos os [dias|dia].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ele {blank} às seis horas da manhã.",
+      "sentence": "Ele {blank} às seis horas da [manhã].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} com uma boa disposição.",
+      "sentence": "Você {blank} com uma boa [disposição].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} felizes no fim de semana.",
+      "sentence": "Nós {blank} [felizes|feliz] no fim de semana.",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} sempre bem disposta.",
+      "sentence": "Ela {blank} sempre bem [disposta|disposto].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} animada para a festa.",
+      "sentence": "Maria {blank} animada para a [festa].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os meninos {blank} tarde aos sábados.",
+      "sentence": "Os meninos {blank} tarde aos [sábados|sábado].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} prontos para o dia.",
+      "sentence": "Vocês {blank} prontos para o [dia].",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "As crianças {blank} com muito barulho.",
+      "sentence": "As [crianças|criança] {blank} com muito barulho.",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} cansado hoje.",
+      "sentence": "Meu irmão {blank} [cansado] todos os dias.",
       "verb": "acordar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} cedo para o trabalho na segunda-feira.",
+      "sentence": "Eu {blank} cedo para o [trabalho] na segunda-feira.",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} feliz ao ouvir a notícia.",
+      "sentence": "Ela {blank} [feliz] ao ouvir a [notícia].",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} à mesma hora que sempre.",
+      "sentence": "Nós {blank} na mesma [hora] de sempre.",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} antes das 7 horas ontem.",
+      "sentence": "Você {blank} antes das 7 horas [ontem].",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ele {blank} e já começou a trabalhar.",
+      "sentence": "Ele {blank} e já [começou|começar] a [trabalhar].",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As crianças {blank} animadas para a escola.",
+      "sentence": "As [crianças|criança] {blank} animadas para a escola.",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} antes do amanhecer.",
+      "sentence": "Maria e eu {blank} antes do [amanhecer].",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} tarde no sábado passado.",
+      "sentence": "Vocês {blank} tarde no [sábado] passado.",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} um pouco assustado esta manhã.",
+      "sentence": "Pedro {blank} um pouco assustado esta [manhã].",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} com muita energia hoje.",
+      "sentence": "Ela {blank} com muita [energia] hoje.",
       "verb": "acordar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} cedo amanhã.",
+      "sentence": "Eu {blank} cedo [amanhã].",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} para a escola na semana que vem.",
+      "sentence": "Ela {blank} para a [escola] na semana que vem.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} às 7 horas no sábado.",
+      "sentence": "Nós {blank} às 7 horas no [sábado].",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} preparados para o treino na quarta-feira.",
+      "sentence": "Vocês {blank} preparados para o [treino] na quarta-feira.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} mais cedo para o trabalho amanhã.",
+      "sentence": "João {blank} mais cedo para o [trabalho] amanhã.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} para a festa no próximo fim de semana.",
+      "sentence": "Maria e eu {blank} para a [festa] no próximo fim de semana.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} no hotel nesta noite.",
+      "sentence": "Você {blank} no [hotel] amanhã de [manhã].",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} depois que a luz do sol nascer.",
+      "sentence": "Eles {blank} depois que a [luz] do sol nascer.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} pronto para o exame na próxima semana.",
+      "sentence": "Pedro {blank} pronto para o [exame] na próxima semana.",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e você {blank} a tempo para o evento.",
+      "sentence": "Ana e você {blank} a tempo para o [evento].",
       "verb": "acordar",
       "tense": "futuro",
       "answers": [

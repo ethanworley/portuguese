@@ -2,7 +2,7 @@
   "verb": "voltar",
   "problems": [
     {
-      "sentence": "Eu {blank} para casa todos os dias às 18h.",
+      "sentence": "Eu {blank} para casa todos os [dias|dia] às 18h.",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} do trabalho de ônibus.",
+      "sentence": "Ela {blank} do trabalho de [ônibus].",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} da escola juntos.",
+      "sentence": "Nós {blank} da [escola] juntos.",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} para o Brasil no próximo mês.",
+      "sentence": "Eles {blank} para o [Brasil] no próximo mês.",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} para a faculdade após o almoço.",
+      "sentence": "Pedro {blank} para a [faculdade] após o [almoço].",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} para casa de carro?",
+      "sentence": "Você {blank} para casa de [carro]?",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} para o escritório após a reunião.",
+      "sentence": "Maria e João {blank} para o [escritório] após a reunião.",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} para a academia depois do trabalho.",
+      "sentence": "Eu e você {blank} para a [academia] depois do trabalho.",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} da escola às 15h.",
+      "sentence": "As [crianças|criança] {blank} da escola às 15h.",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} para o hotel todas as noites?",
+      "sentence": "Vocês {blank} para o [hotel] todas as [noites|noite]?",
       "verb": "voltar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} para casa ontem à noite.",
+      "sentence": "Eu {blank} para casa ontem à [noite].",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} do trabalho mais cedo.",
+      "sentence": "Ela {blank} do [trabalho] mais cedo.",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} da viagem na semana passada.",
+      "sentence": "Nós {blank} da [viagem] na semana passada.",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} para o Brasil no mês passado.",
+      "sentence": "Eles {blank} para o [Brasil] no mês passado.",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} para a faculdade após as férias.",
+      "sentence": "Pedro {blank} para a [faculdade] após as férias.",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} para casa de carro ontem?",
+      "sentence": "Você {blank} para casa de [carro] ontem?",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} para o escritório após a conferência.",
+      "sentence": "Maria e João {blank} para o [escritório] após a [conferência].",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} para a academia depois do trabalho.",
+      "sentence": "Eu e você {blank} para a [academia] depois do trabalho.",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} da escola às 15h ontem.",
+      "sentence": "As [crianças|criança] {blank} da escola às 15h ontem.",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} para o hotel após o passeio?",
+      "sentence": "Vocês {blank} para o [hotel] após o [passeio]?",
       "verb": "voltar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} para casa mais tarde.",
+      "sentence": "Eu {blank} para [casa] mais tarde.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} do trabalho às 18h.",
+      "sentence": "Ela {blank} do [trabalho] às 18h.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} da viagem no próximo mês.",
+      "sentence": "Nós {blank} da [viagem] no próximo mês.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} para o Brasil em breve.",
+      "sentence": "Eles {blank} para o [Brasil] em breve.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} para a faculdade após as férias.",
+      "sentence": "Pedro {blank} para a [faculdade] após as férias.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} para casa de carro amanhã?",
+      "sentence": "Você {blank} para casa de [carro] amanhã?",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} para o escritório após o almoço.",
+      "sentence": "Maria e João {blank} para o [escritório] após o [almoço].",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} para a academia depois do trabalho.",
+      "sentence": "Eu e você {blank} para a [academia] depois do trabalho.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} da escola às 15h amanhã.",
+      "sentence": "As [crianças|criança] {blank} da escola às 15h amanhã.",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} para o hotel após o passeio?",
+      "sentence": "Vocês {blank} para o [hotel] após o [passeio]?",
       "verb": "voltar",
       "tense": "futuro",
       "answers": [

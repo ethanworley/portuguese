@@ -2,7 +2,7 @@
   "verb": "arrumar",
   "problems": [
     {
-      "sentence": "Eu {blank} todos os brinquedos antes da festa.",
+      "sentence": "Eu {blank} todos os brinquedos antes da [festa].",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a sala para receber os convidados.",
+      "sentence": "Ela {blank} a [sala] para receber os [convidados|convidado].",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os arquivos na próxima reunião.",
+      "sentence": "Nós {blank} os arquivos na próxima [reunião].",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as malas antes de viajar.",
+      "sentence": "Vocês {blank} as [malas|mala] antes de viajar.",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} seu quarto no próximo sábado.",
+      "sentence": "João {blank} seu quarto no próximo [sábado].",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} tudo para a apresentação.",
+      "sentence": "Maria e eu {blank} tudo para a [apresentação].",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} os livros na biblioteca.",
+      "sentence": "Eles {blank} os [livros|livro] na [biblioteca].",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a cozinha antes de cozinhar.",
+      "sentence": "Você {blank} a [cozinha] antes de cozinhar.",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana {blank} os documentos para a reunião amanhã.",
+      "sentence": "Ana {blank} os [documentos|documento] para a reunião amanhã.",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as cadeiras para o evento.",
+      "sentence": "Nós {blank} as cadeiras para o [evento].",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} meu quarto toda semana.",
+      "sentence": "Eu {blank} meu quarto toda [semana].",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a casa antes da festa.",
+      "sentence": "Ela {blank} a [casa] antes da festa.",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as coisas para a viagem.",
+      "sentence": "Nós {blank} as coisas para a [viagem].",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} seu carro de vez em quando.",
+      "sentence": "Você {blank} seu [carro] de vez em quando.",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} os documentos para a reunião.",
+      "sentence": "Eles {blank} os [documentos|documento] para a reunião.",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Ana {blank} a mochila antes de ir para a escola.",
+      "sentence": "A Ana {blank} a mochila antes de ir para a [escola].",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} o escritório juntos.",
+      "sentence": "João e eu {blank} o [escritório] juntos.",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o espaço para o evento amanhã.",
+      "sentence": "Vocês {blank} o espaço para o [evento] amanhã.",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} seu quarto sempre que pode.",
+      "sentence": "Meu irmão {blank} seu [quarto] sempre que pode.",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a área de lazer para os convidados.",
+      "sentence": "Você {blank} a [área de lazer] para os [convidados|convidado].",
       "verb": "arrumar",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} meu quarto antes da visita.",
+      "sentence": "Eu {blank} meu quarto antes da [visita].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as coisas para a viagem.",
+      "sentence": "Ela {blank} as coisas para a [viagem].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a casa para a festa.",
+      "sentence": "Nós {blank} a [casa] para a festa.",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os livros na estante.",
+      "sentence": "Você {blank} os [livros|livro] na estante.",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} os detalhes do evento.",
+      "sentence": "Eles {blank} os detalhes do [evento].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} o carro antes da viagem.",
+      "sentence": "Carlos {blank} o [carro] antes da viagem.",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} tudo para a apresentação.",
+      "sentence": "Ana e eu {blank} tudo para a [apresentação].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} os materiais para o projeto.",
+      "sentence": "Vocês {blank} os materiais para o [projeto].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} seu armário no fim de semana.",
+      "sentence": "Ela {blank} seu armário no fim de [semana].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Meu irmão {blank} a garagem ontem.",
+      "sentence": "Meu irmão {blank} a garagem [ontem].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [

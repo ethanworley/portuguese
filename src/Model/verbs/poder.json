@@ -2,7 +2,7 @@
   "verb": "poder",
   "problems": [
     {
-      "sentence": "Eu {blank} ajudar com o projeto amanhã.",
+      "sentence": "Eu {blank} [ajudar] com o projeto amanhã.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} concluir a tarefa até sexta-feira.",
+      "sentence": "Você {blank} concluir a [tarefa] até sexta-feira.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} participar da reunião na próxima semana.",
+      "sentence": "Ela {blank} participar da [reunião] na próxima semana.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ir ao cinema no sábado.",
+      "sentence": "Nós {blank} ir ao [cinema] no sábado.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} apresentar as ideias no próximo encontro.",
+      "sentence": "Vocês {blank} apresentar as [ideias|ideia] no próximo [encontro].",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} resolver o problema até o final do dia.",
+      "sentence": "João {blank} [resolver] o [problema] até o final do dia.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} visitar a exposição na próxima semana.",
+      "sentence": "Maria e eu {blank} visitar a [exposição] na próxima semana.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} viajar nas férias de julho.",
+      "sentence": "Eles {blank} viajar nas [férias] de julho.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} encontrar uma solução para isso.",
+      "sentence": "Você e eu {blank} encontrar uma [solução] para isso.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} ajudar na organização do evento.",
+      "sentence": "Ana {blank} [ajudar] na organização do evento.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} ir à festa hoje à noite.",
+      "sentence": "Eu {blank} ir à festa hoje à [noite].",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} terminar o trabalho a tempo.",
+      "sentence": "Ela {blank} terminar o [trabalho] a tempo.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ajudar com a mudança amanhã.",
+      "sentence": "Nós {blank} [ajudar] com a [mudança] amanhã.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} fazer as compras hoje?",
+      "sentence": "Você {blank} fazer as [compras|compra] hoje?",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro e Maria {blank} assistir ao filme juntos.",
+      "sentence": "Pedro e Maria {blank} assistir ao [filme] juntos.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} ir à praia no sábado.",
+      "sentence": "Eu e você {blank} ir à [praia] no sábado.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} falar três idiomas.",
+      "sentence": "Ela {blank} falar três [idiomas|idioma].",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} jogar futebol amanhã.",
+      "sentence": "Eles {blank} jogar [futebol] amanhã.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Lucas {blank} resolver o problema sozinho.",
+      "sentence": "Lucas {blank} [resolver] o [problema] sozinho.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} encontrar um lugar melhor para trabalhar.",
+      "sentence": "Nós {blank} encontrar um [lugar] melhor para trabalhar.",
       "verb": "poder",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} ajudar meus amigos com o projeto.",
+      "sentence": "Eu {blank} [ajudar] meus amigos com o projeto.",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} resolver o problema sozinha.",
+      "sentence": "Ela {blank} [resolver] o [problema] sozinha.",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ir ao cinema ontem à noite.",
+      "sentence": "Nós {blank} ir ao [cinema] ontem à [noite].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} participar da reunião.",
+      "sentence": "Você {blank} participar da [reunião].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} finalizar o projeto a tempo.",
+      "sentence": "Eles {blank} finalizar o [projeto] a tempo.",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} encontrar o caminho certo.",
+      "sentence": "Maria {blank} encontrar o caminho [certo].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} comprar ingressos para o show.",
+      "sentence": "João {blank} comprar ingressos para o [show].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} visitar nossa avó no fim de semana passado.",
+      "sentence": "Nós {blank} visitar nossa avó no fim de [semana] passado.",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} assistir ao filme juntos.",
+      "sentence": "Você e eu {blank} assistir ao [filme] juntos.",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As meninas {blank} completar a tarefa antes do prazo.",
+      "sentence": "As meninas {blank} completar a [tarefa] antes do [prazo].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [

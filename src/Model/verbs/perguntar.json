@@ -2,7 +2,7 @@
   "verb": "perguntar",
   "problems": [
     {
-      "sentence": "Eu {blank} ao professor sobre a prova amanhã.",
+      "sentence": "Eu {blank} ao [professor] sobre a [prova] amanhã.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} sobre a viagem na próxima reunião.",
+      "sentence": "Você {blank} sobre a [viagem] na próxima reunião.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} se ele já chegou ao evento.",
+      "sentence": "Nós {blank} se ele já [chegou] ao evento.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} ao amigo sobre o filme no próximo fim de semana.",
+      "sentence": "Ela {blank} ao amigo sobre o [filme] no próximo fim de semana.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} sobre o novo projeto na próxima semana.",
+      "sentence": "Eles {blank} sobre o novo [projeto] na próxima semana.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} ao líder do grupo sobre a mudança de planos.",
+      "sentence": "Você e eu {blank} ao líder do [grupo] sobre a [mudança] de planos.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} à diretora sobre as novas regras na próxima semana.",
+      "sentence": "João {blank} à diretora sobre as novas regras na próxima [semana].",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Ana {blank} ao professor sobre o trabalho de casa.",
+      "sentence": "Maria e Ana {blank} ao [professor] sobre o trabalho de casa.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} se a aula será presencial ou online.",
+      "sentence": "Vocês {blank} se a [aula] será presencial ou online.",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} ao técnico sobre o próximo jogo.",
+      "sentence": "Eu e você {blank} ao técnico sobre o próximo [jogo].",
       "verb": "perguntar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} sobre o projeto na reunião de hoje.",
+      "sentence": "Eu {blank} sobre o projeto na [reunião] de hoje.",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} muitas coisas interessantes na aula.",
+      "sentence": "Você {blank} muitas coisas interessantes na [aula].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} se ele vem para a festa.",
+      "sentence": "Ela {blank} se ele vem para a [festa].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a professora sobre a prova.",
+      "sentence": "Nós {blank} à professora sobre a [prova].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} quando começa o filme.",
+      "sentence": "Eles {blank} quando começa o [filme].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o que aconteceu na escola.",
+      "sentence": "João {blank} o que [aconteceu] na escola.",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} se podemos viajar juntos.",
+      "sentence": "Você e eu {blank} se podemos [viajar] juntos.",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} sobre a viagem ao Brasil.",
+      "sentence": "Maria {blank} sobre a viagem ao [Brasil].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} sobre os deveres de casa.",
+      "sentence": "Os [alunos|aluno] {blank} sobre os [deveres|dever] de casa.",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} quais são os planos para o feriado.",
+      "sentence": "Ele {blank} quais são os [planos|plano] para o [feriado].",
       "verb": "perguntar",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} ao professor sobre minhas dúvidas.",
+      "sentence": "Eu {blank} ao [professor] sobre minhas dúvidas.",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} se o evento ainda aconteceria.",
+      "sentence": "Ela {blank} se o [evento] ainda aconteceria.",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} onde poderiam encontrar o documento.",
+      "sentence": "Nós {blank} onde poderíamos encontrar o [documento].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} se eu queria participar da reunião.",
+      "sentence": "Você {blank} se eu queria participar da [reunião].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} sobre as novidades do projeto.",
+      "sentence": "Maria {blank} sobre as novidades do [projeto].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o que precisaríamos trazer.",
+      "sentence": "Eles {blank} o que [precisaríamos|precisar] [trazer].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} se você gostaria de ir ao cinema.",
+      "sentence": "Eu {blank} se você gostaria de ir ao [cinema].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João {blank} à professora sobre a prova.",
+      "sentence": "João {blank} à professora sobre a [prova].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} se haveria mais algum encontro.",
+      "sentence": "Vocês {blank} se haveria mais algum [encontro].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A equipe {blank} sobre os objetivos do projeto.",
+      "sentence": "A [equipe] {blank} sobre os [objetivos|objetivo] do projeto.",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [

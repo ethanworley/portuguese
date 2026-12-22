@@ -2,7 +2,7 @@
   "verb": "querer",
   "problems": [
     {
-      "sentence": "Eu {blank} viajar nas férias do ano que vem.",
+      "sentence": "Eu {blank} viajar nas [férias] do ano que vem.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um novo emprego até o próximo mês.",
+      "sentence": "Ela {blank} um novo [emprego] até o próximo mês.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} assistir ao filme no fim de semana.",
+      "sentence": "Nós {blank} assistir ao [filme] no fim de semana.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} fazer um passeio pela cidade amanhã.",
+      "sentence": "Vocês {blank} fazer um [passeio] pela [cidade] amanhã.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} comprar um carro novo em breve.",
+      "sentence": "Ele {blank} comprar um [carro] novo em breve.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} participar da reunião na próxima semana.",
+      "sentence": "Você {blank} participar da [reunião] na próxima semana.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e José {blank} se encontrar para estudar amanhã.",
+      "sentence": "Maria e José {blank} se encontrar para [estudar] amanhã.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} aquela sobremesa deliciosa no jantar.",
+      "sentence": "Eu e você {blank} aquela [sobremesa] deliciosa no [jantar].",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} brincar no parque no sábado.",
+      "sentence": "As [crianças|criança] {blank} brincar no [parque] no sábado.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} ajudar com os preparativos da festa.",
+      "sentence": "Você {blank} [ajudar] com os preparativos da festa.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} viajar para o Brasil no próximo mês.",
+      "sentence": "Eu {blank} viajar para o [Brasil] no próximo mês.",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} uma nova roupa para a festa?",
+      "sentence": "Você {blank} uma nova [roupa] para a festa?",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} aprender a tocar violão.",
+      "sentence": "Ela {blank} aprender a tocar [violão].",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ter um dia de folga na próxima semana.",
+      "sentence": "Nós {blank} ter um [dia] de folga na próxima semana.",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} ir ao cinema hoje à noite.",
+      "sentence": "Eles {blank} ir ao [cinema] hoje à [noite].",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} comprar um carro novo.",
+      "sentence": "Pedro {blank} comprar um [carro] novo.",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} uma casa maior.",
+      "sentence": "Maria e João {blank} uma [casa] maior.",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} fazer uma viagem juntos.",
+      "sentence": "Você e eu {blank} fazer uma [viagem] juntos.",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e eu {blank} participar do projeto.",
+      "sentence": "Ela e eu {blank} participar do [projeto].",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} assistir aquele novo filme.",
+      "sentence": "Vocês {blank} assistir àquele novo [filme].",
       "verb": "querer",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} um novo plano para o projeto.",
+      "sentence": "Eu {blank} [ajudar], mas não deu tempo.",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} ir ao cinema ontem à noite.",
+      "sentence": "Ela {blank} ir ao [cinema] ontem à [noite].",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} viajar nas férias passadas.",
+      "sentence": "Nós {blank} viajar nas [férias] passadas.",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} mudar de emprego no ano passado.",
+      "sentence": "Você {blank} mudar de [emprego] no ano passado.",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} comprar um carro novo recentemente.",
+      "sentence": "Eles {blank} comprar um [carro] novo recentemente.",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Amanda {blank} ajudar na organização do evento.",
+      "sentence": "Amanda {blank} [ajudar] na organização do evento.",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} fazer uma surpresa para o João.",
+      "sentence": "Eu e você {blank} fazer uma [surpresa] para o João.",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os alunos {blank} participar da competição.",
+      "sentence": "Os [alunos|aluno] {blank} participar da [competição].",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} conhecer mais sobre a cultura.",
+      "sentence": "Ela e eu {blank} conhecer mais sobre a [cultura].",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} comer sobremesa antes do jantar.",
+      "sentence": "Você {blank} comer [sobremesa] antes do [jantar].",
       "verb": "querer",
       "tense": "pretérito perfeito",
       "answers": [

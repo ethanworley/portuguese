@@ -2,7 +2,7 @@
   "verb": "vir",
   "problems": [
     {
-      "sentence": "Você {blank} para a festa?",
+      "sentence": "Você {blank} para a [festa]?",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} para o trabalho de bicicleta.",
+      "sentence": "Eu {blank} para o [trabalho] de bicicleta.",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ele {blank} à escola todos os dias.",
+      "sentence": "Ele {blank} à escola todos os [dias|dia].",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ao parque aos fins de semana.",
+      "sentence": "Nós {blank} ao [parque] aos fins de semana.",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} de longe para ver o show.",
+      "sentence": "Eles {blank} de longe para ver o [show].",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "As crianças {blank} correndo quando ouvem o sino.",
+      "sentence": "As [crianças|criança] {blank} correndo quando ouvem o [sino].",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} juntos para a festa?",
+      "sentence": "Você e eu {blank} juntos para a [festa]?",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "O trem {blank} às 8 horas.",
+      "sentence": "O [trem] {blank} às 8 horas.",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} para o almoço?",
+      "sentence": "Vocês {blank} para o [almoço]?",
       "verb": "vir",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} ao mercado ontem à tarde.",
+      "sentence": "Eu {blank} ao [mercado] ontem à tarde.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} me ajudar na mudança?",
+      "sentence": "Você {blank} me [ajudar] na [mudança]?",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos para a conferência semana passada.",
+      "sentence": "Nós {blank} juntos para a [conferência] semana passada.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} de carro para o casamento.",
+      "sentence": "Eles {blank} de [carro] para o [casamento].",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} visitar seus avós no domingo.",
+      "sentence": "Ana {blank} visitar seus [avós] no domingo.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e Maria {blank} cedo para a aula ontem.",
+      "sentence": "João e Maria {blank} cedo para a [aula] ontem.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} ao parque aproveitar o dia ensolarado.",
+      "sentence": "Nós {blank} ao [parque] aproveitar o dia ensolarado.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} correndo quando ouviram a notícia.",
+      "sentence": "Eles {blank} correndo quando ouviram a [notícia].",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o mais rápido que pude.",
+      "sentence": "Eu {blank} o mais [rápido] que pude.",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} participar do evento na sexta-feira?",
+      "sentence": "Vocês {blank} participar do [evento] na sexta-feira?",
       "verb": "vir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} visitar meus pais no próximo mês.",
+      "sentence": "Eu {blank} visitar meus [pais] no próximo mês.",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} para a festa amanhã.",
+      "sentence": "Ela {blank} para a [festa] amanhã.",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} para o evento especial.",
+      "sentence": "Nós {blank} para o evento [especial].",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} conhecer a nova casa.",
+      "sentence": "Eles {blank} conhecer a nova [casa].",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João e Maria {blank} ao cinema conosco.",
+      "sentence": "João e Maria {blank} ao [cinema] conosco.",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} para a reunião na sexta-feira?",
+      "sentence": "Você {blank} para a [reunião] na sexta-feira?",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana {blank} buscar o documento mais tarde.",
+      "sentence": "Ana {blank} buscar o [documento] mais tarde.",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} ao casamento?",
+      "sentence": "Vocês {blank} ao [casamento]?",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu amigo Pedro {blank} me visitar em breve.",
+      "sentence": "Meu [amigo] Pedro {blank} me visitar em breve.",
       "verb": "vir",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} aqui amanhã às 9h.",
+      "sentence": "Nós {blank} aqui [amanhã] às 9h.",
       "verb": "vir",
       "tense": "futuro",
       "answers": [

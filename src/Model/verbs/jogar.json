@@ -2,7 +2,7 @@
   "verb": "jogar",
   "problems": [
     {
-      "sentence": "Eu {blank} futebol todos os sábados.",
+      "sentence": "Eu {blank} [futebol] todos os sábados.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} basquete com os amigos durante a semana.",
+      "sentence": "Ela {blank} basquete com os [amigos|amigo] durante a semana.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} vôlei na praia nos fins de semana.",
+      "sentence": "Nós {blank} vôlei na [praia] nos fins de semana.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} cartas com seus avós toda sexta-feira.",
+      "sentence": "Você {blank} [cartas|carta] com seus [avós] toda sexta-feira.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} xadrez no intervalo.",
+      "sentence": "Os [alunos|aluno] {blank} xadrez no intervalo.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} handebol no time da escola.",
+      "sentence": "Maria {blank} handebol no [time] da escola.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós e vocês {blank} jogo de tabuleiro na casa de Ana.",
+      "sentence": "Nós e vocês {blank} um [jogo] de tabuleiro na casa de Ana.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Carlos {blank} vídeo game todos os dias.",
+      "sentence": "Carlos {blank} videogame todos os [dias|dia].",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} futebol de mesa na sala.",
+      "sentence": "Vocês {blank} [futebol] de mesa na sala.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} RPG nas noites de sexta.",
+      "sentence": "Eles {blank} RPG nas [noites|noite] de sexta.",
       "verb": "jogar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} muito bem no campeonato no ano passado.",
+      "sentence": "Eu {blank} muito bem no campeonato no [ano] passado.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} com seus amigos na praia no fim de semana.",
+      "sentence": "Ela {blank} com seus amigos na [praia] no fim de semana.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma partida incrível ontem à noite.",
+      "sentence": "Nós {blank} uma partida incrível ontem à [noite].",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} dois jogos seguidos na quinta-feira passada.",
+      "sentence": "Você {blank} dois [jogos|jogo] seguidos na [quinta-feira] passada.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} futebol no parque no sábado.",
+      "sentence": "Eles {blank} [futebol] no [parque] no sábado.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Rafael {blank} muito bem na última competição.",
+      "sentence": "Rafael {blank} muito bem na última [competição].",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} vôlei na escola na semana passada.",
+      "sentence": "Maria e eu {blank} vôlei na [escola] na semana passada.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} basquete na quadra municipal.",
+      "sentence": "Vocês {blank} [basquete] na [quadra] municipal.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} um jogo amistoso contra os vizinhos.",
+      "sentence": "Nós {blank} um [jogo] amistoso contra os vizinhos.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} cartas com a família no Natal.",
+      "sentence": "Ele {blank} [cartas|carta] com a [família] no Natal.",
       "verb": "jogar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um jogo importante no próximo fim de semana.",
+      "sentence": "Nós {blank} um [jogo] importante no próximo fim de semana.",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} futebol com os amigos no sábado.",
+      "sentence": "Ela {blank} [futebol] com os amigos no sábado.",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} vôlei na próxima quinta-feira.",
+      "sentence": "Eu {blank} vôlei na próxima [quinta-feira].",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} basquete na semana que vem.",
+      "sentence": "Vocês {blank} basquete na [semana] que vem.",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} em um campeonato de xadrez no próximo mês.",
+      "sentence": "Ele {blank} em um campeonato de xadrez no próximo [mês].",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} no time de handebol no próximo ano.",
+      "sentence": "Ana e eu {blank} no [time] de handebol no próximo ano.",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} jogos eletrônicos no fim de semana.",
+      "sentence": "Eles {blank} [jogos|jogo] eletrônicos no fim de semana.",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} cartas com seus amigos amanhã.",
+      "sentence": "Você {blank} [cartas|carta] com seus amigos amanhã.",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e João {blank} em um torneio de futebol no próximo mês.",
+      "sentence": "Maria e João {blank} em um [torneio] de [futebol] no próximo mês.",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} vídeo games juntos na próxima sexta-feira.",
+      "sentence": "Nós {blank} [videogame] juntos na próxima sexta-feira.",
       "verb": "jogar",
       "tense": "futuro",
       "answers": [

@@ -2,7 +2,7 @@
   "verb": "dormir",
   "problems": [
     {
-      "sentence": "Eu {blank} cedo todas as noites.",
+      "sentence": "Eu {blank} cedo todas as [noites|noite].",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} bem à noite?",
+      "sentence": "Você {blank} bem à [noite]?",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} muito para se recuperar.",
+      "sentence": "Ela {blank} muito para se [recuperar].",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o suficiente para sermos produtivos.",
+      "sentence": "Nós {blank} o [suficiente] para sermos [produtivos|produtivo].",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} no sofá depois do jantar.",
+      "sentence": "Eles {blank} no [sofá] depois do [jantar].",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} mais cedo amanhã.",
+      "sentence": "Você e eu {blank} mais cedo [amanhã].",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} bem toda noite.",
+      "sentence": "Maria {blank} bem toda [noite].",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As crianças {blank} a tarde toda.",
+      "sentence": "As [crianças|criança] {blank} a tarde toda.",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} tranquilo antes do exame.",
+      "sentence": "Você {blank} tranquilo antes do [exame].",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} muito quando tem férias.",
+      "sentence": "João {blank} muito quando tem [férias].",
       "verb": "dormir",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} cedo ontem à noite.",
+      "sentence": "Eu {blank} cedo ontem à [noite].",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muito durante o final de semana.",
+      "sentence": "Ela {blank} muito durante o final de [semana].",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} bem na casa de praia.",
+      "sentence": "Nós {blank} bem na casa de [praia].",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} como um bebê na sua cama.",
+      "sentence": "Você {blank} como um [bebê] na sua [cama].",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} durante a viagem toda.",
+      "sentence": "Eles {blank} durante a [viagem] toda.",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} tarde na noite de sexta-feira.",
+      "sentence": "João {blank} tarde na [noite] de sexta-feira.",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} bem na última noite.",
+      "sentence": "Maria e eu {blank} bem na última [noite].",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A gente {blank} no sofá durante o filme.",
+      "sentence": "A gente {blank} no [sofá] durante o [filme].",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} na sala de aula ontem.",
+      "sentence": "Vocês {blank} na sala de [aula] ontem.",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} tarde demais para acordar a tempo.",
+      "sentence": "Eles {blank} tarde demais para acordar [a tempo].",
       "verb": "dormir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} bem esta noite.",
+      "sentence": "Eu {blank} bem esta [noite].",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} cedo amanhã.",
+      "sentence": "Ela {blank} cedo [amanhã].",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a tarde inteira no sofá.",
+      "sentence": "Nós {blank} a tarde inteira no [sofá].",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} em casa amanhã à noite.",
+      "sentence": "Você {blank} em casa amanhã à [noite].",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} depois do almoço.",
+      "sentence": "Eles {blank} depois do [almoço].",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} bem depois do trabalho.",
+      "sentence": "João {blank} bem depois do [trabalho].",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} no carro durante a viagem.",
+      "sentence": "Maria e eu {blank} no [carro] durante a viagem.",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} pelas nuvens enquanto assistem ao filme.",
+      "sentence": "Vocês {blank} durante o [filme], como sempre.",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos e Ana {blank} depois da festa.",
+      "sentence": "Carlos e Ana {blank} depois da [festa].",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} em um hotel durante as férias.",
+      "sentence": "Eu e você {blank} em um [hotel] durante as férias.",
       "verb": "dormir",
       "tense": "futuro",
       "answers": [

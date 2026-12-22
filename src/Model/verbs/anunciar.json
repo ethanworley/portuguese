@@ -2,7 +2,7 @@
   "verb": "anunciar",
   "problems": [
     {
-      "sentence": "Eu {blank} a nova proposta ontem.",
+      "sentence": "Eu {blank} a nova [proposta] ontem.",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as mudanças no projeto na semana passada.",
+      "sentence": "Ela {blank} as [mudanças|mudança] no projeto na semana passada.",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a festa surpresa para o João.",
+      "sentence": "Nós {blank} a festa [surpresa] para o João.",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as boas notícias para toda a equipe.",
+      "sentence": "Você {blank} as boas [notícias|notícia] para toda a [equipe].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} os resultados do concurso no mês passado.",
+      "sentence": "Eles {blank} os resultados do [concurso] no mês passado.",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} com entusiasmo a sua nova iniciativa.",
+      "sentence": "Maria {blank} com [entusiasmo] a sua nova [iniciativa].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os vencedores do sorteio no evento.",
+      "sentence": "Nós {blank} os vencedores do sorteio no [evento].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} a nova parceria para o projeto.",
+      "sentence": "Você e eu {blank} a nova parceria para o [projeto].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os professores {blank} o novo currículo para os alunos.",
+      "sentence": "Os [professores|professor] {blank} o novo currículo para os [alunos|aluno].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} a data do próximo evento cultural.",
+      "sentence": "Carlos {blank} a data do próximo [evento] cultural.",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} as novidades na próxima reunião.",
+      "sentence": "Ela {blank} as novidades na próxima [reunião].",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o lançamento do novo produto em breve.",
+      "sentence": "Nós {blank} o [lançamento] do novo produto em breve.",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} os resultados da pesquisa na sexta-feira.",
+      "sentence": "Vocês {blank} os resultados da [pesquisa] na sexta-feira.",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a nossa participação no evento amanhã.",
+      "sentence": "Eu {blank} a nossa participação no [evento] amanhã.",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ele {blank} as atualizações do projeto no próximo mês.",
+      "sentence": "Ele {blank} as atualizações do projeto no próximo [mês].",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a nova campanha publicitária em breve.",
+      "sentence": "Você {blank} a nova [campanha] publicitária em breve.",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as novas regras na próxima semana.",
+      "sentence": "Nós {blank} as novas regras na próxima [semana].",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Elas {blank} a data do evento na próxima terça-feira.",
+      "sentence": "Elas {blank} a data do [evento] na próxima terça-feira.",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a novidade juntos amanhã.",
+      "sentence": "Você e eu {blank} a novidade juntos [amanhã].",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Pedro {blank} os detalhes do projeto na apresentação.",
+      "sentence": "Pedro {blank} os detalhes do projeto na [apresentação].",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} que o projeto foi um sucesso.",
+      "sentence": "Eu {blank} que o [projeto] foi um sucesso.",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as novidades para os colegas.",
+      "sentence": "Ela {blank} as [novidades|novidade] para os [colegas|colega].",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as atualizações de segurança regularmente.",
+      "sentence": "Nós {blank} as [atualizações|atualização] de [segurança] regularmente.",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre a verdade!",
+      "sentence": "Você {blank} sempre a [verdade]!",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} os resultados da pesquisa ontem.",
+      "sentence": "Eles {blank} os resultados da [pesquisa] todos os anos.",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} seu novo filme no próximo mês.",
+      "sentence": "João {blank} seu novo [filme] no próximo mês.",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e Carlos {blank} as novas regras na reunião.",
+      "sentence": "Ana e Carlos {blank} as novas regras na [reunião].",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a nova campanha publicitária juntos.",
+      "sentence": "Você e eu {blank} a nova [campanha] publicitária juntos.",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A professora {blank} os temas da prova amanhã.",
+      "sentence": "A professora {blank} os [temas|tema] da [prova] amanhã.",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as mudanças no cronograma do projeto.",
+      "sentence": "Eles {blank} as [mudanças|mudança] no cronograma do projeto.",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [

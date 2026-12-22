@@ -2,7 +2,7 @@
   "verb": "entrar",
   "problems": [
     {
-      "sentence": "Eu {blank} na sala de aula todos os dias.",
+      "sentence": "Eu {blank} na sala de aula todos os [dias|dia].",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} pela porta principal.",
+      "sentence": "Ela {blank} pela [porta] principal.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na reunião de hoje.",
+      "sentence": "Nós {blank} juntos na [reunião] de hoje.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre na hora certa.",
+      "sentence": "Você {blank} sempre [na hora certa].",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} na festa com toda a família.",
+      "sentence": "João {blank} na festa com toda a [família].",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} na discussão sobre o projeto.",
+      "sentence": "Vocês {blank} na discussão sobre o [projeto].",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} no cinema assim que o filme começou.",
+      "sentence": "Eles {blank} no [cinema] assim que o [filme] começa.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} pela janela quando começou a chuva.",
+      "sentence": "Maria e eu {blank} em [casa] quando começa a chover.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} na loja para fazer compras.",
+      "sentence": "Você e sua irmã {blank} na [loja] para fazer compras.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Cláudia {blank} na competição este ano.",
+      "sentence": "A Cláudia {blank} na [competição] este ano.",
       "verb": "entrar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} na festa amanhã à noite.",
+      "sentence": "Eu {blank} na festa amanhã à [noite].",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} no cinema assim que a sessão começar.",
+      "sentence": "Ela {blank} no [cinema] assim que a sessão começar.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na apresentação na próxima semana.",
+      "sentence": "Nós {blank} juntos na [apresentação] na próxima semana.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} no evento se confirmarem a presença.",
+      "sentence": "Vocês {blank} no [evento] se confirmarem a presença.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} na equipe se for aceito.",
+      "sentence": "Carlos {blank} na [equipe] se for aceito.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Luana e eu {blank} na biblioteca depois do almoço.",
+      "sentence": "Luana e eu {blank} na [biblioteca] depois do [almoço].",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Se você quiser, {blank} na reunião comigo.",
+      "sentence": "Se você quiser, {blank} na [reunião] comigo.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} na nova casa até o final do mês.",
+      "sentence": "Eles {blank} na nova [casa] até o final do mês.",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} no projeto assim que tiver mais informações.",
+      "sentence": "Eu {blank} no projeto assim que tiver mais [informações|informação].",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} na discussão se tiver interesse.",
+      "sentence": "Você {blank} na [discussão] se tiver [interesse].",
       "verb": "entrar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} na festa ontem à noite.",
+      "sentence": "Eu {blank} na festa ontem à [noite].",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} na sala de aula parcelado.",
+      "sentence": "Ela {blank} na sala de [aula] atrasada.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} no evento comunitário na semana passada.",
+      "sentence": "Nós {blank} no [evento] comunitário na semana passada.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} no prédio antes do horário.",
+      "sentence": "Você {blank} no [prédio] antes do horário.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Francisco {blank} na competição e impressionou a todos.",
+      "sentence": "Francisco {blank} na [competição] e impressionou a todos.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} na biblioteca para estudar.",
+      "sentence": "Elas {blank} na [biblioteca] para [estudar].",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} na loja e encontramos ótimas ofertas.",
+      "sentence": "Nós {blank} na [loja] e encontramos ótimas ofertas.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} no parque para o piquenique.",
+      "sentence": "Você e eu {blank} no [parque] para o piquenique.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João e Maria {blank} na consulta médica a tempo.",
+      "sentence": "João e Maria {blank} na [consulta] médica a tempo.",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} rapidamente na sala de conferências.",
+      "sentence": "Eles {blank} rapidamente na sala de [conferências|conferência].",
       "verb": "entrar",
       "tense": "pretérito perfeito",
       "answers": [

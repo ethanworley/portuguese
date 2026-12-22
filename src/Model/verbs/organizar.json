@@ -2,7 +2,7 @@
   "verb": "organizar",
   "problems": [
     {
-      "sentence": "Eu {blank} a festa no próximo mês.",
+      "sentence": "Eu {blank} a festa no próximo [mês].",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} os eventos para o próximo ano.",
+      "sentence": "Você {blank} os eventos para o próximo [ano].",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} a conferência em dezembro.",
+      "sentence": "Ela {blank} a [conferência] em dezembro.",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o calendário de atividades em breve.",
+      "sentence": "Nós {blank} o [calendário] de [atividades|atividade] em breve.",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} uma reunião para discutir o projeto.",
+      "sentence": "Vocês {blank} uma [reunião] para discutir o projeto.",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O João {blank} um workshop para a equipe.",
+      "sentence": "O João {blank} um workshop para a [equipe].",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a logística do evento até a próxima semana.",
+      "sentence": "Nós {blank} a logística do [evento] até a próxima semana.",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e eu {blank} um jantar para os amigos.",
+      "sentence": "Ela e eu {blank} um [jantar] para os amigos.",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ele {blank} a arrecadação de fundos para a ONG.",
+      "sentence": "Ele {blank} a [arrecadação] de fundos para a ONG.",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} um seminário no próximo semestre.",
+      "sentence": "Você e eu {blank} um seminário no próximo [semestre].",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} a festa do meu amigo no sábado passado.",
+      "sentence": "Eu {blank} a festa do meu amigo no [sábado] passado.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a reunião de trabalho na semana passada.",
+      "sentence": "Você {blank} a reunião de [trabalho] na semana passada.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} um evento para a comunidade há dois dias.",
+      "sentence": "Ela {blank} um evento para a comunidade há dois [dias|dia].",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma campanha de arrecadação no mês passado.",
+      "sentence": "Nós {blank} uma [campanha] de [arrecadação] no mês passado.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} uma excursão para as montanhas recentemente.",
+      "sentence": "Eles {blank} uma [excursão] para as montanhas recentemente.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} um almoço especial para o nosso pai.",
+      "sentence": "Você e eu {blank} um [almoço] [especial] para o nosso pai.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} a festa surpresa para o Pedro no ano passado.",
+      "sentence": "Maria {blank} a festa [surpresa] para o Pedro no ano passado.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} uma exposição de arte na escola.",
+      "sentence": "Os [alunos|aluno] {blank} uma [exposição] de arte na escola.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} a conferência de tecnologia no último mês.",
+      "sentence": "Você {blank} a [conferência] de [tecnologia] no último mês.",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e Ana {blank} um jantar beneficente ontem à noite.",
+      "sentence": "João e Ana {blank} um [jantar] beneficente ontem à [noite].",
       "verb": "organizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a festa de aniversário do João.",
+      "sentence": "Eu {blank} a festa de [aniversário] do João.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os detalhes da apresentação.",
+      "sentence": "Ela {blank} os detalhes da [apresentação].",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um evento especial para o fim de ano.",
+      "sentence": "Nós {blank} um evento [especial] para o fim de ano.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a equipe para o projeto.",
+      "sentence": "Você {blank} a [equipe] para o projeto.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a agenda de reuniões semanalmente.",
+      "sentence": "Eles {blank} a agenda de [reuniões|reunião] semanalmente.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Ana {blank} as tarefas diárias no trabalho.",
+      "sentence": "A Ana {blank} as [tarefas|tarefa] diárias no trabalho.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} um plano de ação conjunto.",
+      "sentence": "Você e eu {blank} um [plano] de ação conjunto.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os meninos {blank} tudo para a viagem.",
+      "sentence": "Os meninos {blank} tudo para a [viagem].",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} os arquivos no computador.",
+      "sentence": "Ele {blank} os [arquivos|arquivo] no [computador].",
       "verb": "organizar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as informações para o relatório.",
+      "sentence": "Nós {blank} as [informações|informação] para o [relatório].",
       "verb": "organizar",
       "tense": "presente",
       "answers": [

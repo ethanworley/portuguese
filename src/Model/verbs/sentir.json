@@ -2,7 +2,7 @@
   "verb": "sentir",
   "problems": [
     {
-      "sentence": "Eu {blank} uma grande alegria ao vê-los novamente.",
+      "sentence": "Eu {blank} uma grande [alegria] ao vê-los novamente.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} saudades da escola quando voltar de férias.",
+      "sentence": "Ela {blank} saudades da escola quando voltar de [férias].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um alívio ao saber que você está bem.",
+      "sentence": "Nós {blank} um [alívio] ao saber que você está bem.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} um pouco de medo na apresentação amanhã.",
+      "sentence": "Vocês {blank} um pouco de medo na [apresentação] amanhã.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} felicidade ao encontrar o presente.",
+      "sentence": "João {blank} felicidade ao encontrar o [presente].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um grande carinho por você sempre.",
+      "sentence": "Eu {blank} um grande [carinho] por você sempre.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} tristeza com a despedida.",
+      "sentence": "Eles {blank} [tristeza] com a [despedida].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} muitas lembranças boas da infância.",
+      "sentence": "Maria {blank} falta dos [amigos|amigo] quando se mudar.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} compaixão pelos que estão sofrendo.",
+      "sentence": "Nós {blank} [compaixão] pelos que estão sofrendo.",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um pouco de frustração com a situação.",
+      "sentence": "Você {blank} um pouco de frustração com a [situação].",
       "verb": "sentir",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} uma emoção forte ao ouvir a música.",
+      "sentence": "Eu {blank} uma emoção forte ao ouvir a [música].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} muita felicidade quando recebe flores.",
+      "sentence": "Ela {blank} muita felicidade quando recebe [flores|flor].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um grande alívio após a notícia.",
+      "sentence": "Nós {blank} um grande alívio após a [notícia].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ansiedade antes da prova.",
+      "sentence": "Você {blank} ansiedade antes da [prova].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a dor da perda do amigo.",
+      "sentence": "Eles {blank} a dor da perda do [amigo].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedro {blank} saudade da infância.",
+      "sentence": "Pedro {blank} [saudade] da [infância].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma grande conexão.",
+      "sentence": "Maria e eu {blank} uma grande [conexão].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} raiva quando o trânsito está ruim.",
+      "sentence": "Vocês {blank} [raiva] quando o [trânsito] está ruim.",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} alegria em compartilhar momentos especiais.",
+      "sentence": "Carlos {blank} alegria em compartilhar momentos [especiais|especial].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e eu {blank} um apreço pela natureza.",
+      "sentence": "Ela e eu {blank} um [apreço] pela [natureza].",
       "verb": "sentir",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} uma grande felicidade ao receber a notícia.",
+      "sentence": "Eu {blank} uma grande felicidade ao receber a [notícia].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um alívio depois de terminar o projeto.",
+      "sentence": "Ela {blank} um alívio depois de terminar o [projeto].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma tristeza profunda na despedida.",
+      "sentence": "Nós {blank} uma [tristeza] profunda na [despedida].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} uma confusão ao ler o documento.",
+      "sentence": "Você {blank} uma confusão ao ler o [documento].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} muita emoção ao ver o show.",
+      "sentence": "Eles {blank} muita emoção ao ver o [show].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} uma dor forte depois da corrida.",
+      "sentence": "Maria {blank} uma [dor] forte depois da [corrida].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} um orgulho imenso ao ver sua filha formada.",
+      "sentence": "João {blank} um [orgulho] imenso ao ver sua filha [formada|formado].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um entusiasmo contagiante durante a festa.",
+      "sentence": "Nós {blank} um entusiasmo contagiante durante a [festa].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} uma conexão especial durante a conversa.",
+      "sentence": "Você e eu {blank} uma conexão [especial] durante a conversa.",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os alunos {blank} a pressão antes do exame.",
+      "sentence": "Os [alunos|aluno] {blank} a pressão antes do [exame].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [

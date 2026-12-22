@@ -2,7 +2,7 @@
   "verb": "andar",
   "problems": [
     {
-      "sentence": "Eu {blank} no parque todas as manhãs.",
+      "sentence": "Eu {blank} no [parque] todas as [manhãs|manhã].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} pela cidade com seus amigos.",
+      "sentence": "Ela {blank} pela [cidade] com seus amigos.",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos para o trabalho.",
+      "sentence": "Nós {blank} juntos para o [trabalho].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} muito bem na trilha.",
+      "sentence": "Você {blank} muito bem na [trilha].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} na escola após as aulas.",
+      "sentence": "Eles {blank} de skate após as [aulas|aula].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} com seus filhos no parque.",
+      "sentence": "Ana {blank} com seus filhos no [parque].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Carlos e eu {blank} todos os sábados na praia.",
+      "sentence": "Carlos e eu {blank} todos os sábados na [praia].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Maria {blank} pelo centro da cidade.",
+      "sentence": "Você e Maria {blank} pelo centro da [cidade].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} de bicicleta para a escola.",
+      "sentence": "João {blank} de bicicleta para a [escola].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} para o restaurante frequentemente.",
+      "sentence": "Nós {blank} para o [restaurante] [frequentemente].",
       "verb": "andar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} na praia durante as férias.",
+      "sentence": "Eu {blank} na [praia] durante as férias.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} pelo parque com seu cachorro.",
+      "sentence": "Ela {blank} pelo [parque] com seu cachorro.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} por toda a cidade no sábado.",
+      "sentence": "Nós {blank} por toda a [cidade] no sábado.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} muito no último encontro.",
+      "sentence": "Vocês {blank} muito no último [passeio].",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} até a escola ontem.",
+      "sentence": "Ele {blank} até a [escola] ontem.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} com os amigos no parque.",
+      "sentence": "Maria {blank} com os amigos no [parque].",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} na feira no domingo passado.",
+      "sentence": "Eu {blank} na [feira] no domingo passado.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} pela montanha antes da tempestade.",
+      "sentence": "Vocês {blank} pela [montanha] antes da [tempestade].",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} juntos para ver o pôr do sol.",
+      "sentence": "Nós {blank} juntos para ver o [pôr do sol].",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} pela casa procurando suas chaves.",
+      "sentence": "Ela {blank} pela [casa] procurando suas chaves.",
       "verb": "andar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} pelo parque amanhã.",
+      "sentence": "Eu {blank} pelo [parque] amanhã.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} na praia no próximo fim de semana.",
+      "sentence": "Ela {blank} na [praia] no próximo fim de semana.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} por Lisboa durante as férias.",
+      "sentence": "Nós {blank} por Lisboa durante as [férias].",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} na festa amanhã à noite.",
+      "sentence": "Você {blank} de bicicleta [amanhã] à tarde.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} até o centro no domingo.",
+      "sentence": "Eles {blank} até o [centro] no domingo.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} pela cidade no próximo mês.",
+      "sentence": "Maria e eu {blank} pela [cidade] no próximo mês.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} no parque mais tarde.",
+      "sentence": "Você e eu {blank} no [parque] mais tarde.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} a pé para a escola amanhã.",
+      "sentence": "João {blank} a pé para a [escola] amanhã.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As crianças {blank} no passeio de sábado.",
+      "sentence": "As [crianças|criança] {blank} a cavalo no [passeio] de sábado.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} com seus amigos no parque na próxima semana.",
+      "sentence": "Você {blank} com seus amigos no [parque] na próxima semana.",
       "verb": "andar",
       "tense": "futuro",
       "answers": [

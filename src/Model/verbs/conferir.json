@@ -2,7 +2,7 @@
   "verb": "conferir",
   "problems": [
     {
-      "sentence": "Eu {blank} o relatório antes da apresentação.",
+      "sentence": "Eu {blank} o [relatório] antes da apresentação.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} todas as contas do mês passado.",
+      "sentence": "Ela {blank} todas as [contas|conta] do mês passado.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os detalhes do projeto juntos.",
+      "sentence": "Nós {blank} os detalhes do [projeto] juntos.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} as respostas antes da prova.",
+      "sentence": "Os alunos {blank} as [respostas|resposta] antes da [prova].",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} as informações com os responsáveis.",
+      "sentence": "Eu {blank} as [informações|informação] com os responsáveis.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ele {blank} o horário do voo antes de viajar.",
+      "sentence": "Ele {blank} o horário do [voo] antes de viajar.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} os documentos no prazo estipulado.",
+      "sentence": "Vocês {blank} os [documentos|documento] no [prazo] estipulado.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} a lista de convidados para o evento.",
+      "sentence": "Maria e eu {blank} a [lista] de convidados para o evento.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A equipe {blank} todos os requisitos do projeto.",
+      "sentence": "A [equipe] {blank} todos os requisitos do projeto.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a apresentação na próxima reunião.",
+      "sentence": "Eu {blank} a [apresentação] na próxima reunião.",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} os detalhes antes do evento.",
+      "sentence": "Você {blank} os detalhes antes do [evento].",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} todas as informações necessárias.",
+      "sentence": "Ela {blank} todas as [informações|informação] necessárias.",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o relatório final antes da entrega.",
+      "sentence": "Nós {blank} o [relatório] final antes da entrega.",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a lista de convidados amanhã.",
+      "sentence": "Vocês {blank} a [lista] de convidados amanhã.",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} as datas antes de fechar o contrato.",
+      "sentence": "Eles {blank} as datas antes de fechar o [contrato].",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} os resultados do exame [quinta-feira].",
+      "sentence": "João {blank} os resultados do [exame] [quinta-feira].",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Ana {blank} as grades das aulas no próximo mês.",
+      "sentence": "Maria e Ana {blank} as grades das [aulas|aula] no próximo mês.",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Pedrinho {blank} tudo que for importante na reunião.",
+      "sentence": "Pedrinho {blank} tudo que for importante na [reunião].",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} os valores do orçamento amanhã.",
+      "sentence": "Você e eu {blank} os valores do orçamento [amanhã].",
       "verb": "conferir",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} sempre os meus [e-mails] antes de enviá-los.",
+      "sentence": "Eu {blank} sempre os meus [e-mails|e-mail] antes de enviá-los.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} as informações importantes no relatório.",
+      "sentence": "Você {blank} as [informações|informação] importantes no [relatório].",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} os resultados do exame cuidadosamente.",
+      "sentence": "Ela {blank} os resultados do [exame] cuidadosamente.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as contas uma vez por mês.",
+      "sentence": "Nós {blank} as [contas|conta] uma vez por mês.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a lista de convidados para a festa.",
+      "sentence": "Eles {blank} a [lista] de convidados para a festa.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} a agenda dos compromissos diários.",
+      "sentence": "Carlos {blank} a agenda dos [compromissos|compromisso] diários.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} os horários do transporte público.",
+      "sentence": "Você e eu {blank} os horários do [transporte público].",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana {blank} os ingredientes da receita antes de começar a cozinhar.",
+      "sentence": "Ana {blank} os ingredientes da [receita] antes de começar a cozinhar.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} o relatório antes da apresentação.",
+      "sentence": "Vocês {blank} o [relatório] antes da apresentação.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} as provas de segurança constantemente.",
+      "sentence": "Eles {blank} as [provas|prova] de segurança constantemente.",
       "verb": "conferir",
       "tense": "presente",
       "answers": [

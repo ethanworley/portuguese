@@ -2,7 +2,7 @@
   "verb": "apresentar",
   "problems": [
     {
-      "sentence": "Nós {blank} o projeto na semana passada.",
+      "sentence": "Nós {blank} o [projeto] na semana passada.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} os resultados da pesquisa ontem.",
+      "sentence": "Ela {blank} os resultados da [pesquisa] ontem.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} o seu trabalho na reunião anterior.",
+      "sentence": "Você {blank} o seu [trabalho] na reunião anterior.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a proposta ao cliente na sexta-feira.",
+      "sentence": "Eu {blank} a [proposta] ao [cliente] na sexta-feira.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} as soluções na conferência recente.",
+      "sentence": "Eles {blank} as soluções na [conferência] recente.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} o novo produto na feira.",
+      "sentence": "Carlos {blank} o novo [produto] na [feira].",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a ideia no encontro de ontem.",
+      "sentence": "Nós {blank} a [ideia] no [encontro] de ontem.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a estratégia na última reunião.",
+      "sentence": "Vocês {blank} a estratégia na última [reunião].",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a proposta de parceria na terça-feira.",
+      "sentence": "Maria {blank} a [proposta] de parceria na terça-feira.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o relatório no seminário no mês passado.",
+      "sentence": "Eu {blank} o [relatório] no seminário no mês passado.",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} o projeto na semana que vem.",
+      "sentence": "Eu {blank} o [projeto] na semana que vem.",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os resultados da pesquisa amanhã.",
+      "sentence": "Ela {blank} os resultados da [pesquisa] amanhã.",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a nova campanha no próximo mês.",
+      "sentence": "Nós {blank} a nova [campanha] no próximo mês.",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os alunos ao professor na próxima reunião.",
+      "sentence": "Você {blank} os [alunos|aluno] ao [professor] na próxima reunião.",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o espetáculo nas férias.",
+      "sentence": "Eles {blank} o espetáculo nas [férias].",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o seu trabalho na conferência.",
+      "sentence": "João {blank} o seu trabalho na [conferência].",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as novidades no evento na semana que vem.",
+      "sentence": "Vocês {blank} as novidades no [evento] na semana que vem.",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} a proposta para o cliente.",
+      "sentence": "Maria e eu {blank} a [proposta] para o [cliente].",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "nós"
     },
     {
-      "sentence": "A equipe {blank} os resultados do projeto na sexta-feira.",
+      "sentence": "A [equipe] {blank} os resultados do projeto na sexta-feira.",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} as novas ideias para a empresa.",
+      "sentence": "Você e eu {blank} as novas [ideias|ideia] para a [empresa].",
       "verb": "apresentar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} o projeto para a equipe.",
+      "sentence": "Eu {blank} o projeto para a [equipe].",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} suas ideias na reunião.",
+      "sentence": "Ela {blank} suas [ideias|ideia] na reunião.",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o trabalho durante a conferência.",
+      "sentence": "Nós {blank} o trabalho durante a [conferência].",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} soluções inovadoras para o problema.",
+      "sentence": "Você {blank} soluções inovadoras para o [problema].",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o relatório na próxima semana.",
+      "sentence": "Eles {blank} o [relatório] na próxima semana.",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} suas pesquisas na aula.",
+      "sentence": "Carlos {blank} suas [pesquisas|pesquisa] na aula.",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} novidades sobre o projeto.",
+      "sentence": "Nós {blank} novidades sobre o [projeto].",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} um novo produto em breve.",
+      "sentence": "Você e eu {blank} um novo [produto] em breve.",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} suas apresentações no festival.",
+      "sentence": "As [crianças|criança] {blank} seus trabalhos no festival.",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Todos nós {blank} sugestões para o evento.",
+      "sentence": "Todos nós {blank} sugestões para o [evento].",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [

@@ -2,7 +2,7 @@
   "verb": "lavar",
   "problems": [
     {
-      "sentence": "Eu {blank} o carro ontem à noite.",
+      "sentence": "Eu {blank} o [carro] ontem à [noite].",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a roupa para a festa.",
+      "sentence": "Ela {blank} a [roupa] para a festa.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os pratos após o jantar.",
+      "sentence": "Nós {blank} os pratos após o [jantar].",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o carro do seu irmão?",
+      "sentence": "Você {blank} o [carro] do seu irmão?",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} as mãos antes de comer.",
+      "sentence": "João {blank} as [mãos|mão] antes de comer.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a casa no final de semana.",
+      "sentence": "Eles {blank} a [casa] no final de semana.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} a lençol da cama.",
+      "sentence": "Maria e eu {blank} o [lençol] da cama.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} os tênis depois da corrida.",
+      "sentence": "Você e eu {blank} os [tênis] depois da corrida.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} a cortina que estava suja.",
+      "sentence": "Ela {blank} a [cortina] que estava suja.",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} os utensílios na pia.",
+      "sentence": "Eles {blank} os [utensílios|utensílio] na [pia].",
       "verb": "lavar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o carro no sábado.",
+      "sentence": "Eu {blank} o [carro] no sábado.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as roupas antes da viagem.",
+      "sentence": "Ela {blank} as [roupas|roupa] antes da viagem.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a varanda no próximo mês.",
+      "sentence": "Nós {blank} a varanda no próximo [mês].",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a mesa para o jantar amanhã.",
+      "sentence": "Vocês {blank} a mesa para o [jantar] amanhã.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Os meninos {blank} o cachorro no domingo.",
+      "sentence": "Os meninos {blank} o [cachorro] no domingo.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a louça depois do almoço.",
+      "sentence": "Maria {blank} a louça depois do [almoço].",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e Pedro {blank} os vidros das janelas neste fim de semana.",
+      "sentence": "Eu e Pedro {blank} os vidros das [janelas|janela] neste fim de semana.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o tapete da sala na terça-feira.",
+      "sentence": "Você {blank} o [tapete] da sala na terça-feira.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "ele"
     },
     {
-      "sentence": "As meninas {blank} as mãos antes do lanche.",
+      "sentence": "As meninas {blank} as [mãos|mão] antes do [lanche].",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} o banheiro amanhã à tarde.",
+      "sentence": "Eu {blank} o banheiro [amanhã] à tarde.",
       "verb": "lavar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} o carro todos os sábados.",
+      "sentence": "Eu {blank} o [carro] todos os sábados.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} as mãos antes de cozinhar.",
+      "sentence": "Ela {blank} as [mãos|mão] antes de cozinhar.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as roupas que usamos no final de semana.",
+      "sentence": "Nós {blank} as [roupas|roupa] que usamos no final de semana.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o chão da cozinha toda semana.",
+      "sentence": "Você {blank} o chão da cozinha toda [semana].",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o gato quando ele volta da rua.",
+      "sentence": "Eles {blank} o [gato] quando ele volta da rua.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} o carro frequentemente.",
+      "sentence": "João {blank} o [carro] [frequentemente].",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as frutas antes de comer.",
+      "sentence": "Nós {blank} as [frutas|fruta] antes de comer.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} a louça juntos.",
+      "sentence": "Você e eu {blank} a [louça] juntos.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e a Maria {blank} os bonecos do filho.",
+      "sentence": "Ela e a Maria {blank} os brinquedos das [crianças|criança].",
       "verb": "lavar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "O professor {blank} o quadro depois da aula.",
+      "sentence": "O [professor] {blank} o quadro depois da aula.",
       "verb": "lavar",
       "tense": "presente",
       "answers": [

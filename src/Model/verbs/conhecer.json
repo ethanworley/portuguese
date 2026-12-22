@@ -2,7 +2,7 @@
   "verb": "conhecer",
   "problems": [
     {
-      "sentence": "Eu {blank} pessoas interessantes na confraternização.",
+      "sentence": "Eu {blank} pessoas interessantes na [confraternização].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} novas culturas durante a viagem.",
+      "sentence": "Você {blank} novas culturas durante a [viagem].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} o novo professor na próxima semana.",
+      "sentence": "Ela {blank} o novo [professor] na próxima semana.",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a cidade histórica no próximo mês.",
+      "sentence": "Nós {blank} a [cidade] histórica no próximo mês.",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o evento importante no sábado.",
+      "sentence": "Vocês {blank} o novo diretor no [sábado].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eles {blank} novas tecnologias na conferência.",
+      "sentence": "Eles {blank} novas [tecnologias|tecnologia] na [conferência].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e eu {blank} várias pessoas legais na festa.",
+      "sentence": "Ana e eu {blank} várias pessoas legais na [festa].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Luiz {blank} o novo jeito de trabalhar amanhã.",
+      "sentence": "Luiz {blank} o novo jeito de trabalhar [amanhã].",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Se você for ao parque, {blank} muitas crianças brincando.",
+      "sentence": "Se você for ao [parque], {blank} muitas [crianças|criança] brincando.",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "No próximo ano, nós {blank} diversos artistas locais.",
+      "sentence": "No próximo [ano], nós {blank} diversos artistas locais.",
       "verb": "conhecer",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} muitas pessoas interessantes na festa.",
+      "sentence": "Eu {blank} muitas pessoas interessantes no meu [trabalho].",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os novos colegas de trabalho.",
+      "sentence": "Ela {blank} os novos colegas de [trabalho].",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a cidade muito bem.",
+      "sentence": "Nós {blank} a [cidade] muito bem.",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o restaurante que eu te recomendei?",
+      "sentence": "Você {blank} o [restaurante] que eu te recomendei?",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as regras do jogo.",
+      "sentence": "Eles {blank} as regras do [jogo].",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a nova professora da escola.",
+      "sentence": "Maria {blank} a nova professora da [escola].",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro e eu {blank} muito sobre a cultura local.",
+      "sentence": "Pedro e eu {blank} muito sobre a [cultura] local.",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e Ana {blank} aquele artista famoso?",
+      "sentence": "Você e Ana {blank} aquele [artista] famoso?",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Os alunos {blank} as matérias do currículo.",
+      "sentence": "Os [alunos|aluno] {blank} as matérias do currículo.",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} a música que tocou no evento.",
+      "sentence": "Ela e eu {blank} a [música] que tocou no evento.",
       "verb": "conhecer",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} Maria na festa de aniversário.",
+      "sentence": "Eu {blank} Maria na festa de [aniversário].",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} o novo colega de trabalho ontem.",
+      "sentence": "Você {blank} o novo colega de trabalho [ontem].",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} as tradições culturais durante a viagem.",
+      "sentence": "Ela {blank} as tradições culturais durante a [viagem].",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um restaurante incrível na cidade.",
+      "sentence": "Nós {blank} um [restaurante] incrível na [cidade].",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a história do lugar durante a visita.",
+      "sentence": "Eles {blank} a história do lugar durante a [visita].",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} a nova professora na semana passada.",
+      "sentence": "Você e eu {blank} a nova professora na [semana] passada.",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} a cidade quando foi a trabalho.",
+      "sentence": "João {blank} a [cidade] quando foi a trabalho.",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e Carlos {blank} o famoso artista no evento.",
+      "sentence": "Ana e Carlos {blank} o famoso artista no [evento].",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} os detalhes do projeto na reunião passada.",
+      "sentence": "Eu {blank} os detalhes do projeto na [reunião] passada.",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} o novo filme que estreou no cinema.",
+      "sentence": "Vocês {blank} o novo vizinho [ontem]?",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [

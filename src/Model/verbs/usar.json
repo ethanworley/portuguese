@@ -2,7 +2,7 @@
   "verb": "usar",
   "problems": [
     {
-      "sentence": "Eu {blank} meu vestido novo para a festa.",
+      "sentence": "Eu {blank} meu vestido novo para a [festa].",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} óculos para ler melhor.",
+      "sentence": "Ela {blank} [óculos] para ler melhor.",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o computador para trabalhar.",
+      "sentence": "Nós {blank} o [computador] para trabalhar.",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as redes sociais para se comunicar.",
+      "sentence": "Vocês {blank} as [redes sociais|rede social] para se comunicar.",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} sapatos confortáveis para caminhar.",
+      "sentence": "Ele {blank} [sapatos|sapato] confortáveis para caminhar.",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} sempre o mesmo perfume.",
+      "sentence": "Maria {blank} sempre o mesmo [perfume].",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a criatividade nas nossas apresentações.",
+      "sentence": "Nós {blank} a criatividade nas nossas [apresentações|apresentação].",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um boné para se proteger do sol.",
+      "sentence": "Você {blank} um [boné] para se proteger do sol.",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} estratégias diferentes em seus projetos.",
+      "sentence": "Eles {blank} estratégias [diferentes|diferente] em seus projetos.",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} sempre as mesmas calças.",
+      "sentence": "João {blank} sempre as mesmas [calças|calça].",
       "verb": "usar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} um vestido novo para a festa.",
+      "sentence": "Ela {blank} um vestido novo para a [festa].",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as ferramentas corretas no trabalho.",
+      "sentence": "Nós {blank} as ferramentas corretas no [trabalho].",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} o computador para fazer a apresentação.",
+      "sentence": "Eu {blank} o computador para fazer a [apresentação].",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a câmera para tirar fotos lindas.",
+      "sentence": "Você {blank} a [câmera] para tirar [fotos|foto] lindas.",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} a jaqueta nova no frio.",
+      "sentence": "João {blank} a [jaqueta] nova no [frio].",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a nova estratégia de marketing durante o último mês.",
+      "sentence": "Nós {blank} a nova estratégia de marketing durante o último [mês].",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} os melhores produtos na loja.",
+      "sentence": "Eles {blank} os melhores produtos na [loja].",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} o perfume que ganhou de presente.",
+      "sentence": "Ela {blank} o perfume que ganhou de [presente].",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} o aplicativo para facilitar a comunicação.",
+      "sentence": "Vocês {blank} o [aplicativo] para facilitar a [comunicação].",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} o meu livro favorito na escola.",
+      "sentence": "Maria {blank} o meu [livro] favorito na escola.",
       "verb": "usar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a nova camisa para a festa na próxima semana.",
+      "sentence": "Eu {blank} a nova camisa para a [festa] na próxima semana.",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o computador para trabalhar no projeto amanhã.",
+      "sentence": "Ela {blank} o computador para trabalhar no projeto [amanhã].",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o carro para viajar nas férias.",
+      "sentence": "Nós {blank} o [carro] para viajar nas férias.",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o telefone para entrar em contato com o cliente.",
+      "sentence": "Vocês {blank} o [telefone] para entrar em contato com o [cliente].",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} a sua melhor roupa para a cerimônia.",
+      "sentence": "Ele {blank} a sua melhor [roupa] para a [cerimônia].",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} as escalas de trabalho da equipe.",
+      "sentence": "Ana e eu {blank} as escalas de trabalho da [equipe].",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os recursos do projeto de forma eficiente.",
+      "sentence": "Você {blank} os recursos do [projeto] de forma eficiente.",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} as informações da pesquisa em suas apresentações.",
+      "sentence": "Os alunos {blank} as [informações|informação] da [pesquisa] em suas apresentações.",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} as melhores práticas na nossa reunião.",
+      "sentence": "Eu e você {blank} as melhores práticas na nossa [reunião].",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria {blank} a nova tecnologia em seu trabalho.",
+      "sentence": "Maria {blank} a nova [tecnologia] em seu trabalho.",
       "verb": "usar",
       "tense": "futuro",
       "answers": [

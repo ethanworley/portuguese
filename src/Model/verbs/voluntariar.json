@@ -2,7 +2,7 @@
   "verb": "voluntariar",
   "problems": [
     {
-      "sentence": "Eu {blank} no evento beneficente ontem.",
+      "sentence": "Eu {blank} no [evento] beneficente ontem.",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} na campanha de doação de sangue.",
+      "sentence": "Ela {blank} na [campanha] de doação de [sangue].",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na limpeza da praia.",
+      "sentence": "Nós {blank} juntos na limpeza da [praia].",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} no abrigo de animais no fim de semana passado.",
+      "sentence": "Eles {blank} no [abrigo] de animais no fim de semana passado.",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} para ajudar na escola.",
+      "sentence": "Maria {blank} para [ajudar] na escola.",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} na organização do evento cultural?",
+      "sentence": "Vocês {blank} na organização do [evento] cultural?",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} em um projeto comunitário.",
+      "sentence": "Meu irmão {blank} em um [projeto] comunitário.",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} na arrecadação de alimentos.",
+      "sentence": "Eu e você {blank} na [arrecadação] de [alimentos|alimento].",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As meninas {blank} no hospital ontem.",
+      "sentence": "As meninas {blank} no [hospital] ontem.",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} para ajudar na limpeza do parque?",
+      "sentence": "Você {blank} para [ajudar] na limpeza do [parque]?",
       "verb": "voluntariar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} no evento comunitário na próxima semana.",
+      "sentence": "Eu {blank} no [evento] comunitário na próxima semana.",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} na campanha de reciclagem.",
+      "sentence": "Ela {blank} na [campanha] de reciclagem.",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na construção da escola.",
+      "sentence": "Nós {blank} juntos na construção da [escola].",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} no abrigo de animais no próximo mês.",
+      "sentence": "Eles {blank} no [abrigo] de animais no próximo mês.",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} na organização do evento esportivo.",
+      "sentence": "João {blank} na organização do [evento] esportivo.",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} na campanha de doação?",
+      "sentence": "Você {blank} na [campanha] de doação?",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e Ana {blank} no hospital infantil.",
+      "sentence": "Maria e Ana {blank} no [hospital] [infantil].",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} na limpeza da praia neste fim de semana.",
+      "sentence": "Nós {blank} na limpeza da [praia] neste fim de semana.",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Meu irmão {blank} na arrecadação de alimentos.",
+      "sentence": "Meu irmão {blank} na [arrecadação] de [alimentos|alimento].",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} na campanha ambiental?",
+      "sentence": "Vocês {blank} na [campanha] ambiental?",
       "verb": "voluntariar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} no evento comunitário todas as semanas.",
+      "sentence": "Eu {blank} no [evento] comunitário todas as semanas.",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} na campanha de doação de sangue.",
+      "sentence": "Ela {blank} na [campanha] de doação de [sangue].",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos na limpeza da praia.",
+      "sentence": "Nós {blank} juntos na limpeza da [praia].",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} no abrigo de animais aos sábados.",
+      "sentence": "Eles {blank} no [abrigo] de animais aos sábados.",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} para ajudar na escola local.",
+      "sentence": "Maria {blank} para [ajudar] na escola local.",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} na organização do evento cultural?",
+      "sentence": "Você {blank} na organização do [evento] cultural?",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Meu irmão {blank} em um projeto comunitário.",
+      "sentence": "Meu irmão {blank} em um [projeto] comunitário.",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} na arrecadação de alimentos.",
+      "sentence": "Eu e você {blank} na [arrecadação] de [alimentos|alimento].",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As meninas {blank} no hospital toda semana.",
+      "sentence": "As meninas {blank} no [hospital] toda semana.",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} para ajudar na limpeza do parque?",
+      "sentence": "Vocês {blank} para [ajudar] na limpeza do [parque]?",
       "verb": "voluntariar",
       "tense": "presente",
       "answers": [

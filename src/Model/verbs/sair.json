@@ -2,7 +2,7 @@
   "verb": "sair",
   "problems": [
     {
-      "sentence": "Eu {blank} cedo para a festa ontem.",
+      "sentence": "Eu {blank} cedo para a festa [ontem].",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} do trabalho mais tarde na sexta-feira.",
+      "sentence": "Você {blank} do [trabalho] mais tarde na sexta-feira.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} rapidamente quando viu a chuva.",
+      "sentence": "Ela {blank} rapidamente quando viu a [chuva].",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos para um jantar no sábado.",
+      "sentence": "Nós {blank} juntos para um [jantar] no sábado.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} apressadamente após a última aula.",
+      "sentence": "Eles {blank} apressadamente após a última [aula].",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e João {blank} para a praia na semana passada.",
+      "sentence": "Maria e João {blank} para a [praia] na semana passada.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} antes do amanhecer para a corrida.",
+      "sentence": "Você {blank} antes do [amanhecer] para a corrida.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ele {blank} da reunião quando a discussão começou.",
+      "sentence": "Ele {blank} da [reunião] quando a discussão começou.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "A gente {blank} do cinema logo após o filme.",
+      "sentence": "A gente {blank} do [cinema] logo após o [filme].",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} mais cedo amanhã.",
+      "sentence": "Eu {blank} mais cedo [amanhã].",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} com os amigos no sábado.",
+      "sentence": "Ela {blank} com os amigos no [sábado].",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} para a festa na próxima semana.",
+      "sentence": "Nós {blank} para a [festa] na próxima semana.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} da escola mais tarde.",
+      "sentence": "Você {blank} da [escola] mais tarde.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} para a viagem no domingo.",
+      "sentence": "Eles {blank} para a [viagem] no domingo.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} com a família na próxima sexta.",
+      "sentence": "João {blank} com a [família] na próxima sexta.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} da reunião caso não seja interessante.",
+      "sentence": "Nós {blank} da [reunião] caso não seja interessante.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} para o cinema depois do jantar.",
+      "sentence": "Vocês {blank} para o [cinema] depois do [jantar].",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} do trabalho logo após o expediente.",
+      "sentence": "Ela {blank} do [trabalho] logo após o expediente.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} para o parque assim que der.",
+      "sentence": "Eu {blank} para o [parque] assim que der.",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} com meus amigos depois da escola.",
+      "sentence": "Eu {blank} com meus amigos depois da [escola].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} para o trabalho todos os dias.",
+      "sentence": "Ela {blank} para o trabalho todos os [dias|dia].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos para a festa no sábado.",
+      "sentence": "Nós {blank} juntos para a festa no [sábado].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} da casa cedo pela manhã.",
+      "sentence": "Você {blank} de casa cedo pela [manhã].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} para o cinema à noite.",
+      "sentence": "Eles {blank} para o [cinema] à [noite].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} com a família no feriado.",
+      "sentence": "João {blank} com a [família] no [feriado].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} para passear no parque.",
+      "sentence": "Maria e eu {blank} para passear no [parque].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} para a escola a pé.",
+      "sentence": "Vocês {blank} para a [escola] a pé.",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e Miguel {blank} da reunião mais cedo.",
+      "sentence": "Ana e Miguel {blank} da [reunião] mais cedo.",
       "verb": "sair",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} juntos para o treino.",
+      "sentence": "Eu e você {blank} juntos para o [treino].",
       "verb": "sair",
       "tense": "presente",
       "answers": [

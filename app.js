@@ -16,16 +16,6 @@ let verbState = {};
 let currentProblem = null;
 let settingsRendered = false;
 
-function numberToLetters(n) {
-  let result = '';
-  while (n >= 0) {
-    const remainder = n % 26;
-    result = String.fromCharCode(remainder + 97) + result;
-    n = Math.floor(n / 26) - 1;
-  }
-  return result;
-}
-
 function escapeHTML(str) {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -90,44 +80,23 @@ function getFilteredProblems() {
 }
 
 function makeSentenceHTML(sentence) {
-  const arbitraryKeywords = {};
-  let placeholderIndex = 0;
-
-  sentence = sentence.replace(/\[([^\]]+)\]/g, (_, phrase) => {
-    const placeholder = `arbitrarykeyword${numberToLetters(placeholderIndex++)}`;
-    arbitraryKeywords[placeholder] = phrase.toLocaleLowerCase(locale);
-    return placeholder;
-  });
-
-  const words = sentence.split(' ');
-  const parts = [];
-
-  words.forEach((word, index) => {
-    const match = word.match(/(\p{L}+)(\p{P}*)/u);
-    let actualWord = match ? match[1].toLocaleLowerCase(locale) : word;
-    const punctuation = match ? match[2] : '';
-
-    const arbitraryKeyword = arbitraryKeywords[actualWord];
-    if (arbitraryKeyword) actualWord = arbitraryKeyword;
-
-    if (word === '{blank}') {
-      parts.push('<input class="answer-input" id="answerInput" type="text" autocapitalize="none" autocomplete="off">');
-    } else if (keywordsData[actualWord]) {
-      const def = keywordsData[actualWord];
-      parts.push(
-        `<span class="tooltip-wrapper">` +
-        `<span class="tooltip-trigger">${escapeHTML(actualWord)}</span>` +
-        `<div class="tooltip-box"><strong>${escapeHTML(actualWord)}:</strong> ${escapeHTML(def.description)}</div>` +
-        `</span>${escapeHTML(punctuation)}`
-      );
-    } else {
-      parts.push(escapeHTML(word));
+  return sentence.split(/(\{blank\}|\[[^\]]+\])/).map(part => {
+    if (part === '{blank}') {
+      return '<input class="answer-input" id="answerInput" type="text" autocapitalize="none" autocomplete="off">';
     }
-
-    if (index < words.length - 1) parts.push(' ');
-  });
-
-  return parts.join('');
+    const match = part.match(/^\[([^\]|]+)(?:\|([^\]]+))?\]$/);
+    if (!match) return escapeHTML(part);
+    const [, text, key = text] = match;
+    const lookup = key.toLocaleLowerCase(locale);
+    const def = keywordsData[lookup] ?? verbsDictionaryData[lookup];
+    if (!def) return escapeHTML(text);
+    return (
+      `<span class="tooltip-wrapper">` +
+      `<span class="tooltip-trigger">${escapeHTML(text)}</span>` +
+      `<div class="tooltip-box"><strong>${escapeHTML(key)}:</strong> ${escapeHTML(def.description)}</div>` +
+      `</span>`
+    );
+  }).join('');
 }
 
 function makeVerbTooltipHTML(verb) {

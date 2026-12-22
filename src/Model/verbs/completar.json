@@ -2,7 +2,7 @@
   "verb": "completar",
   "problems": [
     {
-      "sentence": "Eu {blank} a tarefa antes do prazo.",
+      "sentence": "Eu {blank} a [tarefa] antes do [prazo].",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o projeto com sucesso.",
+      "sentence": "Ela {blank} o [projeto] com sucesso.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as metas estabelecidas para este mês.",
+      "sentence": "Nós {blank} as metas estabelecidas para este [mês].",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os exercícios de matemática ontem.",
+      "sentence": "Você {blank} os [exercícios|exercício] de matemática ontem.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o curso de inglês no ano passado.",
+      "sentence": "Eles {blank} o [curso] de inglês no ano passado.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a leitura do livro na semana passada.",
+      "sentence": "João {blank} a leitura do [livro] na semana passada.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} a apresentação no tempo certo.",
+      "sentence": "Maria e eu {blank} a apresentação no tempo [certo].",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as vendas do mês anterior.",
+      "sentence": "Vocês {blank} as metas de vendas do [mês] anterior.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e você {blank} a receita sem erro.",
+      "sentence": "Ela e você {blank} a [receita] sem erro.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} a limpeza da casa antes da festa.",
+      "sentence": "Eu {blank} a limpeza da [casa] antes da festa.",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} meu projeto até o final da semana.",
+      "sentence": "Eu {blank} meu [projeto] até o final da semana.",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ele {blank} a tarefa antes do prazo.",
+      "sentence": "Ele {blank} a [tarefa] antes do [prazo].",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a análise financeira para o relatório.",
+      "sentence": "Nós {blank} a análise financeira para o [relatório].",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o trabalho em grupo até amanhã.",
+      "sentence": "Vocês {blank} o trabalho em [grupo] até amanhã.",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} a leitura do livro esta semana.",
+      "sentence": "Maria {blank} a leitura do [livro] esta semana.",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} as etapas do projeto juntos.",
+      "sentence": "João e eu {blank} as etapas do [projeto] juntos.",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o seu treinamento antes do mês que vem.",
+      "sentence": "Você {blank} o seu treinamento antes do [mês] que vem.",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} o curso de idiomas no próximo semestre.",
+      "sentence": "Elas {blank} o [curso] de idiomas no próximo [semestre].",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} as atividades propostas para a aula.",
+      "sentence": "Nós {blank} as atividades [propostas|proposta] para a aula.",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua irmã {blank} a decoração para a festa.",
+      "sentence": "Você e sua irmã {blank} a decoração para a [festa].",
       "verb": "completar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} meu trabalho todos os dias.",
+      "sentence": "Eu {blank} meu trabalho todos os [dias|dia].",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a lição de casa a cada semana.",
+      "sentence": "Ela {blank} a lição de [casa] a cada semana.",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os exercícios juntos.",
+      "sentence": "Nós {blank} os [exercícios|exercício] juntos.",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as atividades no prazo.",
+      "sentence": "Vocês {blank} as atividades no [prazo].",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} o projeto antes do prazo.",
+      "sentence": "Ele {blank} o projeto antes do [prazo].",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} a prova assim que possível.",
+      "sentence": "Maria {blank} a [prova] assim que possível.",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} a apresentação amanhã.",
+      "sentence": "João e eu {blank} a [apresentação] amanhã.",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} os formulários necessários.",
+      "sentence": "Vocês {blank} os [formulários|formulário] necessários.",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} a nossa parte do trabalho.",
+      "sentence": "Nós {blank} a nossa parte do [trabalho].",
       "verb": "completar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} os desenhos antes do jantar.",
+      "sentence": "As [crianças|criança] {blank} os desenhos antes do [jantar].",
       "verb": "completar",
       "tense": "presente",
       "answers": [

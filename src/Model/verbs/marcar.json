@@ -2,7 +2,7 @@
   "verb": "marcar",
   "problems": [
     {
-      "sentence": "Eu {blank} um horário para a nossa reunião.",
+      "sentence": "Eu {blank} um horário para a nossa [reunião].",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} compromissos todos os dias.",
+      "sentence": "Ela {blank} [compromissos|compromisso] todos os dias.",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o encontro para o próximo mês.",
+      "sentence": "Nós {blank} o [encontro] para o próximo mês.",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a viagem para a próxima semana.",
+      "sentence": "Vocês {blank} a [viagem] para a próxima semana.",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} seus compromissos no calendário.",
+      "sentence": "Ele {blank} seus [compromissos|compromisso] no calendário.",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} uma data para o evento.",
+      "sentence": "Maria e eu {blank} uma data para o [evento].",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} o jantar para hoje à noite?",
+      "sentence": "Você {blank} o [jantar] para hoje à [noite]?",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} a aula de matemática no horário certo.",
+      "sentence": "Os alunos {blank} a [resposta] certa na [prova].",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} um horário para o café.",
+      "sentence": "Eu e você {blank} um horário para o [café].",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} suas provas na agenda.",
+      "sentence": "João {blank} suas [provas|prova] na agenda.",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um horário para a reunião.",
+      "sentence": "Eu {blank} um horário para a [reunião].",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a consulta com o médico ontem.",
+      "sentence": "Ela {blank} a [consulta] com o [médico] ontem.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um voo para as férias na semana passada.",
+      "sentence": "Nós {blank} um [voo] para as férias na semana passada.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} um evento importante com os amigos.",
+      "sentence": "Você {blank} um [evento] importante com os amigos.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Marco {blank} a visita ao museu no sábado.",
+      "sentence": "Marco {blank} a [visita] ao [museu] no sábado.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela e eu {blank} um compromisso para discutir o projeto.",
+      "sentence": "Ela e eu {blank} um [compromisso] para discutir o projeto.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} uma reunião de equipe na última [quinta-feira].",
+      "sentence": "Eles {blank} uma reunião de [equipe] na última [quinta-feira].",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e suas amigas {blank} um show incrível para o próximo mês.",
+      "sentence": "Você e suas amigas {blank} um [show] incrível para o próximo mês.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} um jantar especial para o aniversário.",
+      "sentence": "Carlos {blank} um [jantar] [especial] para o aniversário.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as provas para a próxima semana.",
+      "sentence": "Nós {blank} as [provas|prova] para a próxima semana.",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Nós {blank} uma consulta médica para a próxima semana.",
+      "sentence": "Nós {blank} uma [consulta] médica para a próxima semana.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} os horários das aulas para o próximo mês.",
+      "sentence": "Ela {blank} os horários das [aulas|aula] para o próximo mês.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} a viagem de férias para julho.",
+      "sentence": "Eu {blank} a viagem de [férias] para julho.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} a reunião para a próxima sexta-feira.",
+      "sentence": "Vocês {blank} a [reunião] para a próxima sexta-feira.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} um horário com o professor amanhã.",
+      "sentence": "Ele {blank} um horário com o [professor] amanhã.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} um jantar especial para os amigos.",
+      "sentence": "Ana e eu {blank} um [jantar] [especial] para os amigos.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a entrega do projeto para segunda-feira.",
+      "sentence": "Você {blank} a entrega do [projeto] para segunda-feira.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a apresentação para o próximo mês.",
+      "sentence": "Eles {blank} a [apresentação] para o próximo mês.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} o horário do dentista para a próxima quarta.",
+      "sentence": "Você {blank} o horário do [dentista] para a próxima [quarta].",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as reuniões de planejamento para o próximo trimestre.",
+      "sentence": "Nós {blank} as [reuniões|reunião] de planejamento para o próximo trimestre.",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [

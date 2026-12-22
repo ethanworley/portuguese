@@ -2,7 +2,7 @@
   "verb": "cozinhar",
   "problems": [
     {
-      "sentence": "Eu {blank} um prato especial para o jantar.",
+      "sentence": "Eu {blank} um prato [especial] para o [jantar].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um bolo maravilhoso para o aniversário.",
+      "sentence": "Ela {blank} um bolo maravilhoso para o [aniversário].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos uma refeição deliciosa.",
+      "sentence": "Nós {blank} juntos uma [refeição] deliciosa.",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o almoço na casa da avó.",
+      "sentence": "Vocês {blank} o [almoço] na casa da avó.",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} um peixe grelhado para o jantar.",
+      "sentence": "Ele {blank} um peixe grelhado para o [jantar].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma refeição incrível para os convidados.",
+      "sentence": "Nós {blank} uma [refeição] incrível para os [convidados|convidado].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Marta {blank} um prato típico para a festa.",
+      "sentence": "Marta {blank} um prato típico para a [festa].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} as verduras para a salada.",
+      "sentence": "Você {blank} as [verduras|verdura] para a [salada].",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} um delicioso brunch no domingo.",
+      "sentence": "Eles {blank} um delicioso [brunch] no domingo.",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} um lanche rápido antes de sair.",
+      "sentence": "João {blank} um lanche [rápido] antes de sair.",
       "verb": "cozinhar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um jantar especial para vocês no próximo sábado.",
+      "sentence": "Eu {blank} um [jantar] [especial] para vocês no próximo sábado.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um ótimo prato para a festa amanhã.",
+      "sentence": "Ela {blank} um ótimo prato para a [festa] amanhã.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} um bolo delicioso para o aniversário do João.",
+      "sentence": "Nós {blank} um bolo delicioso para o [aniversário] do João.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} um almoço para a reunião na próxima terça.",
+      "sentence": "Vocês {blank} um [almoço] para a reunião na próxima terça.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} uma sopa saudável na sexta-feira.",
+      "sentence": "Ele {blank} uma [sopa] saudável na sexta-feira.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} uma receita nova para a ceia de Natal.",
+      "sentence": "Eu {blank} uma [receita] nova para a ceia de Natal.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} uma deliciosa lasanha para o jantar.",
+      "sentence": "Vocês {blank} uma deliciosa lasanha para o [jantar].",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} um brunch para os amigos no próximo domingo.",
+      "sentence": "Nós {blank} um brunch para os [amigos|amigo] no próximo domingo.",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} um prato vegetariano para a reunião.",
+      "sentence": "Ela {blank} um prato vegetariano para a [reunião].",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} uma refeição maravilhosa para a visita.",
+      "sentence": "Eles {blank} uma refeição maravilhosa para a [visita].",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} um bolo para o aniversário do João.",
+      "sentence": "Eu {blank} um bolo para o [aniversário] do João.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um jantar especial todos os sábados.",
+      "sentence": "Ela {blank} um [jantar] [especial] todos os sábados.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a receita preferida da Ana.",
+      "sentence": "Nós {blank} a [receita] preferida da Ana.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os pratos com muito carinho.",
+      "sentence": "Você {blank} os pratos com muito [carinho].",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} sempre juntos nas festas de fim de ano.",
+      "sentence": "Eles {blank} sempre juntos nas festas de fim de [ano].",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} uma sopa deliciosa para o inverno.",
+      "sentence": "Maria e eu {blank} uma [sopa] deliciosa para o [inverno].",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e o Paulo {blank} um almoço no domingo.",
+      "sentence": "Você e o Paulo {blank} um [almoço] no domingo.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A sobremesa que a Clara {blank} é sempre um sucesso.",
+      "sentence": "A [sobremesa] que a Clara {blank} é sempre um sucesso.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma variedade de pratos na nossa casa.",
+      "sentence": "Nós {blank} uma variedade de pratos na nossa [casa].",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} comida italiana muito bem.",
+      "sentence": "Você {blank} [comida] italiana muito bem.",
       "verb": "cozinhar",
       "tense": "presente",
       "answers": [

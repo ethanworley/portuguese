@@ -2,7 +2,7 @@
   "verb": "lançar",
   "problems": [
     {
-      "sentence": "Eu {blank} o novo produto na próxima semana.",
+      "sentence": "Eu {blank} o novo produto na próxima [semana].",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -12,7 +12,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} a coleção de verão no mês que vem.",
+      "sentence": "Você {blank} a coleção de [verão] no mês que vem.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ele {blank} a campanha publicitária em março.",
+      "sentence": "Ele {blank} a [campanha] publicitária em março.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -32,7 +32,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o site reformulado em breve.",
+      "sentence": "Nós {blank} o [site] [reformulado] em breve.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -42,7 +42,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a nova linha de roupas na próxima estação.",
+      "sentence": "Vocês {blank} a nova linha de [roupas|roupa] na próxima estação.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} o seu primeiro livro ainda este ano.",
+      "sentence": "Ela {blank} o seu primeiro [livro] ainda este ano.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} um projeto interessante no próximo semestre.",
+      "sentence": "Os [alunos|aluno] {blank} um projeto interessante no próximo [semestre].",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A empresa {blank} uma nova plataforma digital em julho.",
+      "sentence": "A [empresa] {blank} uma nova plataforma digital em julho.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} uma ideia inovadora no nosso trabalho.",
+      "sentence": "Eu e você {blank} uma [ideia] inovadora no nosso trabalho.",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} uma série de produtos ecológicos no próximo ano.",
+      "sentence": "Eles {blank} uma série de produtos ecológicos no próximo [ano].",
       "verb": "lançar",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} um novo projeto este mês.",
+      "sentence": "Eu {blank} um novo projeto este [mês].",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -111,7 +111,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um produto inovador agora.",
+      "sentence": "Ela {blank} um [produto] [inovador] agora.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} uma campanha publicitária hoje.",
+      "sentence": "Nós {blank} uma [campanha] publicitária hoje.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -129,7 +129,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os detalhes da apresentação nesta semana.",
+      "sentence": "Você {blank} o novo produto nesta [semana].",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -138,7 +138,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} uma nova coleção de roupas no verão.",
+      "sentence": "João {blank} uma nova coleção de [roupas|roupa] no [verão].",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -147,7 +147,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} um aplicativo de sucesso atualmente.",
+      "sentence": "Eles {blank} um aplicativo novo todo [ano].",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -156,7 +156,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} a iniciativa juntos.",
+      "sentence": "Maria e eu {blank} a [iniciativa] juntos.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua equipe {blank} um serviço diferenciado na próxima reunião.",
+      "sentence": "Você e sua [equipe] {blank} um serviço diferenciado na próxima reunião.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Minha amiga {blank} um curso online agora.",
+      "sentence": "Minha amiga {blank} um [curso] online agora.",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -183,7 +183,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} novidades empolgantes para os clientes.",
+      "sentence": "Nós {blank} novidades empolgantes para os [clientes|cliente].",
       "verb": "lançar",
       "tense": "presente",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Nós {blank} um novo produto na última reunião.",
+      "sentence": "Nós {blank} um novo produto na última [reunião].",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} a campanha de marketing ontem.",
+      "sentence": "Ela {blank} a [campanha] de marketing ontem.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} a atualização do software antes do prazo.",
+      "sentence": "Você {blank} a atualização do software antes do [prazo].",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o livro novo na feira.",
+      "sentence": "Eu {blank} o [livro] novo na feira.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} o filme no final do mês passado.",
+      "sentence": "Eles {blank} o [filme] no final do mês passado.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} a sua nova coleção de arte na última semana.",
+      "sentence": "João {blank} a sua nova coleção de arte na última [semana].",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} a nova versão do aplicativo recentemente.",
+      "sentence": "Vocês {blank} a nova [versão] do [aplicativo] recentemente.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria e eu {blank} nosso projeto juntos no semestre passado.",
+      "sentence": "Maria e eu {blank} nosso projeto juntos no [semestre] passado.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu e você {blank} a nova ideia na reunião anterior.",
+      "sentence": "Eu e você {blank} a nova [ideia] na reunião anterior.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Elas {blank} a nova linha de roupas no desfile.",
+      "sentence": "Elas {blank} a nova linha de [roupas|roupa] no desfile.",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [

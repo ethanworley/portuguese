@@ -2,7 +2,7 @@
   "verb": "ajudar",
   "problems": [
     {
-      "sentence": "Eu {blank} meu irmão a fazer o dever de casa.",
+      "sentence": "Eu {blank} meu irmão a fazer o [dever] de casa.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os amigos sempre que pode.",
+      "sentence": "Ela {blank} os [amigos|amigo] sempre que pode.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} nossos colegas em projetos na escola.",
+      "sentence": "Nós {blank} nossos colegas em projetos na [escola].",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a comunidade com ações voluntárias.",
+      "sentence": "Você {blank} a [comunidade] com ações voluntárias.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} as crianças no esporte.",
+      "sentence": "Eles {blank} as [crianças|criança] no esporte.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} sua mãe nas tarefas de casa.",
+      "sentence": "João {blank} sua mãe nas [tarefas|tarefa] de casa.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} um ao outro em momentos difíceis.",
+      "sentence": "Maria e eu {blank} um ao outro em momentos [difíceis|difícil].",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e sua amiga {blank} o time durante o campeonato.",
+      "sentence": "Você e sua amiga {blank} o [time] durante o campeonato.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "As professoras {blank} os alunos a estudar para as provas.",
+      "sentence": "As professoras {blank} os alunos a [estudar] para as [provas|prova].",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} a equipe a alcançar suas metas.",
+      "sentence": "Ele {blank} a [equipe] a alcançar suas metas.",
       "verb": "ajudar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} meu amigo a terminar o projeto.",
+      "sentence": "Eu {blank} meu [amigo] a terminar o projeto.",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} seus colegas com a tarefa difícil.",
+      "sentence": "Ela {blank} seus colegas com a [tarefa] difícil.",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} na organização do evento.",
+      "sentence": "Nós {blank} na organização do [evento].",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sua mãe a cozinhar no domingo passado.",
+      "sentence": "Você {blank} sua [mãe] a cozinhar no domingo passado.",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os alunos {blank} o professor com a apresentação.",
+      "sentence": "Os [alunos|aluno] {blank} o [professor] com a apresentação.",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Maria {blank} João a estudar para o exame.",
+      "sentence": "Maria {blank} João a [estudar] para o [exame].",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e Ana {blank} nossos amigos na mudança.",
+      "sentence": "Eu e Ana {blank} nossos amigos na [mudança].",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a comunidade durante a arrecadação.",
+      "sentence": "Eles {blank} a comunidade durante a [arrecadação].",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} sua irmã com os preparativos.",
+      "sentence": "Você {blank} sua irmã com os [preparativos|preparativo].",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} nosso vizinho a consertar o carro.",
+      "sentence": "Nós {blank} nosso vizinho a consertar o [carro].",
       "verb": "ajudar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} você com a lição de casa amanhã.",
+      "sentence": "Eu {blank} você com a lição de [casa] amanhã.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} os amigos a organizar a festa no próximo mês.",
+      "sentence": "Ela {blank} os [amigos|amigo] a organizar a festa no próximo mês.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o time a vencer o campeonato na próxima semana.",
+      "sentence": "Nós {blank} o [time] a vencer o campeonato na próxima semana.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o professor com a apresentação amanhã.",
+      "sentence": "Vocês {blank} o [professor] com a apresentação amanhã.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João e Maria {blank} os vizinhos a limpar o parque neste sábado.",
+      "sentence": "João e Maria {blank} os vizinhos a limpar o [parque] neste sábado.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} seus colegas com o projeto na próxima aula.",
+      "sentence": "Você {blank} seus colegas com o projeto na próxima [aula].",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} os alunos a estudar para a prova na próxima semana.",
+      "sentence": "Eu e você {blank} os alunos a [estudar] para a [prova] na próxima semana.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} o irmão mais novo a aprender a andar de bicicleta na próxima semana.",
+      "sentence": "Ela {blank} o irmão mais novo a aprender a andar de bicicleta na próxima [semana].",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Os professores {blank} os alunos a se prepararem para o exame no mês que vem.",
+      "sentence": "Os [professores|professor] {blank} os alunos a se prepararem para o [exame] no mês que vem.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos {blank} sua mãe a fazer o jantar na próxima quarta-feira.",
+      "sentence": "Carlos {blank} sua mãe a fazer o [jantar] na próxima quarta-feira.",
       "verb": "ajudar",
       "tense": "futuro",
       "answers": [

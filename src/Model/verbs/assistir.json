@@ -2,7 +2,7 @@
   "verb": "assistir",
   "problems": [
     {
-      "sentence": "Eu {blank} ao filme que você recomendou.",
+      "sentence": "Eu {blank} ao [filme] que você recomendou.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} uma série incrível no fim de semana.",
+      "sentence": "Ela {blank} uma série incrível no fim de [semana].",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} à peça de teatro na sexta-feira passada.",
+      "sentence": "Nós {blank} à [peça de teatro] na sexta-feira passada.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ao documentário que passou na TV?",
+      "sentence": "Você {blank} ao [documentário] que passou na TV?",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Meus amigos {blank} a final do campeonato juntos.",
+      "sentence": "Meus [amigos|amigo] {blank} a final do campeonato juntos.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} ao jogo do seu time favorito.",
+      "sentence": "João {blank} ao [jogo] do seu [time] favorito.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} às aulas online durante a pandemia.",
+      "sentence": "Nós {blank} às [aulas|aula] online durante a pandemia.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} o curso de culinária no mês passado.",
+      "sentence": "Você e eu {blank} o [curso] de culinária no mês passado.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As crianças {blank} ao filme de animação ontem.",
+      "sentence": "As [crianças|criança] {blank} ao [filme] de animação ontem.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana {blank} a série nova e adorou.",
+      "sentence": "Ana {blank} a [série] nova e adorou.",
       "verb": "assistir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} ao filme no próximo sábado.",
+      "sentence": "Nós {blank} ao [filme] no próximo sábado.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} ao concerto no próximo mês.",
+      "sentence": "Eles {blank} ao [concerto] no próximo mês.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -122,7 +122,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} aquele filme na próxima semana.",
+      "sentence": "Eu {blank} aquele [filme] na próxima semana.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -132,7 +132,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Maria {blank} à aula de dança na sexta-feira.",
+      "sentence": "Maria {blank} à [aula] de dança na sexta-feira.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você e eu {blank} juntos ao programa na terça-feira.",
+      "sentence": "Você e eu {blank} juntos ao [programa] na terça-feira.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João {blank} à partida de futebol no próximo domingo.",
+      "sentence": "João {blank} à partida de [futebol] no próximo domingo.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e Pedro {blank} ao show na próxima semana.",
+      "sentence": "Ana e Pedro {blank} ao [show] na próxima semana.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -172,7 +172,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} à conferência no próximo mês.",
+      "sentence": "Vocês {blank} à [conferência] no próximo mês.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e minha irmã {blank} a nova série na plataforma de streaming.",
+      "sentence": "Eu e minha irmã {blank} a nova [série] na plataforma de streaming.",
       "verb": "assistir",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} todos os episódios da série nova.",
+      "sentence": "Eu {blank} todos os [episódios|episódio] da série nova.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a aula de matemática todas as segundas.",
+      "sentence": "Ela {blank} a [aula] de matemática todas as segundas.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o filme no cinema hoje à noite.",
+      "sentence": "Nós {blank} o [filme] no [cinema] hoje à noite.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} ao meu podcast frequentemente.",
+      "sentence": "Você {blank} ao meu podcast [frequentemente].",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} os jogos do campeonato todos os sábados.",
+      "sentence": "Eles {blank} os [jogos|jogo] do campeonato todos os sábados.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Carlos e eu {blank} à conferência online neste mês.",
+      "sentence": "Carlos e eu {blank} à [conferência] online neste mês.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Maria e você {blank} ao espetáculo de dança amanhã.",
+      "sentence": "Maria e você {blank} ao espetáculo de dança [amanhã].",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} às notícias pela manhã todos os dias.",
+      "sentence": "Você {blank} às [notícias|notícia] pela [manhã] todos os dias.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "A gente {blank} ao documentário sobre natureza hoje.",
+      "sentence": "A gente {blank} ao [documentário] sobre [natureza] hoje.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [
@@ -273,7 +273,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Seu pai {blank} os jogos de futebol todos os domingos.",
+      "sentence": "Seu pai {blank} os [jogos|jogo] de [futebol] todos os domingos.",
       "verb": "assistir",
       "tense": "presente",
       "answers": [

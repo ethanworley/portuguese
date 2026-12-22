@@ -2,7 +2,7 @@
   "verb": "participar",
   "problems": [
     {
-      "sentence": "Eu {blank} da reunião todos os dias.",
+      "sentence": "Eu {blank} da reunião todos os [dias|dia].",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} do projeto em equipe neste semestre.",
+      "sentence": "Você {blank} do projeto em [equipe] neste [semestre].",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} de várias competições de dança.",
+      "sentence": "Ela {blank} de várias [competições|competição] de dança.",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} de festas todos os anos.",
+      "sentence": "Nós {blank} de festas todos os [anos|ano].",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} do programa de intercâmbio.",
+      "sentence": "Eles {blank} do [programa] de [intercâmbio].",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} da reunião online semanalmente.",
+      "sentence": "João {blank} da [reunião] online semanalmente.",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} do projeto de voluntariado.",
+      "sentence": "Ana e eu {blank} do [projeto] de voluntariado.",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} do torneio de xadrez no próximo mês.",
+      "sentence": "Vocês {blank} do [torneio] de xadrez no próximo mês.",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -74,7 +74,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Meu irmão {blank} do campeonato de futebol.",
+      "sentence": "Meu irmão {blank} do campeonato de [futebol].",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} da conferência sobre tecnologia.",
+      "sentence": "Eu e você {blank} da [conferência] sobre [tecnologia].",
       "verb": "participar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} da reunião ontem à tarde.",
+      "sentence": "Eu {blank} da reunião [ontem] à tarde.",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} do evento especial na escola.",
+      "sentence": "Ela {blank} do evento [especial] na escola.",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} da festa de aniversário do Lucas.",
+      "sentence": "Nós {blank} da festa de [aniversário] do Lucas.",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} do campeonato na semana passada.",
+      "sentence": "Vocês {blank} do campeonato na [semana] passada.",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ele {blank} da corrida no sábado.",
+      "sentence": "Ele {blank} da corrida no [sábado].",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} da conferência online organizada pela faculdade.",
+      "sentence": "Você {blank} da [conferência] online organizada pela [faculdade].",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} do projeto de grupo.",
+      "sentence": "Maria e eu {blank} do projeto de [grupo].",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os alunos {blank} do passeio escolar na última semana.",
+      "sentence": "Os [alunos|aluno] {blank} do [passeio] escolar na última semana.",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} da reunião com os pais.",
+      "sentence": "João {blank} da reunião com os [pais].",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} deste importante debate.",
+      "sentence": "Eu e você {blank} deste importante [debate].",
       "verb": "participar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} da reunião amanhã.",
+      "sentence": "Eu {blank} da [reunião] amanhã.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Você {blank} do projeto com a equipe na próxima semana.",
+      "sentence": "Você {blank} do projeto com a [equipe] na próxima semana.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} da conferência no mês que vem.",
+      "sentence": "Nós {blank} da [conferência] no mês que vem.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} da competição de dança na primavera.",
+      "sentence": "Ela {blank} da [competição] de dança na [primavera].",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} da festa de aniversário do Pedro na sexta.",
+      "sentence": "Eles {blank} da festa de [aniversário] do Pedro na sexta.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} da seletiva de futebol na próxima terça.",
+      "sentence": "Você {blank} da seletiva de [futebol] na próxima terça.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} da reunião de pais na [quinta-feira].",
+      "sentence": "Eu e você {blank} da reunião de [pais] na [quinta-feira].",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Os alunos {blank} da feira de ciências este ano.",
+      "sentence": "Os [alunos|aluno] {blank} da feira de ciências este ano.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} do workshop sobre tecnologia amanhã.",
+      "sentence": "Ela e eu {blank} do workshop sobre [tecnologia] amanhã.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} da discussão sobre mudanças climáticas na próxima reunião.",
+      "sentence": "Eles {blank} da discussão sobre [mudanças|mudança] climáticas na próxima reunião.",
       "verb": "participar",
       "tense": "futuro",
       "answers": [
