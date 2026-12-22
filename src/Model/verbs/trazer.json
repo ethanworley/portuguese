@@ -110,7 +110,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} meu [almoço] para o trabalho ontem.",
+      "sentence": "Eu {blank} o [livro] errado para a [aula] de hoje.",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} [sobremesa] para a festa na semana passada.",
+      "sentence": "Ela {blank} o [bebê] para conhecer os [avós].",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os materiais para a [aula] ontem.",
+      "sentence": "Nós {blank} [flores|flor] do [jardim] para a mesa.",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -137,7 +137,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} os [documentos|documento] necessários ontem.",
+      "sentence": "Os [convidados|convidado] {blank} [presentes|presente] demais para o [aniversário].",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -146,7 +146,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} seu computador para a reunião [ontem]?",
+      "sentence": "Você {blank} o [laptop] para a [reunião] de ontem?",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro {blank} os [jogos|jogo] para o [encontro] no sábado passado.",
+      "sentence": "O [entregador] {blank} a pizza fria.",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -164,7 +164,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} [ideias|ideia] novas para o projeto na última reunião.",
+      "sentence": "Nós {blank} uma [planta] para o [escritório] novo.",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -173,7 +173,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} alegria para a casa ontem.",
+      "sentence": "Meus [pais] {blank} [frutas|fruta] do sítio.",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} as bebidas para o [churrasco] no domingo.",
+      "sentence": "Nós {blank} [cadeiras|cadeira] extras para o [piquenique].",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -191,7 +191,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João e Maria {blank} [música] para animar a festa ontem à [noite].",
+      "sentence": "As [chuvas|chuva] {blank} muitos [problemas|problema] para a [cidade].",
       "verb": "trazer",
       "tense": "pretérito perfeito",
       "answers": [
@@ -218,7 +218,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eu {blank} meu [almoço] para o trabalho amanhã.",
+      "sentence": "Eu {blank} meu [cachorro] para a [praia] no sábado.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} [sobremesa] para a festa.",
+      "sentence": "Ela {blank} o [contrato] assinado na segunda-feira.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -238,7 +238,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os materiais para a [aula] amanhã.",
+      "sentence": "Nós {blank} [pudim] para a [sobremesa] de domingo.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -248,7 +248,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} os [documentos|documento] necessários amanhã.",
+      "sentence": "Os [alunos|aluno] {blank} [material] reciclado para a aula de arte.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -258,7 +258,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} seu [computador] para a [reunião] amanhã?",
+      "sentence": "Você {blank} seus [filhos|filho] para a [festa]?",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -268,7 +268,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Pedro {blank} os [jogos|jogo] para o [encontro] no sábado.",
+      "sentence": "O novo [diretor] {blank} muitas [mudanças|mudança] para a [empresa].",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -278,7 +278,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} [ideias|ideia] novas para o projeto.",
+      "sentence": "Nós {blank} [lanches|lanche] para a [trilha].",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -288,7 +288,7 @@
       "person": "nós"
     },
     {
-      "sentence": "As [crianças|criança] {blank} alegria para a casa amanhã.",
+      "sentence": "Meus [avós] {blank} [doces|doce] caseiros para o Natal.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -298,7 +298,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} as bebidas para o [churrasco] no domingo.",
+      "sentence": "Nós {blank} os [documentos|documento] na próxima [consulta].",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
@@ -308,7 +308,7 @@
       "person": "nós"
     },
     {
-      "sentence": "João e Maria {blank} [música] para animar a festa amanhã à [noite].",
+      "sentence": "As [férias] {blank} mais [energia] para a equipe.",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [
