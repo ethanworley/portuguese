@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o que eu tenho a dizer na próxima [reunião]?",
+      "sentence": "Vocês {blank} o que eu tenho a [dizer] na próxima [reunião]?",
       "verb": "ouvir",
       "tense": "futuro",
       "answers": [

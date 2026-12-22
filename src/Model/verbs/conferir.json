@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os detalhes do [projeto] juntos.",
+      "sentence": "Nós {blank} os [detalhes|detalhe] do [projeto] juntos.",
       "verb": "conferir",
       "tense": "pretérito perfeito",
       "answers": [

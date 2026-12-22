@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} os recursos do [projeto] de forma eficiente.",
+      "sentence": "Você {blank} os [recursos|recurso] do [projeto] de forma [eficiente].",
       "verb": "usar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} as melhores práticas na nossa [reunião].",
+      "sentence": "Eu e você {blank} as melhores [práticas|prática] na nossa [reunião].",
       "verb": "usar",
       "tense": "futuro",
       "answers": [

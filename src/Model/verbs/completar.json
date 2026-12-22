@@ -11,7 +11,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o [projeto] com sucesso.",
+      "sentence": "Ela {blank} o [projeto] com [sucesso].",
       "verb": "completar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} as etapas do [projeto] juntos.",
+      "sentence": "João e eu {blank} as [etapas|etapa] do [projeto] juntos.",
       "verb": "completar",
       "tense": "futuro",
       "answers": [

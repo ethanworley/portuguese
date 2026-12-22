@@ -252,7 +252,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a [reunião] na próxima sexta-feira.",
+      "sentence": "Vocês {blank} a [reunião] na próxima [sexta-feira].",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} uma parceria para o [projeto].",
+      "sentence": "Eu e você {blank} uma [parceria] para o [projeto].",
       "verb": "fazer",
       "tense": "futuro",
       "answers": [

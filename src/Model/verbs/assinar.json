@@ -122,7 +122,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o acordo na próxima [reunião].",
+      "sentence": "Nós {blank} o [acordo] na próxima [reunião].",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} o novo [projeto] em breve.",
+      "sentence": "João e eu {blank} o novo [projeto] [em breve].",
       "verb": "assinar",
       "tense": "futuro",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o acordo na próxima [reunião].",
+      "sentence": "Nós {blank} o [acordo] na próxima [reunião].",
       "verb": "assinar",
       "tense": "presente",
       "answers": [

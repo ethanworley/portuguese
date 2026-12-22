@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} de opinião na próxima [reunião].",
+      "sentence": "Você e eu {blank} de [opinião] na próxima [reunião].",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} de estratégia para o [projeto] logo.",
+      "sentence": "Vocês {blank} de [estratégia] para o [projeto] logo.",
       "verb": "mudar",
       "tense": "futuro",
       "answers": [

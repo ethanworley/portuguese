@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} as [reuniões|reunião] sem propósito.",
+      "sentence": "Eu e você {blank} as [reuniões|reunião] sem [propósito].",
       "verb": "odiar",
       "tense": "futuro",
       "answers": [

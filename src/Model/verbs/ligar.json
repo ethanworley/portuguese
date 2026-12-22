@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu e você {blank} para confirmar a [reunião].",
+      "sentence": "Eu e você {blank} para [confirmar] a [reunião].",
       "verb": "ligar",
       "tense": "presente",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} para confirmar a [reunião].",
+      "sentence": "Eles {blank} para [confirmar] a [reunião].",
       "verb": "ligar",
       "tense": "pretérito perfeito",
       "answers": [

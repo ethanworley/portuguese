@@ -172,7 +172,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela {blank} um prato vegetariano para a [reunião].",
+      "sentence": "Ela {blank} um [prato] [vegetariano] para a [reunião].",
       "verb": "cozinhar",
       "tense": "futuro",
       "answers": [

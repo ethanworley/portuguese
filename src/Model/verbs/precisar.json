@@ -2,7 +2,7 @@
   "verb": "precisar",
   "problems": [
     {
-      "sentence": "Eu {blank} de ajuda para terminar o [projeto].",
+      "sentence": "Eu {blank} de [ajuda] para terminar o [projeto].",
       "verb": "precisar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} de ajuda para terminar o [projeto].",
+      "sentence": "Eu {blank} de [ajuda] para terminar o [projeto].",
       "verb": "precisar",
       "tense": "pretérito perfeito",
       "answers": [

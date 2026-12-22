@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} os arquivos na próxima [reunião].",
+      "sentence": "Nós {blank} os [arquivos|arquivo] na próxima [reunião].",
       "verb": "arrumar",
       "tense": "futuro",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} os materiais para o [projeto].",
+      "sentence": "Vocês {blank} os [materiais|material] para o [projeto].",
       "verb": "arrumar",
       "tense": "pretérito perfeito",
       "answers": [

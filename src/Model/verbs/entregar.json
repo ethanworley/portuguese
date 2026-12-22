@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} os formulários preenchidos para a [reunião].",
+      "sentence": "Eles {blank} os [formulários|formulário] [preenchidos|preenchido] para a [reunião].",
       "verb": "entregar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -119,7 +119,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} sempre seus [projetos|projeto] a tempo.",
+      "sentence": "Você {blank} sempre seus [projetos|projeto] [a tempo].",
       "verb": "entregar",
       "tense": "presente",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} o feedback sobre o [projeto].",
+      "sentence": "Vocês {blank} o [feedback] sobre o [projeto].",
       "verb": "entregar",
       "tense": "futuro",
       "answers": [

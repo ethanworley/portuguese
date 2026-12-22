@@ -2,7 +2,7 @@
   "verb": "admitir",
   "problems": [
     {
-      "sentence": "Eu {blank} o meu erro durante a [reunião].",
+      "sentence": "Eu {blank} o meu [erro] durante a [reunião].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João {blank} sua participação no [projeto].",
+      "sentence": "João {blank} sua [participação] no [projeto].",
       "verb": "admitir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} as falhas do [projeto].",
+      "sentence": "Você {blank} as [falhas|falha] do [projeto].",
       "verb": "admitir",
       "tense": "presente",
       "answers": [

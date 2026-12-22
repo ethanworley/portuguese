@@ -29,7 +29,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} juntos para concluir o [projeto].",
+      "sentence": "Nós {blank} juntos para [concluir] o [projeto].",
       "verb": "trabalhar",
       "tense": "presente",
       "answers": [
@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} em um [projeto] importante.",
+      "sentence": "João e eu {blank} em um [projeto] [importante].",
       "verb": "trabalhar",
       "tense": "presente",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} em um [projeto] importante na próxima semana.",
+      "sentence": "Eu {blank} em um [projeto] [importante] na próxima semana.",
       "verb": "trabalhar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela e eu {blank} em um [projeto] sustentável no futuro.",
+      "sentence": "Ela e eu {blank} em um [projeto] [sustentável] no futuro.",
       "verb": "trabalhar",
       "tense": "futuro",
       "answers": [

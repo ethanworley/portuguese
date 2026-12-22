@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um copo de água antes da [reunião].",
+      "sentence": "Eu {blank} um [copo] de água antes da [reunião].",
       "verb": "beber",
       "tense": "futuro",
       "answers": [

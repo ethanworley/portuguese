@@ -315,13 +315,6 @@
         "description": "To show or expose something to someone."
       }
     },
-    "voluntariar": {
-      "description": "Oferecer-se para fazer algo sem obrigação.",
-      "en": {
-        "translation": "to volunteer",
-        "description": "To offer oneself to do something without obligation."
-      }
-    },
     "precisar": {
       "description": "Necessitar de algo ou alguém.",
       "en": {
@@ -835,6 +828,13 @@
         "description": "A place where airplanes land and take off."
       }
     },
+    "agenda": {
+      "description": "Lista de compromissos.",
+      "en": {
+        "translation": "schedule / planner",
+        "description": "A list of appointments."
+      }
+    },
     "agora": {
       "description": "Neste momento.",
       "en": {
@@ -1059,6 +1059,13 @@
         "description": "The topic of a conversation."
       }
     },
+    "atenção": {
+      "description": "Foco da mente em algo.",
+      "en": {
+        "translation": "attention",
+        "description": "Focusing the mind on something."
+      }
+    },
     "atividade": {
       "description": "Algo que se faz.",
       "en": {
@@ -1185,6 +1192,13 @@
         "description": "A very young child."
       }
     },
+    "benefício": {
+      "description": "Vantagem ou ganho.",
+      "en": {
+        "translation": "benefit",
+        "description": "An advantage or gain."
+      }
+    },
     "biblioteca": {
       "description": "Local onde se colecionam e guardam livros e outros materiais para leitura ou consulta.",
       "en": {
@@ -1309,6 +1323,13 @@
       "en": {
         "translation": "campaign",
         "description": "A set of organized actions with a specific goal, usually over a certain period."
+      }
+    },
+    "cancelado": {
+      "description": "Que não vai mais acontecer.",
+      "en": {
+        "translation": "canceled",
+        "description": "No longer going to happen."
       }
     },
     "cansado": {
@@ -1479,6 +1500,13 @@
         "description": "A person who purchases products or services; customer."
       }
     },
+    "clássico": {
+      "description": "Obra conhecida e admirada há muito tempo.",
+      "en": {
+        "translation": "classic",
+        "description": "A long-known and admired work."
+      }
+    },
     "colaboração": {
       "description": "Trabalho feito em conjunto.",
       "en": {
@@ -1612,6 +1640,13 @@
         "description": "A live musical performance."
       }
     },
+    "conclusão": {
+      "description": "Fim de algo; ideia final a que se chega.",
+      "en": {
+        "translation": "conclusion",
+        "description": "The end of something; the final idea one reaches."
+      }
+    },
     "concurso": {
       "description": "Competição ou seleção entre candidatos para um prêmio, cargo ou reconhecimento.",
       "en": {
@@ -1631,6 +1666,13 @@
       "en": {
         "translation": "conference",
         "description": "A formal meeting for discussion or presentation on a specific topic; congress."
+      }
+    },
+    "confirmar": {
+      "description": "Dizer com certeza que algo está certo ou vai acontecer.",
+      "en": {
+        "translation": "to confirm",
+        "description": "To state for sure that something is correct or will happen."
       }
     },
     "conflito": {
@@ -1787,6 +1829,13 @@
         "description": "Information or elements used as a basis for calculation, analysis, or decision-making."
       }
     },
+    "data": {
+      "description": "Dia marcado para algo.",
+      "en": {
+        "translation": "date",
+        "description": "The day set for something."
+      }
+    },
     "debate": {
       "description": "Discussão organizada sobre um tema.",
       "en": {
@@ -1864,6 +1913,13 @@
         "description": "The moment of saying goodbye."
       }
     },
+    "detalhe": {
+      "description": "Pequena parte de algo.",
+      "en": {
+        "translation": "detail",
+        "description": "A small part of something."
+      }
+    },
     "dever": {
       "description": "Tarefa ou obrigação que deve ser cumprida; responsabilidade.",
       "en": {
@@ -1911,6 +1967,13 @@
       "en": {
         "translation": "money",
         "description": "Coins and bills used to pay."
+      }
+    },
+    "diretor": {
+      "description": "Pessoa que dirige uma empresa ou escola.",
+      "en": {
+        "translation": "director / principal",
+        "description": "A person who runs a company or school."
       }
     },
     "diretriz": {
@@ -2032,11 +2095,32 @@
         "description": "To spend less; to keep money."
       }
     },
+    "eficiente": {
+      "description": "Que faz bem algo sem desperdício.",
+      "en": {
+        "translation": "efficient",
+        "description": "Doing something well without waste."
+      }
+    },
     "elevador": {
       "description": "Cabine que transporta pessoas entre andares.",
       "en": {
         "translation": "elevator",
         "description": "A cabin that carries people between floors."
+      }
+    },
+    "em andamento": {
+      "description": "Que está acontecendo, ainda não terminado.",
+      "en": {
+        "translation": "underway",
+        "description": "Happening, not yet finished."
+      }
+    },
+    "em breve": {
+      "description": "Daqui a pouco tempo.",
+      "en": {
+        "translation": "soon",
+        "description": "In a short time."
       }
     },
     "em público": {
@@ -2121,6 +2205,13 @@
       "en": {
         "translation": "understanding",
         "description": "Comprehension or agreement between people."
+      }
+    },
+    "entrega": {
+      "description": "Ato de entregar algo; prazo final de um trabalho.",
+      "en": {
+        "translation": "delivery / handoff",
+        "description": "The act of handing something over; a work deadline."
       }
     },
     "entregador": {
@@ -2298,6 +2389,13 @@
         "description": "The activity of learning or researching a subject; the act of studying."
       }
     },
+    "etapa": {
+      "description": "Cada fase de um processo.",
+      "en": {
+        "translation": "stage / step",
+        "description": "Each phase of a process."
+      }
+    },
     "europa": {
       "description": "Continente localizado no hemisfério norte, composto por diversos países com rica história e cultura.",
       "en": {
@@ -2422,6 +2520,13 @@
       "en": {
         "translation": "phase",
         "description": "A stage of a process."
+      }
+    },
+    "feedback": {
+      "description": "Opinião sobre um trabalho, para ajudar a melhorá-lo.",
+      "en": {
+        "translation": "feedback",
+        "description": "An opinion on a piece of work, meant to help improve it."
       }
     },
     "feijoada": {
@@ -2683,6 +2788,13 @@
         "description": "The study of past events; also a tale."
       }
     },
+    "hoje": {
+      "description": "No dia atual.",
+      "en": {
+        "translation": "today",
+        "description": "On the current day."
+      }
+    },
     "hoje à noite": {
       "description": "Período do dia correspondente à noite de hoje.",
       "en": {
@@ -2702,13 +2814,6 @@
       "en": {
         "translation": "time / schedule",
         "description": "The set time for something to happen."
-      }
-    },
-    "hospital": {
-      "description": "Instituição destinada ao tratamento médico e cuidados de saúde de doentes e feridos.",
-      "en": {
-        "translation": "hospital",
-        "description": "Institution dedicated to medical treatment and healthcare of the sick and injured."
       }
     },
     "hotel": {
@@ -2739,6 +2844,13 @@
         "description": "A situation where no progress is possible; a deadlock or stalemate in a negotiation or process."
       }
     },
+    "importante": {
+      "description": "Que tem muito valor ou relevância.",
+      "en": {
+        "translation": "important",
+        "description": "Having great value or relevance."
+      }
+    },
     "imposto": {
       "description": "Valor pago obrigatoriamente ao governo.",
       "en": {
@@ -2765,6 +2877,13 @@
       "en": {
         "translation": "childish",
         "description": "Related to children or childhood; characteristic of a child."
+      }
+    },
+    "informado": {
+      "description": "Que tem conhecimento sobre algo.",
+      "en": {
+        "translation": "informed",
+        "description": "Having knowledge about something."
       }
     },
     "informação": {
@@ -2816,6 +2935,13 @@
         "description": "A period of study or work in another country."
       }
     },
+    "interessante": {
+      "description": "Que desperta interesse.",
+      "en": {
+        "translation": "interesting",
+        "description": "Arousing interest."
+      }
+    },
     "interesse": {
       "description": "Vontade de saber ou participar.",
       "en": {
@@ -2835,6 +2961,13 @@
       "en": {
         "translation": "investment",
         "description": "The use of money to gain future profit."
+      }
+    },
+    "investir": {
+      "description": "Aplicar dinheiro ou esforço esperando retorno.",
+      "en": {
+        "translation": "to invest",
+        "description": "To put in money or effort expecting a return."
       }
     },
     "irmão": {
@@ -3152,6 +3285,13 @@
         "description": "The planet Earth; the totality of human beings, their societies, and cultures."
       }
     },
+    "mural": {
+      "description": "Quadro na parede para afixar avisos e trabalhos.",
+      "en": {
+        "translation": "bulletin board",
+        "description": "A board on the wall for posting notices and work."
+      }
+    },
     "museu": {
       "description": "Instituição que conserva, estuda e expõe coleções de arte, ciência ou outros objetos de valor.",
       "en": {
@@ -3306,6 +3446,13 @@
         "description": "A product at a reduced price."
       }
     },
+    "online": {
+      "description": "Conectado à internet; pela internet.",
+      "en": {
+        "translation": "online",
+        "description": "Connected to the internet; over the internet."
+      }
+    },
     "ontem": {
       "description": "O dia imediatamente anterior ao dia de hoje.",
       "en": {
@@ -3390,6 +3537,13 @@
         "description": "A part of a divided payment."
       }
     },
+    "parceria": {
+      "description": "Colaboração entre pessoas ou empresas.",
+      "en": {
+        "translation": "partnership",
+        "description": "Collaboration between people or companies."
+      }
+    },
     "parede": {
       "description": "Estrutura vertical que divide ou fecha um espaço.",
       "en": {
@@ -3411,6 +3565,13 @@
         "description": "A green area intended for leisure, recreation, and sports activities."
       }
     },
+    "participação": {
+      "description": "Ato de tomar parte em algo.",
+      "en": {
+        "translation": "participation",
+        "description": "The act of taking part in something."
+      }
+    },
     "partir": {
       "description": "Deixar um lugar para ir a outro.",
       "en": {
@@ -3425,6 +3586,13 @@
         "description": "Leisure activity involving walking or traveling for pleasure; excursion."
       }
     },
+    "passo": {
+      "description": "Movimento ao andar; etapa de um processo.",
+      "en": {
+        "translation": "step",
+        "description": "A movement when walking; a stage in a process."
+      }
+    },
     "país": {
       "description": "Nação com seu próprio governo, ocupando um território específico.",
       "en": {
@@ -3437,6 +3605,13 @@
       "en": {
         "translation": "bricklayer / builder",
         "description": "A worker who builds with bricks and cement."
+      }
+    },
+    "pendente": {
+      "description": "Que ainda não foi resolvido.",
+      "en": {
+        "translation": "pending",
+        "description": "Not yet resolved."
       }
     },
     "pendência": {
@@ -3479,6 +3654,13 @@
       "en": {
         "translation": "research",
         "description": "A detailed investigation or study on a topic."
+      }
+    },
+    "pessoa": {
+      "description": "Ser humano.",
+      "en": {
+        "translation": "person",
+        "description": "A human being."
       }
     },
     "petição": {
@@ -3586,6 +3768,13 @@
         "description": "Matters of government and society."
       }
     },
+    "ponto de vista": {
+      "description": "Modo de ver uma questão.",
+      "en": {
+        "translation": "point of view",
+        "description": "A way of seeing an issue."
+      }
+    },
     "pontual": {
       "description": "Que chega na hora certa.",
       "en": {
@@ -3642,6 +3831,13 @@
         "description": "A set period of time for completing a task or fulfilling an obligation."
       }
     },
+    "preenchido": {
+      "description": "Completado com as informações pedidas.",
+      "en": {
+        "translation": "filled out",
+        "description": "Completed with the requested information."
+      }
+    },
     "preocupação": {
       "description": "Sentimento de inquietação sobre algo.",
       "en": {
@@ -3675,6 +3871,13 @@
       "en": {
         "translation": "spring",
         "description": "The season after winter, characterized by mild weather and blooming."
+      }
+    },
+    "prioridade": {
+      "description": "O que vem em primeiro lugar.",
+      "en": {
+        "translation": "priority",
+        "description": "What comes first."
       }
     },
     "problema": {
@@ -3740,6 +3943,13 @@
         "description": "Writing instructions for computers."
       }
     },
+    "progresso": {
+      "description": "Avanço em direção a um objetivo.",
+      "en": {
+        "translation": "progress",
+        "description": "Advancement toward a goal."
+      }
+    },
     "projeto": {
       "description": "Plano detalhado para realizar ou desenvolver algo.",
       "en": {
@@ -3766,6 +3976,13 @@
       "en": {
         "translation": "owner / landlord",
         "description": "The owner of something, such as a property."
+      }
+    },
+    "propósito": {
+      "description": "Objetivo ou intenção.",
+      "en": {
+        "translation": "purpose",
+        "description": "An aim or intention."
       }
     },
     "prova": {
@@ -3852,6 +4069,13 @@
         "description": "The room where you sleep."
       }
     },
+    "questão": {
+      "description": "Assunto a ser resolvido; pergunta.",
+      "en": {
+        "translation": "issue / question",
+        "description": "A matter to be resolved; a question."
+      }
+    },
     "quinta-feira": {
       "description": "Quinto dia da semana, após a quarta-feira e antes da sexta-feira.",
       "en": {
@@ -3913,6 +4137,13 @@
       "en": {
         "translation": "to recover",
         "description": "To return to a normal state; to regain."
+      }
+    },
+    "recurso": {
+      "description": "Meio disponível, como dinheiro ou material.",
+      "en": {
+        "translation": "resource",
+        "description": "An available means, such as money or materials."
       }
     },
     "rede social": {
@@ -4076,13 +4307,6 @@
         "description": "A cold dish of greens and vegetables."
       }
     },
-    "sangue": {
-      "description": "Líquido vital que circula nas veias e artérias dos seres vivos, responsável pelo transporte de nutrientes e oxigênio.",
-      "en": {
-        "translation": "blood",
-        "description": "The vital liquid circulating in the veins and arteries of living beings, responsible for transporting nutrients and oxygen."
-      }
-    },
     "sapato": {
       "description": "Calçado que cobre o pé, geralmente feito de couro, tecido ou material sintético, usado para proteção e conforto ao caminhar.",
       "en": {
@@ -4118,6 +4342,13 @@
         "description": "Emotional and psychological well-being."
       }
     },
+    "segunda-feira": {
+      "description": "Primeiro dia útil da semana, depois do domingo.",
+      "en": {
+        "translation": "Monday",
+        "description": "The first workday of the week, after Sunday."
+      }
+    },
     "segurança": {
       "description": "Estado de estar protegido contra perigos.",
       "en": {
@@ -4137,6 +4368,13 @@
       "en": {
         "translation": "week",
         "description": "A period of seven days, usually from Monday to Sunday."
+      }
+    },
+    "semanalmente": {
+      "description": "Uma vez por semana.",
+      "en": {
+        "translation": "weekly",
+        "description": "Once a week."
       }
     },
     "semestre": {
@@ -4286,6 +4524,20 @@
         "description": "Something unexpected that causes astonishment or admiration; event or action that surprises."
       }
     },
+    "sustentabilidade": {
+      "description": "Uso de recursos sem prejudicar o futuro.",
+      "en": {
+        "translation": "sustainability",
+        "description": "Using resources without harming the future."
+      }
+    },
+    "sustentável": {
+      "description": "Que não prejudica o meio ambiente a longo prazo.",
+      "en": {
+        "translation": "sustainable",
+        "description": "Not harming the environment in the long term."
+      }
+    },
     "sábado": {
       "description": "Sexto dia da semana, entre a sexta-feira e o domingo, geralmente associado ao descanso e lazer.",
       "en": {
@@ -4368,6 +4620,13 @@
       "en": {
         "translation": "terms of service",
         "description": "Rules a user accepts when using a service."
+      }
+    },
+    "terreno": {
+      "description": "Área de terra; preparo para algo começar.",
+      "en": {
+        "translation": "ground / groundwork",
+        "description": "A piece of land; the groundwork for something to begin."
       }
     },
     "terça-feira": {
@@ -4468,6 +4727,13 @@
         "description": "A narrow path in nature."
       }
     },
+    "trimestre": {
+      "description": "Período de três meses.",
+      "en": {
+        "translation": "quarter",
+        "description": "A period of three months."
+      }
+    },
     "tristeza": {
       "description": "Sentimento de infelicidade.",
       "en": {
@@ -4508,6 +4774,13 @@
       "en": {
         "translation": "utensil",
         "description": "An object used in the kitchen or for tasks."
+      }
+    },
+    "vegetariano": {
+      "description": "Sem carne.",
+      "en": {
+        "translation": "vegetarian",
+        "description": "Without meat."
       }
     },
     "verdade": {
@@ -4592,6 +4865,13 @@
       "en": {
         "translation": "victory",
         "description": "The act of winning."
+      }
+    },
+    "voluntariado": {
+      "description": "Trabalho feito sem pagamento para ajudar outros.",
+      "en": {
+        "translation": "volunteering",
+        "description": "Unpaid work done to help others."
       }
     },
     "voo": {

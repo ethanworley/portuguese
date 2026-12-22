@@ -222,7 +222,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} as novas regras na [reunião] de amanhã.",
+      "sentence": "Eles {blank} as novas [regras|regra] na [reunião] de amanhã.",
       "verb": "colocar",
       "tense": "futuro",
       "answers": [
@@ -262,7 +262,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Vocês {blank} os projetos no mural na próxima [reunião].",
+      "sentence": "Vocês {blank} os projetos no [mural] na próxima [reunião].",
       "verb": "colocar",
       "tense": "futuro",
       "answers": [

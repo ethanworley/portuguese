@@ -32,7 +32,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} revisar o [projeto] juntos.",
+      "sentence": "Nós {blank} [revisar] o [projeto] juntos.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [
@@ -52,7 +52,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} participar da [reunião] amanhã.",
+      "sentence": "João {blank} [participar] da [reunião] amanhã.",
       "verb": "dever",
       "tense": "futuro",
       "answers": [

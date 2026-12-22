@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} à conclusão do [projeto] na semana passada.",
+      "sentence": "Nós {blank} à [conclusão] do [projeto] na semana passada.",
       "verb": "chegar",
       "tense": "pretérito perfeito",
       "answers": [

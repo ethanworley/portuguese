@@ -56,7 +56,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} que a [reunião] foi cancelada.",
+      "sentence": "Nós {blank} que a [reunião] foi [cancelada|cancelado].",
       "verb": "saber",
       "tense": "pretérito perfeito",
       "answers": [

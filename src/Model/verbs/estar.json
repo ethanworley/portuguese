@@ -47,7 +47,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você e eu {blank} juntos na [reunião] de sexta-feira.",
+      "sentence": "Você e eu {blank} juntos na [reunião] de [sexta-feira].",
       "verb": "estar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} trabalhando no novo [projeto] hoje.",
+      "sentence": "Ela {blank} [trabalhando|trabalhar] no novo [projeto] hoje.",
       "verb": "estar",
       "tense": "presente",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Elas {blank} muito ocupadas com o novo [projeto].",
+      "sentence": "Elas {blank} muito [ocupadas|ocupado] com o novo [projeto].",
       "verb": "estar",
       "tense": "futuro",
       "answers": [

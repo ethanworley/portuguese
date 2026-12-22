@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} para a [reunião] na sexta-feira?",
+      "sentence": "Você {blank} para a [reunião] na [sexta-feira]?",
       "verb": "vir",
       "tense": "futuro",
       "answers": [

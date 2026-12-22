@@ -47,7 +47,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} na discussão sobre o [projeto].",
+      "sentence": "Vocês {blank} na [discussão] sobre o [projeto].",
       "verb": "entrar",
       "tense": "presente",
       "answers": [

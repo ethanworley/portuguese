@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o [projeto] com atenção.",
+      "sentence": "Nós {blank} o [projeto] com [atenção].",
       "verb": "analisar",
       "tense": "pretérito perfeito",
       "answers": [

@@ -52,7 +52,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} participar da [reunião] na próxima semana.",
+      "sentence": "Você {blank} [participar] da [reunião] na próxima semana.",
       "verb": "querer",
       "tense": "futuro",
       "answers": [
@@ -174,7 +174,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ela e eu {blank} participar do [projeto].",
+      "sentence": "Ela e eu {blank} [participar] do [projeto].",
       "verb": "querer",
       "tense": "presente",
       "answers": [

@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} como pessoas a cada [projeto] que fazem.",
+      "sentence": "Eles {blank} como [pessoas|pessoa] a cada [projeto] que fazem.",
       "verb": "crescer",
       "tense": "presente",
       "answers": [

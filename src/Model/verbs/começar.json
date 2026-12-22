@@ -20,7 +20,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [reunião] às 10 horas.",
+      "sentence": "Nós {blank} a [reunião] às 10 [horas|hora].",
       "verb": "começar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -112,7 +112,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [reunião] às 10 horas amanhã.",
+      "sentence": "Nós {blank} a [reunião] às 10 [horas|hora] amanhã.",
       "verb": "começar",
       "tense": "futuro",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} o [projeto] assim que tiver tempo.",
+      "sentence": "Ela {blank} o [projeto] assim que tiver [tempo].",
       "verb": "começar",
       "tense": "presente",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Carlos {blank} a trabalhar em um novo [projeto] hoje.",
+      "sentence": "Carlos {blank} a trabalhar em um novo [projeto] [hoje].",
       "verb": "começar",
       "tense": "presente",
       "answers": [

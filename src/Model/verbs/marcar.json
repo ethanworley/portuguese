@@ -2,7 +2,7 @@
   "verb": "marcar",
   "problems": [
     {
-      "sentence": "Eu {blank} um horário para a nossa [reunião].",
+      "sentence": "Eu {blank} um [horário] para a nossa [reunião].",
       "verb": "marcar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} um horário para a [reunião].",
+      "sentence": "Eu {blank} um [horário] para a [reunião].",
       "verb": "marcar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -212,7 +212,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Vocês {blank} a [reunião] para a próxima sexta-feira.",
+      "sentence": "Vocês {blank} a [reunião] para a próxima [sexta-feira].",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} a entrega do [projeto] para segunda-feira.",
+      "sentence": "Você {blank} a [entrega] do [projeto] para [segunda-feira].",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [
@@ -272,7 +272,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as [reuniões|reunião] de planejamento para o próximo trimestre.",
+      "sentence": "Nós {blank} as [reuniões|reunião] de [planejamento] para o próximo [trimestre].",
       "verb": "marcar",
       "tense": "futuro",
       "answers": [

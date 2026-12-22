@@ -138,7 +138,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} as atividades do [projeto] regularmente.",
+      "sentence": "Vocês {blank} as [atividades|atividade] do [projeto] regularmente.",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
@@ -165,7 +165,7 @@
       "person": "ele"
     },
     {
-      "sentence": "João e eu {blank} nossas [reuniões|reunião] semanalmente.",
+      "sentence": "João e eu {blank} nossas [reuniões|reunião] [semanalmente].",
       "verb": "remarcar",
       "tense": "presente",
       "answers": [
@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} a [reunião] para outra data.",
+      "sentence": "Ela {blank} a [reunião] para outra [data].",
       "verb": "remarcar",
       "tense": "pretérito perfeito",
       "answers": [

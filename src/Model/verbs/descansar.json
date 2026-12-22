@@ -232,7 +232,7 @@
       "person": "eles"
     },
     {
-      "sentence": "João {blank} depois de terminar o [projeto].",
+      "sentence": "João {blank} depois de [terminar] o [projeto].",
       "verb": "descansar",
       "tense": "futuro",
       "answers": [

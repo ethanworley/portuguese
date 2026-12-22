@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} se eu queria participar da [reunião].",
+      "sentence": "Você {blank} se eu queria [participar] da [reunião].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria {blank} sobre as novidades do [projeto].",
+      "sentence": "Maria {blank} sobre as [novidades|novidade] do [projeto].",
       "verb": "perguntar",
       "tense": "pretérito perfeito",
       "answers": [

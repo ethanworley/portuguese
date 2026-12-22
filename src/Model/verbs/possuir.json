@@ -165,7 +165,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu e você {blank} um bom entendimento sobre o [projeto].",
+      "sentence": "Eu e você {blank} um bom [entendimento] sobre o [projeto].",
       "verb": "possuir",
       "tense": "presente",
       "answers": [

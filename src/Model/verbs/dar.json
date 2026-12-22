@@ -101,7 +101,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} uma boa explicação sobre o [projeto].",
+      "sentence": "Ela {blank} uma boa [explicação] sobre o [projeto].",
       "verb": "dar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -242,7 +242,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a prioridade aos [projetos|projeto] mais importantes em breve.",
+      "sentence": "Eles {blank} a [prioridade] aos [projetos|projeto] mais importantes em breve.",
       "verb": "dar",
       "tense": "futuro",
       "answers": [
@@ -252,7 +252,7 @@
       "person": "eles"
     },
     {
-      "sentence": "A Maria {blank} uma explicação clara sobre o assunto na próxima [reunião].",
+      "sentence": "A Maria {blank} uma [explicação] clara sobre o [assunto] na próxima [reunião].",
       "verb": "dar",
       "tense": "futuro",
       "answers": [

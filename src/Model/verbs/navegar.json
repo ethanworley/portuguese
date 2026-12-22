@@ -56,7 +56,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a plataforma antes da [reunião].",
+      "sentence": "Vocês {blank} a [plataforma] antes da [reunião].",
       "verb": "navegar",
       "tense": "pretérito perfeito",
       "answers": [

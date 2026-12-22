@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} terminar o [projeto] até sexta-feira.",
+      "sentence": "Nós {blank} terminar o [projeto] até [sexta-feira].",
       "verb": "conseguir",
       "tense": "futuro",
       "answers": [
@@ -102,7 +102,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} sempre concluir meus [projetos|projeto] a tempo.",
+      "sentence": "Eu {blank} sempre concluir meus [projetos|projeto] [a tempo].",
       "verb": "conseguir",
       "tense": "presente",
       "answers": [
@@ -255,7 +255,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} convencer os diretores a investir no [projeto].",
+      "sentence": "Vocês {blank} convencer os [diretores|diretor] a [investir] no [projeto].",
       "verb": "conseguir",
       "tense": "pretérito perfeito",
       "answers": [

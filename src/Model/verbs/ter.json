@@ -72,7 +72,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ela {blank} um [projeto] interessante para apresentar.",
+      "sentence": "Ela {blank} um [projeto] [interessante] para apresentar.",
       "verb": "ter",
       "tense": "futuro",
       "answers": [

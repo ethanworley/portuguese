@@ -56,7 +56,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as [reuniões|reunião] para sermos mais produtivos.",
+      "sentence": "Nós {blank} as [reuniões|reunião] para sermos mais [produtivos|produtivo].",
       "verb": "diminuir",
       "tense": "presente",
       "answers": [

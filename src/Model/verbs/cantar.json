@@ -272,7 +272,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} todos os clássicos na próxima [reunião].",
+      "sentence": "Eles {blank} todos os [clássicos|clássico] na próxima [reunião].",
       "verb": "cantar",
       "tense": "futuro",
       "answers": [

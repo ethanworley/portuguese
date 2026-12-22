@@ -222,7 +222,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} os resultados do [projeto] na semana que vem.",
+      "sentence": "Eles {blank} os [resultados|resultado] do [projeto] na semana que vem.",
       "verb": "enviar",
       "tense": "futuro",
       "answers": [

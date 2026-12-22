@@ -187,7 +187,8 @@
       "tense": "futuro",
       "answers": [
         "irei",
-        "vou"
+        "vou",
+        "vou ir"
       ],
       "person": "eu"
     },
@@ -197,7 +198,8 @@
       "tense": "futuro",
       "answers": [
         "irá",
-        "vai"
+        "vai",
+        "vai ir"
       ],
       "person": "ele"
     },
@@ -227,7 +229,8 @@
       "tense": "futuro",
       "answers": [
         "irão",
-        "vão"
+        "vão",
+        "vão ir"
       ],
       "person": "eles"
     },
@@ -237,7 +240,8 @@
       "tense": "futuro",
       "answers": [
         "vai",
-        "irá"
+        "irá",
+        "vai ir"
       ],
       "person": "ele"
     },
@@ -257,7 +261,8 @@
       "tense": "futuro",
       "answers": [
         "vão",
-        "irão"
+        "irão",
+        "vão ir"
       ],
       "person": "eles"
     },
@@ -277,7 +282,8 @@
       "tense": "futuro",
       "answers": [
         "irá",
-        "vai"
+        "vai",
+        "vai ir"
       ],
       "person": "ele"
     }

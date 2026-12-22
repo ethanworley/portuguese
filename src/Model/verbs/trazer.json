@@ -38,7 +38,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} seu computador para a [reunião]?",
+      "sentence": "Você {blank} seu [computador] para a [reunião]?",
       "verb": "trazer",
       "tense": "presente",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Você {blank} seu computador para a [reunião] amanhã?",
+      "sentence": "Você {blank} seu [computador] para a [reunião] amanhã?",
       "verb": "trazer",
       "tense": "futuro",
       "answers": [

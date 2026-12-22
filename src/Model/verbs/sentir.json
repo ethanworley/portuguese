@@ -201,7 +201,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Ela {blank} um alívio depois de terminar o [projeto].",
+      "sentence": "Ela {blank} um [alívio] depois de terminar o [projeto].",
       "verb": "sentir",
       "tense": "pretérito perfeito",
       "answers": [

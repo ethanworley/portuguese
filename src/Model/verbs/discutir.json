@@ -65,7 +65,7 @@
       "person": "eles"
     },
     {
-      "sentence": "José {blank} a questão da sustentabilidade na [reunião].",
+      "sentence": "José {blank} a [questão] da [sustentabilidade] na [reunião].",
       "verb": "discutir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as prioridades na [reunião] de hoje.",
+      "sentence": "Nós {blank} as [prioridades|prioridade] na [reunião] de hoje.",
       "verb": "discutir",
       "tense": "presente",
       "answers": [
@@ -222,7 +222,7 @@
       "person": "eu"
     },
     {
-      "sentence": "João e Maria {blank} as estratégias para o [projeto].",
+      "sentence": "João e Maria {blank} as [estratégias|estratégia] para o [projeto].",
       "verb": "discutir",
       "tense": "futuro",
       "answers": [

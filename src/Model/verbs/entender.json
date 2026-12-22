@@ -232,7 +232,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o seu ponto de vista na [reunião] de amanhã.",
+      "sentence": "Eu {blank} o seu [ponto de vista] na [reunião] de amanhã.",
       "verb": "entender",
       "tense": "futuro",
       "answers": [

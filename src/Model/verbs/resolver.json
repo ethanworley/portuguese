@@ -122,7 +122,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as questões pendentes nesta [reunião].",
+      "sentence": "Nós {blank} as [questões|questão] [pendentes|pendente] nesta [reunião].",
       "verb": "resolver",
       "tense": "futuro",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Maria e eu {blank} as questões do [projeto] juntas.",
+      "sentence": "Maria e eu {blank} as [questões|questão] do [projeto] juntas.",
       "verb": "resolver",
       "tense": "presente",
       "answers": [

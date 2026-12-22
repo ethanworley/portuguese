@@ -2,7 +2,7 @@
   "verb": "concluir",
   "problems": [
     {
-      "sentence": "Eu {blank} o [projeto] a tempo.",
+      "sentence": "Eu {blank} o [projeto] [a tempo].",
       "verb": "concluir",
       "tense": "pretérito perfeito",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [reunião] a tempo.",
+      "sentence": "Nós {blank} a [reunião] [a tempo].",
       "verb": "concluir",
       "tense": "presente",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Vocês {blank} as próximas etapas do [projeto].",
+      "sentence": "Vocês {blank} as próximas [etapas|etapa] do [projeto].",
       "verb": "concluir",
       "tense": "presente",
       "answers": [

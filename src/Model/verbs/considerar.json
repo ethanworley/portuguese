@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} esse [projeto] muito importante.",
+      "sentence": "Você {blank} esse [projeto] muito [importante].",
       "verb": "considerar",
       "tense": "presente",
       "answers": [

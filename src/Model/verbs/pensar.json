@@ -29,7 +29,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} que o [projeto] é importante?",
+      "sentence": "Você {blank} que o [projeto] é [importante]?",
       "verb": "pensar",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} na estratégia correta para o [projeto].",
+      "sentence": "Nós {blank} na [estratégia] correta para o [projeto].",
       "verb": "pensar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -182,7 +182,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eu {blank} em como vamos organizar o [projeto].",
+      "sentence": "Eu {blank} em como vamos [organizar] o [projeto].",
       "verb": "pensar",
       "tense": "futuro",
       "answers": [

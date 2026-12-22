@@ -222,7 +222,7 @@
       "person": "eu"
     },
     {
-      "sentence": "Eles {blank} os benefícios do programa na [reunião].",
+      "sentence": "Eles {blank} os [benefícios|benefício] do [programa] na [reunião].",
       "verb": "explicar",
       "tense": "futuro",
       "answers": [

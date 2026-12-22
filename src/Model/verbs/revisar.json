@@ -83,7 +83,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o [projeto] antes de entregá-lo.",
+      "sentence": "Eles {blank} o [projeto] antes de [entregá-lo|entregar].",
       "verb": "revisar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -142,7 +142,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} o [projeto] na próxima sexta-feira.",
+      "sentence": "Eles {blank} o [projeto] na próxima [sexta-feira].",
       "verb": "revisar",
       "tense": "futuro",
       "answers": [

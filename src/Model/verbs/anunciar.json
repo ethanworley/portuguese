@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você e eu {blank} a nova parceria para o [projeto].",
+      "sentence": "Você e eu {blank} a nova [parceria] para o [projeto].",
       "verb": "anunciar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} as novidades na próxima [reunião].",
+      "sentence": "Ela {blank} as [novidades|novidade] na próxima [reunião].",
       "verb": "anunciar",
       "tense": "futuro",
       "answers": [
@@ -192,7 +192,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} que o [projeto] foi um sucesso.",
+      "sentence": "Eu {blank} que o [projeto] foi um [sucesso].",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e Carlos {blank} as novas regras na [reunião].",
+      "sentence": "Ana e Carlos {blank} as novas [regras|regra] na [reunião].",
       "verb": "anunciar",
       "tense": "presente",
       "answers": [

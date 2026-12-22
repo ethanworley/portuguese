@@ -72,7 +72,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ana e eu {blank} uma nova estratégia para o [projeto].",
+      "sentence": "Ana e eu {blank} uma nova [estratégia] para o [projeto].",
       "verb": "planejar",
       "tense": "futuro",
       "answers": [
@@ -82,7 +82,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} uma [reunião] na próxima sexta-feira.",
+      "sentence": "Vocês {blank} uma [reunião] na próxima [sexta-feira].",
       "verb": "planejar",
       "tense": "futuro",
       "answers": [
@@ -120,7 +120,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as atividades do [projeto] juntos.",
+      "sentence": "Nós {blank} as [atividades|atividade] do [projeto] juntos.",
       "verb": "planejar",
       "tense": "presente",
       "answers": [
@@ -237,7 +237,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Você {blank} todos os passos do [projeto].",
+      "sentence": "Você {blank} todos os [passos|passo] do [projeto].",
       "verb": "planejar",
       "tense": "pretérito perfeito",
       "answers": [

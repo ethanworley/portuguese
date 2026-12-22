@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} a estratégia na última [reunião].",
+      "sentence": "Vocês {blank} a [estratégia] na última [reunião].",
       "verb": "apresentar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -246,7 +246,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} novidades sobre o [projeto].",
+      "sentence": "Nós {blank} [novidades|novidade] sobre o [projeto].",
       "verb": "apresentar",
       "tense": "presente",
       "answers": [

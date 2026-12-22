@@ -273,7 +273,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Nós {blank} sobre as estratégias do [projeto].",
+      "sentence": "Nós {blank} sobre as [estratégias|estratégia] do [projeto].",
       "verb": "responder",
       "tense": "pretérito perfeito",
       "answers": [

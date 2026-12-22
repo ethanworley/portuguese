@@ -162,7 +162,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o terreno para o novo [projeto].",
+      "sentence": "Nós {blank} o [terreno] para o novo [projeto].",
       "verb": "preparar",
       "tense": "futuro",
       "answers": [

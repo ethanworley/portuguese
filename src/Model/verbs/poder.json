@@ -22,7 +22,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ela {blank} participar da [reunião] na próxima semana.",
+      "sentence": "Ela {blank} [participar] da [reunião] na próxima semana.",
       "verb": "poder",
       "tense": "futuro",
       "answers": [
@@ -219,7 +219,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Você {blank} participar da [reunião].",
+      "sentence": "Você {blank} [participar] da [reunião].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} finalizar o [projeto] a tempo.",
+      "sentence": "Eles {blank} finalizar o [projeto] [a tempo].",
       "verb": "poder",
       "tense": "pretérito perfeito",
       "answers": [

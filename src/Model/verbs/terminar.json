@@ -38,7 +38,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} o [projeto] com sucesso.",
+      "sentence": "Eles {blank} o [projeto] com [sucesso].",
       "verb": "terminar",
       "tense": "presente",
       "answers": [
@@ -92,7 +92,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eu {blank} o [projeto] a tempo.",
+      "sentence": "Eu {blank} o [projeto] [a tempo].",
       "verb": "terminar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -128,7 +128,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a [reunião] mais cedo.",
+      "sentence": "Eles {blank} a [reunião] mais [cedo].",
       "verb": "terminar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [reunião] até sexta-feira.",
+      "sentence": "Nós {blank} a [reunião] até [sexta-feira].",
       "verb": "terminar",
       "tense": "futuro",
       "answers": [

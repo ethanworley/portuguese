@@ -192,7 +192,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Nós {blank} um novo produto na última [reunião].",
+      "sentence": "Nós {blank} um novo [produto] na última [reunião].",
       "verb": "lançar",
       "tense": "pretérito perfeito",
       "answers": [

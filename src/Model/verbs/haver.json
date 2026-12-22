@@ -62,7 +62,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Em breve {blank} um novo [projeto] em andamento.",
+      "sentence": "Em breve {blank} um novo [projeto] [em andamento].",
       "verb": "haver",
       "tense": "futuro",
       "answers": [
@@ -210,7 +210,7 @@
       "person": "ele"
     },
     {
-      "sentence": "{blank} um grande progresso no [projeto].",
+      "sentence": "{blank} um grande [progresso] no [projeto].",
       "verb": "haver",
       "tense": "pretérito perfeito",
       "answers": [

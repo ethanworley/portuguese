@@ -65,7 +65,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Ana e você {blank} bem informados sobre o [projeto].",
+      "sentence": "Ana e você {blank} bem [informados|informado] sobre o [projeto].",
       "verb": "ficar",
       "tense": "presente",
       "answers": [

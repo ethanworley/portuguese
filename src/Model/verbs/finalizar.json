@@ -38,7 +38,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Eles {blank} a [reunião] às cinco horas.",
+      "sentence": "Eles {blank} a [reunião] às cinco [horas|hora].",
       "verb": "finalizar",
       "tense": "presente",
       "answers": [
@@ -110,7 +110,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} o [projeto] de forma eficiente.",
+      "sentence": "Nós {blank} o [projeto] de forma [eficiente].",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -155,7 +155,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} as discussões na [reunião] anterior.",
+      "sentence": "Nós {blank} as [discussões|discussão] na [reunião] anterior.",
       "verb": "finalizar",
       "tense": "pretérito perfeito",
       "answers": [
@@ -202,7 +202,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} a [reunião] em breve.",
+      "sentence": "Nós {blank} a [reunião] [em breve].",
       "verb": "finalizar",
       "tense": "futuro",
       "answers": [

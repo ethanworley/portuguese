@@ -42,7 +42,7 @@
       "person": "nós"
     },
     {
-      "sentence": "Vocês {blank} uma [reunião] para discutir o projeto.",
+      "sentence": "Vocês {blank} uma [reunião] para [discutir] o projeto.",
       "verb": "organizar",
       "tense": "futuro",
       "answers": [
@@ -228,7 +228,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Eles {blank} a agenda de [reuniões|reunião] semanalmente.",
+      "sentence": "Eles {blank} a [agenda] de [reuniões|reunião] semanalmente.",
       "verb": "organizar",
       "tense": "presente",
       "answers": [

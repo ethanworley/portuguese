@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Eu {blank} os detalhes do projeto na [reunião] passada.",
+      "sentence": "Eu {blank} os [detalhes|detalhe] do projeto na [reunião] passada.",
       "verb": "conhecer",
       "tense": "pretérito perfeito",
       "answers": [

@@ -65,7 +65,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Ele {blank} da [reunião] quando a discussão começou.",
+      "sentence": "Ele {blank} da [reunião] quando a [discussão] começou.",
       "verb": "sair",
       "tense": "pretérito perfeito",
       "answers": [
@@ -152,7 +152,7 @@
       "person": "ele"
     },
     {
-      "sentence": "Nós {blank} da [reunião] caso não seja interessante.",
+      "sentence": "Nós {blank} da [reunião] caso não seja [interessante].",
       "verb": "sair",
       "tense": "futuro",
       "answers": [
@@ -264,7 +264,7 @@
       "person": "eles"
     },
     {
-      "sentence": "Ana e Miguel {blank} da [reunião] mais cedo.",
+      "sentence": "Ana e Miguel {blank} da [reunião] mais [cedo].",
       "verb": "sair",
       "tense": "presente",
       "answers": [
